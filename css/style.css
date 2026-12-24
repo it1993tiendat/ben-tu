@@ -657,7 +657,7 @@ dialog.confirm .actions { display: flex; justify-content: flex-end; gap: 10px; m
 
   /* Mỗi món một hàng gọn: ảnh | tên, mô tả, giá | nút + */
   .menu-row { grid-template-columns: 76px 1fr 46px; grid-template-areas: "img name name" "img desc desc" "img price add"; gap: 3px 14px; padding: 14px 0; align-items: center; align-content: center; }
-  .menu-row .row-img { grid-area: img; grid-row: auto; align-self: start; }
+  .menu-row .row-img { grid-area: img; align-self: center; }
   .menu-row .arch { width: 76px; }
   .row-head, .row-foot { display: contents; }
   .menu-row .leader { display: none; }
