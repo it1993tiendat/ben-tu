@@ -72,7 +72,7 @@ figcaption{margin-top:9px;font-size:.9375rem;line-height:1.45;color:var(--chu)}f
  figure img{border-width:3px;border-radius:11px}figcaption{font-size:8.5pt;margin-top:4px}
  figure,.rows div,.prompts li,.logo,.fn li{break-inside:avoid}
  .rows div{display:grid;grid-template-columns:125px 1fr;gap:14px;padding:6px 0}.rows dd{margin:0}
- .prompts li{grid-template-columns:22px 1fr 1.3fr;gap:12px;padding:6px 0;font-size:9pt;line-height:1.45}.prompts span{grid-column:3}.prompts i{font-size:9pt}
+ .prompts li{grid-template-columns:22px 1fr 1.3fr;gap:12px;padding:4.5px 0;font-size:9pt;line-height:1.4}.prompts span{grid-column:3}.prompts i{font-size:9pt}
 }`;
 
 const html = `<!DOCTYPE html>
@@ -113,7 +113,10 @@ const html = `<!DOCTYPE html>
 <div><dt>Lĩnh vực</dt><dd>Quán ăn uống: cà phê, điểm tâm, cơm trưa, ăn xế.</dd></div>
 <div><dt>Thương hiệu</dt><dd>Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.</dd></div>
 <div><dt>Website dùng để</dt><dd>Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.</dd></div>
-<div><dt>Công nghệ</dt><dd>HTML, CSS, JavaScript; database Supabase; chạy trên GitHub Pages.</dd></div>
+<div><dt>Công nghệ</dt><dd>HTML, CSS, JavaScript.</dd></div>
+<div><dt>Database</dt><dd>Supabase.</dd></div>
+<div><dt>Mã nguồn</dt><dd>Đã đưa lên GitHub, chế độ công khai (Public): <a href="${REPO}">github.com/it1993tiendat/ben-tu</a></dd></div>
+<div><dt>Deploy</dt><dd>GitHub Pages: <a href="${WEB}">it1993tiendat.github.io/ben-tu</a></dd></div>
 </dl>
 <div class="logo"><img src="assets/logo-mark.svg" alt="Logo Bến Tư" width="104" height="124"><p><b>Logo</b> tự thiết kế: số 4 là Quận 4, đứng trên mặt sông lúc mặt trời lặn, trong khung vòm của kho cảng. Logo này dùng chung cho mọi trang.</p></div>
 </div></section>

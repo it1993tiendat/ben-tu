@@ -12,7 +12,10 @@
 - **Lĩnh vực:** Quán ăn uống: cà phê, điểm tâm, cơm trưa, ăn xế.
 - **Thương hiệu:** Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.
 - **Website dùng để:** Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.
-- **Công nghệ:** HTML, CSS, JavaScript; database Supabase; chạy trên GitHub Pages.
+- **Công nghệ:** HTML, CSS, JavaScript.
+- **Database:** Supabase.
+- **Mã nguồn:** Đã đưa lên GitHub, chế độ công khai (Public): <https://github.com/it1993tiendat/ben-tu>
+- **Deploy:** GitHub Pages: <https://it1993tiendat.github.io/ben-tu/>
 
 <img src="assets/logo-mark.svg" alt="Logo Bến Tư" width="104">
 
@@ -141,3 +144,6 @@ Bảng tóm tắt từng prompt theo thứ tự. Nguyên văn có trong [PROMPTS
 | 53 | Rút gọn BAO_CAO.md cho khớp bản HTML | BAO_CAO.md còn đúng 5 mục, cùng nội dung và hình với bản HTML |
 | 54 | Kiểm tra kỹ lại đã đủ yêu cầu đề bài chưa | Thử trên web thật: các trang, database, thêm/sửa/xóa, Google Map, GitHub đều đạt; sửa một lỗi nhỏ trong Console khi chuyển trang |
 | 55 | Thêm ngày nộp vào báo cáo; nộp 1 file HTML và 1 file PDF, nội dung khớp nhau | Thêm ngày nộp 24/12/2026; PDF xuất thẳng từ file HTML nên nội dung giống nhau |
+| 56 | Viết đoạn tin nhắn gửi báo cáo; đính kèm HTML hay PDF | Viết tin nhắn nộp bài kèm 2 link; đính kèm 1 file PDF là đủ |
+| 57 | Viết ngắn hơn; báo cáo đã ghi rõ GitHub và Supabase chưa | Rút ngắn tin nhắn; Supabase đã ghi rõ, GitHub mới có link |
+| 58 | Thêm dòng mã nguồn GitHub vào báo cáo | Mục 1 ghi rõ database Supabase, mã nguồn trên GitHub công khai, deploy GitHub Pages |

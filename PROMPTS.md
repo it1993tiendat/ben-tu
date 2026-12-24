@@ -1078,3 +1078,17 @@ còn db là bạn đã chọn super pase chưa
 
 - Rút ngắn đoạn tin nhắn nộp bài.
 - Xem lại báo cáo: database Supabase đã ghi rõ; GitHub mới có link ở đầu báo cáo, chưa có câu ghi rõ mã nguồn đã đưa lên.
+
+---
+
+## Prompt 58 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+Thêm vào
+```
+
+**Kết quả:**
+
+- Mục 1 của báo cáo (HTML, PDF, BAO_CAO.md) ghi rõ: database Supabase, mã nguồn đã đưa lên GitHub ở chế độ công khai, deploy trên GitHub Pages.
