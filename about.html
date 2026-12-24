@@ -13,6 +13,9 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/fx.css">
   <script>(function(d){var p=null;try{p=localStorage.getItem('bt-motion')}catch(e){}var calm=p==='off'||(p!=='on'&&matchMedia('(prefers-reduced-motion: reduce)').matches);window.BT_CALM=calm;d.classList.add('js');if(calm)d.classList.add('calm')})(document.documentElement);</script>
+  <script>/* Trình duyệt bỏ qua hiệu ứng chuyển trang thì thôi, không báo lỗi */
+    addEventListener('unhandledrejection', (e) => { if (e.reason && /^Transition was/.test(e.reason.message)) e.preventDefault(); });
+  </script>
 </head>
 <body data-page="about">
   <header id="site-header"></header>

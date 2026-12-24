@@ -1,184 +1,90 @@
-# BÁO CÁO ĐỒ ÁN CUỐI KHÓA
+# Báo cáo đồ án: Website quán cà phê Bến Tư
 
-## Website và ứng dụng gọi món quán cà phê **Bến Tư**
+- **Sinh viên:** Trần Lê Tiến Đạt
+- **Lớp:** AVC1_318C7N
+- **Ngày nộp:** 24/12/2026
+- **Website:** <https://it1993tiendat.github.io/ben-tu/>
+- **GitHub:** <https://github.com/it1993tiendat/ben-tu>
+- **Báo cáo dạng trang web:** <https://it1993tiendat.github.io/ben-tu/bao-cao.html>
 
-| | |
+## 1. Mô tả dự án
+
+- **Lĩnh vực:** Quán ăn uống: cà phê, điểm tâm, cơm trưa, ăn xế.
+- **Thương hiệu:** Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.
+- **Website dùng để:** Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.
+- **Công nghệ:** HTML, CSS, JavaScript; database Supabase; chạy trên GitHub Pages.
+
+<img src="assets/logo-mark.svg" alt="Logo Bến Tư" width="104">
+
+**Logo** tự thiết kế: số 4 là Quận 4, đứng trên mặt sông lúc mặt trời lặn, trong khung vòm của kho cảng. Logo này dùng chung cho mọi trang.
+
+## 2. Các trang trong dự án
+
+| [Trang Chủ](https://it1993tiendat.github.io/ben-tu/) | [Về Chúng Tôi](https://it1993tiendat.github.io/ben-tu/about.html) | [Google Map](https://it1993tiendat.github.io/ben-tu/about.html#ban-do) |
+|:---:|:---:|:---:|
+| <img src="assets/bao-cao/trang-chu.jpg" alt="Trang Chủ" width="200"> | <img src="assets/bao-cao/ve-chung-toi.jpg" alt="Về Chúng Tôi" width="200"> | <img src="assets/bao-cao/ban-do.jpg" alt="Google Map" width="200"> |
+| Giới thiệu quán và thực đơn 29 món. | Câu chuyện quán, giờ phục vụ. | Nằm trong trang Về Chúng Tôi. |
+
+| [Chi tiết món](https://it1993tiendat.github.io/ben-tu/detail.html?id=com-tam-suon) | [Món đã chọn](https://it1993tiendat.github.io/ben-tu/cart.html) | [Quản trị](https://it1993tiendat.github.io/ben-tu/admin.html) |
+|:---:|:---:|:---:|
+| <img src="assets/bao-cao/chi-tiet-mon.jpg" alt="Chi tiết món" width="200"> | <img src="assets/bao-cao/mon-da-chon.jpg" alt="Món đã chọn" width="200"> | <img src="assets/bao-cao/dang-nhap.jpg" alt="Quản trị" width="200"> |
+| Ảnh, giá, mô tả, thành phần. | Giỏ món, gửi đơn, thanh toán. | Dành cho chủ quán và nhân viên. |
+
+## 3. Các chức năng
+
+Dữ liệu lưu trên Supabase gồm 5 bảng: món, nhóm món, món đã chọn, đơn hàng, bàn.
+
+### Khách hàng
+
+- Quét mã QR ở bàn để mở thực đơn, lọc món theo nhóm
+- Chọn món (`insert`)
+- Đổi số lượng (`update`)
+- Bỏ món (`delete`)
+- Gửi đơn tại bàn hoặc mang đi (`insert`)
+- Thanh toán tiền mặt hoặc QR (mô phỏng), theo dõi trạng thái đơn
+
+| Chọn món | Chọn bàn | Thanh toán QR | Theo dõi đơn |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/bao-cao/thuc-don.jpg" alt="Chọn món" width="200"> | <img src="assets/bao-cao/chon-ban.jpg" alt="Chọn bàn" width="200"> | <img src="assets/bao-cao/thanh-toan-qr.jpg" alt="Thanh toán QR" width="200"> | <img src="assets/bao-cao/don-cua-ban.jpg" alt="Theo dõi đơn" width="200"> |
+
+### Nhân viên
+
+- Nhận đơn mới ngay khi khách gửi, không cần tải lại trang
+- Cập nhật trạng thái đơn, xác nhận đã thu tiền, trả bàn (`update`)
+- In hóa đơn, in mã QR cho từng bàn
+
+| Xử lý đơn | Sơ đồ bàn | Hóa đơn | Mã QR bàn |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/bao-cao/don-hang.jpg" alt="Xử lý đơn" width="200"> | <img src="assets/bao-cao/so-do-quan.jpg" alt="Sơ đồ bàn" width="200"> | <img src="assets/bao-cao/hoa-don.jpg" alt="Hóa đơn" width="200"> | <img src="assets/bao-cao/ma-qr-ban.jpg" alt="Mã QR bàn" width="200"> |
+
+### Quản trị
+
+- Thêm, sửa, xóa món, giá, ảnh, nhóm món, bàn (`insert`, `update`, `delete`)
+- Xem doanh thu theo ngày, món bán chạy
+- Khôi phục dữ liệu mẫu
+
+| Sửa món | Doanh thu theo ngày |
+|:---:|:---:|
+| <img src="assets/bao-cao/sua-mon.jpg" alt="Sửa món" width="200"> | <img src="assets/bao-cao/doanh-thu.jpg" alt="Doanh thu theo ngày" width="200"> |
+
+Tài khoản dùng thử ở [trang Quản trị](https://it1993tiendat.github.io/ben-tu/admin.html): **quantri** hoặc **nhanvien**, mật khẩu **BenTu2026**.
+
+## 4. Các file .md
+
+| File | Tác dụng |
 |---|---|
-| **Sinh viên** | Trần Lê Tiến Đạt |
-| **Lớp** | AVC1_318C7N |
-| **Đề tài** | Website quán cà phê hư cấu "Bến Tư", ven sông Quận 4, TP.HCM, có ứng dụng gọi món tại bàn |
-| **Ngày nộp** | 24/12/2026 (hạn chót 27/12/2026) |
-| **Website** | <https://it1993tiendat.github.io/ben-tu/> |
-| **Báo cáo có ảnh chụp (xem tốt trên điện thoại)** | <https://it1993tiendat.github.io/ben-tu/bao-cao.html> |
-| **Mã nguồn (GitHub, công khai)** | <https://github.com/it1993tiendat/ben-tu> |
-| **Đăng nhập thử** | Bấm **Quản trị** trên thanh đầu trang. Quản trị: `quantri` / `BenTu2026` · Nhân viên: `nhanvien` / `BenTu2026` · Khách: không cần đăng nhập |
-| **Công cụ hỗ trợ** | Trợ lý AI Claude (Claude Code), xem [PROMPTS.md](PROMPTS.md) |
-
----
-
-## 1. Mô tả dự án và logo
-
-### 1.1. Ý tưởng
-
-**Bến Tư** là một quán cà phê **hư cấu** nằm ven kênh Bến Nghé, phía Bến Vân Đồn, Quận 4. Tên quán ghép từ "bến" (chỗ ghe xuống ghé vào) và "Tư" (cách người Sài Gòn gọi Quận 4). Quán mở 6:00–22:00, bán cà phê, trà, nước ép, điểm tâm sáng, cơm trưa, ăn xế chiều và bánh ngọt.
-
-Dự án không chỉ là một trang giới thiệu có database, mà là một **ứng dụng gọi món thông minh**:
-
-- Mỗi bàn dán một **mã QR**. Khách quét bằng camera điện thoại (iPhone, Android) hoặc iPad là mở thẳng thực đơn, website tự nhớ khách ngồi bàn nào.
-- Khách chọn món, nhập tên và số điện thoại, chạm chọn bàn trên **sơ đồ bàn** (thấy bàn nào trống, bàn nào có khách), rồi trả **tiền mặt** hoặc **quét mã QR**.
-- **Quầy** (quản trị và nhân viên) thấy đơn hiện ngay kèm tiếng báo: bàn số mấy, gọi món gì, trả tiền thế nào. Nhân viên xử lý đơn theo **quy trình chuẩn**, in hóa đơn, quản lý **sơ đồ quán** và trả bàn khi khách về. Quản trị quản lý thực đơn, giá, ảnh và xem **doanh thu theo ngày**.
-
-> Mã QR thanh toán là **mã mô phỏng** (chứa mã đơn, số tiền, số bàn), không phải mã của ngân hàng hay ví điện tử nào và không trừ tiền thật. Quầy là bên xác nhận đã nhận tiền.
-
-### 1.2. Logo
-
-Logo được **tạo đầu tiên**, trước khi viết bất kỳ trang nào (Prompt 1), rồi dùng đúng file đó trên toàn website.
-
-| File | Dùng ở đâu |
-|---|---|
-| `assets/logo-mark.svg` | Biểu tượng: favicon của mọi trang, thanh menu trên điện thoại, trang quầy, hóa đơn, thẻ mã QR bàn |
-| `assets/logo.svg` | Logo đầy đủ (biểu tượng + chữ "Bến Tư" + "cà phê ven sông Quận 4"): thanh menu trên máy tính, chân trang, màn hình đăng nhập quầy |
-
-![Logo Bến Tư](assets/logo.svg)
-
-**Ý nghĩa:** khung vòm như mái kho cảng Quận 4; số **4** dựng từ những cây cọc bến; **mặt trời lặn** màu vàng ghe trên mặt sông; bên dưới là **bóng nước** gợn sóng. Màu chính: xanh rêu nước kênh `#1E5B54` và vàng mặt trời `#F0A830`. Hình mặt trời và mặt nước trong logo được dùng lại khắp website: mặt trời ở phần mở đầu chạy theo giờ thật, ảnh món cắt theo khung vòm, đường phân cách gợn sóng, hiệu ứng gợn nước.
-
----
-
-![Trang Chủ trên máy tính](assets/bao-cao/may-tinh.jpg)
-
-> Ảnh chụp đầy đủ các trang: <https://it1993tiendat.github.io/ben-tu/bao-cao.html>
-
-## 2. Các trang của website
-
-| # | Trang | File | Nội dung chính |
-|---|---|---|---|
-| 1 | **Trang Chủ** | `index.html` | Phần mở đầu có mặt trời chạy theo giờ và mặt sông gợn sóng; dải "Đang phục vụ" cho biết bữa hiện tại; khối mã QR "Gọi món bằng điện thoại" (trên máy tính); quét mã bàn thì mở thẳng thực đơn; **thực đơn** 29 món chia 6 nhóm, lọc theo nhóm, nhóm của buổi hiện tại tự lên đầu; nút **+** để chọn món, dải ảnh "Gợi ý lúc này" vuốt ngang |
-| 2 | **Về Chúng Tôi** | `about.html` | Câu chuyện quán, trục "Một ngày ở Bến Tư", ba điều quán giữ, **Google Map** nhúng khu Bến Vân Đồn |
-| 3 | **Chi tiết món** | `detail.html?id=<mã món>` | Ảnh lớn, tên, giá, giờ phục vụ, mô tả, thành phần, chọn số lượng, nút "Chọn món", món cùng nhóm |
-| 4 | **Giỏ hàng** (trên web ghi là **"Món đã chọn"**, hợp với quán gọi món) | `cart.html` | Đổi số lượng, xóa món, form gọi món tối giản (tên, số điện thoại, sơ đồ chọn bàn, tiền mặt/QR), hộp thanh toán QR có tóm tắt đơn, danh sách "Đơn của bạn" tự cập nhật |
-| 5 | **Quầy** | `admin.html` | Đăng nhập Quản trị / Nhân viên: Tổng quan, Đơn hàng, Sơ đồ quán, Thực đơn, Nhóm món, Mã QR bàn |
-
-**Liên kết giữa các trang:** thanh menu ở mọi trang khách có cùng các mục **Trang Chủ – Thực đơn – Về Chúng Tôi – Món đã chọn (trang Giỏ hàng)** kèm số món đã chọn, và nút **Quản trị**; mục đang xem được gạch chân gợn sóng. Trên điện thoại có thêm thanh "Xem món, gửi đơn" nổi ở đáy màn hình. Từ thực đơn bấm tên món sang Chi tiết món; Chi tiết món có đường dẫn ngược "Thực đơn › Nhóm › Món". Trang quầy có link "Xem trang khách". Tất cả dùng đường dẫn tương đối nên chạy đúng trên GitHub Pages.
-
-Giao diện dùng tốt trên điện thoại (375px), máy tính bảng (768px) và máy tính (1280px); trên điện thoại, trang quầy có thanh điều hướng ở đáy màn hình.
-
----
-
-## 3. Chức năng
-
-### 3.1. Database Supabase
-
-Database dùng **Supabase** (PostgreSQL trên mạng). Toàn bộ được tạo bằng một file `supabase/schema.sql`:
-
-| Bảng | Lưu gì |
-|---|---|
-| `categories` | 6 nhóm món và giờ phục vụ của từng nhóm |
-| `menu_items` | 29 món: tên, giá, mô tả, thành phần, ảnh, còn hàng hay không |
-| `cart_items` | Giỏ hàng của từng khách |
-| `orders` | Đơn hàng: tại bàn/mang đi, số bàn, món, tổng tiền, trạng thái đơn, cách trả và trạng thái tiền |
-| `cafe_tables` | Sơ đồ bàn: số bàn, khu, số ghế, trống/có khách, số khách, ngồi từ lúc nào |
-| Storage `menu-images` | Ảnh món quản trị tải lên |
-
-Hàm trong database: `place_order` (gọi món), `customer_mark_paid` (khách báo đã chuyển QR), `admin_stats` (số liệu tổng quan), `is_admin()`, `is_staff()`.
-
-### 3.2. Các chức năng thêm / sửa / xóa dữ liệu
-
-Đề yêu cầu tối thiểu 2 chức năng chỉnh sửa database. Dự án có nhiều hơn:
-
-| Chức năng | Thao tác | Bảng | Ai làm |
-|---|---|---|---|
-| Thêm món vào giỏ | **INSERT** | `cart_items` | Khách |
-| Đổi số lượng trong giỏ | **UPDATE** | `cart_items` | Khách |
-| Xóa món khỏi giỏ | **DELETE** | `cart_items` | Khách |
-| Gọi món | **INSERT** đơn + **DELETE** giỏ + **UPDATE** bàn (hàm `place_order`) | `orders`, `cart_items`, `cafe_tables` | Khách |
-| Báo đã chuyển QR | **UPDATE** | `orders.payment_status` | Khách (chỉ đơn của mình) |
-| Chuyển bước đơn, hủy đơn | **UPDATE** | `orders.status` | Quầy |
-| Xác nhận đã nhận tiền | **UPDATE** | `orders.payment_status` | Quầy |
-| Có khách, đổi số khách, trả bàn | **UPDATE** | `cafe_tables` | Quầy |
-| Thêm / xóa bàn | **INSERT / DELETE** | `cafe_tables` | Quản trị |
-| Thêm / sửa / xóa món, giá, ảnh, bật/tắt còn hàng | **INSERT / UPDATE / DELETE** | `menu_items`, Storage | Quản trị |
-| Thêm / sửa / xóa nhóm món | **INSERT / UPDATE / DELETE** | `categories` | Quản trị |
-
-### 3.3. Quy trình chuẩn ở quầy
-
-1. Khách quét mã QR trên bàn → chọn món → giỏ hàng → nhập tên, số điện thoại → bàn đã chọn sẵn → chọn tiền mặt hoặc QR → **Gửi đơn tới quầy**. Bàn tự chuyển sang **Có khách**.
-2. Quầy nghe tiếng báo, đơn mới hiện ngay với **số bàn**, món, ghi chú, cách trả tiền.
-3. Nhân viên bấm nút bước kế tiếp: **Nhận đơn, bắt đầu pha chế → Món đã xong → Đã mang ra bàn N**. Khách thấy trạng thái đổi theo ngay trên điện thoại.
-4. Thu tiền: tiền mặt thì bấm **Xác nhận đã nhận X ₫**; QR thì khách bấm "Tôi đã thanh toán", quầy kiểm tra rồi xác nhận.
-5. Mở **Hóa đơn** để xem hoặc in (khổ 80mm): logo, mã đơn, giờ, bàn, khách, thu ngân, từng món, tổng cộng, cách trả tiền.
-6. Khách về: vào **Sơ đồ quán**, bấm **Trả bàn** (nếu bàn còn tiền chưa thu, hệ thống hỏi lại).
-7. Cuối ngày, quản trị mở **Báo cáo doanh thu theo ngày**: doanh thu, đã thu, chưa thu, tiền mặt, QR, số đơn tại bàn/mang đi, từng món bán được bao nhiêu phần; in báo cáo.
-
-### 3.4. Vai trò Quản trị và Nhân viên
-
-| Việc | Quản trị | Nhân viên |
-|---|---|---|
-| Đơn hàng: xem, chuyển bước, hủy, xác nhận tiền, hóa đơn | Có | Có |
-| Sơ đồ quán: có khách, số khách, trả bàn | Có | Có |
-| In mã QR bàn | Có | Có |
-| Thêm, xóa bàn | Có | Không |
-| Thêm/sửa/xóa món, giá, ảnh, nhóm món | Có | Không |
-| Tổng quan, báo cáo doanh thu theo ngày | Có | Không |
-
-Vai trò được gắn trong `app_metadata` của tài khoản, chỉ chủ project Supabase mới gắn được. `schema.sql` tạo sẵn 2 tài khoản mẫu (Quản trị và Nhân viên) để giáo viên đăng nhập thử; trang đăng nhập quầy có 3 nút to, bấm là vào. Khách không cần tài khoản.
-
-### 3.4b. Dữ liệu mặc định và khôi phục
-
-- Database luôn có dữ liệu mặc định: 6 nhóm, 29 món có ảnh, 12 bàn và **hóa đơn giả lập 30 ngày** (mỗi ngày 14–33 đơn, cuối tuần đông hơn, món đúng theo giờ phục vụ).
-- Hàm `seed_default_data()` tạo dữ liệu này. Hàm `reset_demo_data()` (nút **Khôi phục dữ liệu mẫu** ở trang Tổng quan) xóa món, bàn, đơn rồi tạo lại từ đầu; database kiểm tra chỉ tài khoản Quản trị mới gọi được.
-
-### 3.5. Bảo mật
-
-- **Row Level Security** bật trên mọi bảng: khách chỉ xem/sửa giỏ và đơn của chính mình; chỉ quầy đổi trạng thái đơn và bàn; chỉ quản trị sửa thực đơn và xem doanh thu. Quyền được database kiểm tra, không chỉ ẩn nút trên giao diện.
-- Website chỉ dùng **Project URL** và **khóa public** (Publishable key) trong `js/config.js`. Khóa bí mật (Secret key / service_role) và mật khẩu database **không** có trong code, file .md hay trên GitHub. File `.gitignore` chặn các file chứa thông tin bí mật.
-- Tổng tiền do **database tự tính** từ giá trong bảng món, không tin số tiền gửi lên từ trình duyệt.
-- Khách không cần tạo tài khoản: Supabase tự cấp tài khoản ẩn danh cho mỗi trình duyệt.
-
-### 3.5b. Kiểm tra toàn bộ quy trình (24/12/2026, trên database thật)
-
-| Vai trò | Đã thử | Kết quả |
-|---|---|---|
-| **Khách** | Quét mã bàn 8 → chọn món → tăng, giảm, bỏ món → gửi đơn, thanh toán QR → "Tôi đã thanh toán" | Đạt. Đơn tới quầy ngay, trạng thái "Chờ quầy xác nhận" |
-| Khách (bảo mật) | Tự sửa trạng thái đơn, sửa giá món, xem thống kê, khôi phục dữ liệu, xem đơn người khác | Bị database chặn hết; khách chỉ thấy đơn của mình |
-| **Nhân viên** | Nhận đơn → Pha chế → Sẵn sàng → Đã giao → Xác nhận nhận tiền → In hóa đơn → Trả bàn | Đạt. Chỉ thấy 3 mục: Đơn hàng, Sơ đồ, Mã QR bàn |
-| Nhân viên (bảo mật) | Sửa giá, thêm món, xóa bàn, xem doanh thu | Bị chặn |
-| Quy tắc giờ phục vụ | Đặt cơm trưa mang đi, giờ lấy 8:00 rồi 12:00 | 8:00 bị từ chối kèm giờ phục vụ của món; 12:00 đặt được |
-| Đăng nhập, nhóm món | Đăng nhập sai mật khẩu; xóa nhóm còn món | Báo sai rõ ràng; không cho xóa nhóm còn món |
-| **Quản trị** | Thêm, sửa giá, tạm hết, xóa món; thêm/xóa nhóm món; thêm/xóa bàn; tải ảnh lên kho; xem tổng quan, báo cáo; khôi phục dữ liệu mẫu | Đạt |
-| Lỗi tìm thấy | Quản trị không xóa được ảnh cũ trong kho ảnh (thiếu quyền xem danh sách file) | Đã sửa: thêm quy tắc "menu-images: quản trị xem" |
-
-### 3.6. Giao diện và hiệu ứng
-
-- Ảnh món là **ảnh chụp thật** (Wikimedia Commons, giấy phép cho dùng lại miễn phí), đã cắt sát vào món; nguồn ghi riêng trong `assets/menu/NGUON-ANH.md`, không hiện chữ bản quyền trên giao diện.
-- Phần mở đầu Trang Chủ là cảnh sông đổi theo giờ thật: sáng vàng nhạt, trưa trong, chiều hoàng hôn cam đỏ, tối có trăng sao; có tia nắng, mây, đàn chim và vệt nắng trên sông.
-- Hiệu ứng xoay quanh hình mặt nước của logo: mặt sông gợn sóng theo con trỏ và khi chạm, chữ "Bến Tư" trồi lên từ mặt nước, chuyển trang bằng màn nước, chiếc ghe chạy theo thanh cuộn, ảnh món nghiêng 3D có vệt sáng. Nút **Hiệu ứng** trên thanh menu để bật/tắt; tự tắt khi máy bật chế độ giảm chuyển động.
-- Đơn và bàn cập nhật **tức thì** giữa khách và quầy nhờ Supabase Realtime.
-
-### 3.7. Google Map
-
-Trang **Về Chúng Tôi** nhúng Google Map khu Bến Vân Đồn, Quận 4 (iframe, có `title` cho trình đọc màn hình).
-
----
-
-## 4. Các file .md và vai trò
-
-| File | Vai trò |
-|---|---|
-| **PRD.md** | *Product Requirements Document* – "bản yêu cầu sản phẩm": mục tiêu, người dùng, các trang, toàn bộ chức năng khách (F1–F9) và quầy (A1–A14), quy tắc nghiệp vụ, vai trò và quy trình chuẩn, thiết kế từng bảng database, quy tắc Row Level Security và khóa, tiêu chí nghiệm thu, đối chiếu với đề bài. Trả lời câu hỏi "làm **cái gì**". Mọi bước viết code đều dựa vào file này. |
-| **DESIGN.md** | "Sổ tay thiết kế": ý tưởng "Chiều trên bến", quy tắc dùng logo, bảng màu (đã kiểm tra độ tương phản), kiểu chữ, bố cục từng trang, mô tả từng thành phần giao diện (nút, sơ đồ bàn, hộp thanh toán, hóa đơn…), ảnh món, hiệu ứng, chất lượng tối thiểu và ghi chú quá trình thiết kế. Trả lời câu hỏi "trông **thế nào**", giúp các trang làm sau đồng bộ với trang làm trước. |
-| **README.md** | Giới thiệu dự án, cấu trúc thư mục và **hướng dẫn từng bước**: tạo database Supabase, tạo tài khoản quầy, gắn khóa public, đưa lên GitHub và bật GitHub Pages, in mã QR bàn. |
-| **BAO_CAO.md** | File này: báo cáo theo đúng các mục đề yêu cầu. |
-| **PROMPTS.md** | Nguyên văn từng prompt đã gửi cho trợ lý AI theo đúng thứ tự, kèm tóm tắt kết quả. |
-| `assets/menu/NGUON-ANH.md` | Nguồn và giấy phép của từng ảnh món. |
-
----
+| [PRD.md](PRD.md) | Bản yêu cầu sản phẩm: website làm gì, có trang nào, chức năng và database ra sao. AI dựa vào đây để viết code đúng yêu cầu. |
+| [DESIGN.md](DESIGN.md) | Quy định thiết kế: logo, màu, chữ, bố cục, hiệu ứng. Giúp mọi trang đồng bộ. |
+| [README.md](README.md) | Giới thiệu dự án và hướng dẫn cài đặt. |
+| [PROMPTS.md](PROMPTS.md) | Nguyên văn các prompt theo thứ tự và kết quả. |
+| [BAO_CAO.md](BAO_CAO.md) | Báo cáo dạng văn bản. |
+| [NGUON-ANH.md](assets/menu/NGUON-ANH.md) | Nguồn các ảnh món. |
 
 ## 5. Thứ tự các prompt và kết quả
 
-Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.md). Bảng dưới tóm tắt theo thứ tự.
+Bảng tóm tắt từng prompt theo thứ tự. Nguyên văn có trong [PROMPTS.md](PROMPTS.md).
 
-| # | Yêu cầu (tóm tắt) | Kết quả chính |
+| # | Prompt (tóm tắt) | Kết quả |
 |---|---|---|
 | 1 | Đọc đề, nêu yêu cầu dự án; tạo logo, PRD.md, DESIGN.md trước rồi dừng chờ duyệt | Đọc đề; **tạo logo** `logo-mark.svg`, `logo.svg`; viết PRD.md, DESIGN.md, PROMPTS.md |
 | 2 | Gửi thông tin dự án cũ để tham khảo; nhắc phải đưa lên GitHub và Supabase | Xác nhận cách nộp; dùng project Supabase mới, không dùng và không lưu thông tin cũ; khuyên đổi mật khẩu đã lộ |
@@ -232,3 +138,6 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 | 50 | Nộp báo cáo HTML được không hay bắt buộc PDF? | Đề không quy định; có cả .md, trang HTML và bản PDF |
 | 51 | Khôi phục dữ liệu mẫu | Đã khôi phục: 6 nhóm, 29 món, 12 bàn trống, 624 đơn mẫu trong 30 ngày |
 | 52 | Báo cáo ghi quá nhiều, viết lại ngắn gọn theo đúng nội dung đề yêu cầu, kèm hình | Báo cáo HTML và PDF còn đúng 5 mục của đề, bỏ các phần thừa |
+| 53 | Rút gọn BAO_CAO.md cho khớp bản HTML | BAO_CAO.md còn đúng 5 mục, cùng nội dung và hình với bản HTML |
+| 54 | Kiểm tra kỹ lại đã đủ yêu cầu đề bài chưa | Thử trên web thật: các trang, database, thêm/sửa/xóa, Google Map, GitHub đều đạt; sửa một lỗi nhỏ trong Console khi chuyển trang |
+| 55 | Thêm ngày nộp vào báo cáo; nộp 1 file HTML và 1 file PDF, nội dung khớp nhau | Thêm ngày nộp 24/12/2026; PDF xuất thẳng từ file HTML nên nội dung giống nhau |

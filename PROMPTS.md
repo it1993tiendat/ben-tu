@@ -992,3 +992,53 @@ sửa lại file báo cáo HTML lại
 
 - Viết lại báo cáo HTML và PDF chỉ còn đúng 5 mục trong phần "Nội dung báo cáo" của đề: mô tả dự án, các trang, chức năng, file .md, thứ tự prompt và kết quả; mỗi mục ngắn gọn, có hình.
 - Bỏ bảng yêu cầu và điểm, lỗi trừ điểm, kết quả kiểm thử, hạn chế và hướng phát triển; BAO_CAO.md cũng bỏ hai phần cuối này.
+
+---
+
+## Prompt 53 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+rút gọn luôn file BAO_CAO.md cho khớp bản HTML nhé
+```
+
+**Kết quả:**
+
+- Viết lại BAO_CAO.md cùng 5 mục, cùng nội dung và hình với bản HTML; giữ nguyên bảng prompt.
+
+---
+
+## Prompt 54 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+sau đó kiểm tra lại toàn bộ đã đủ dắp ứng yêu cầu đề bai  bài tap r đúng ko
+
+check kỹ nha
+```
+
+**Kết quả:**
+
+- Thử trên web thật: 35 link nội bộ ở Trang Chủ đều mở được, menu dẫn đúng trang, 29 món đọc từ Supabase, Google Map hiện đúng Bến Vân Đồn.
+- Bấm chọn món, tăng số lượng, xóa món: database đổi đúng từng bước (insert, update, delete).
+- GitHub công khai, đủ file .md, không có khóa bí mật trong lịch sử.
+- Sửa một lỗi nhỏ: Console báo lỗi khi trình duyệt bỏ qua hiệu ứng chuyển trang.
+
+---
+
+## Prompt 55 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+bở sung thêm ngày nộp báo cáo đồ án trong file HTML nộp báo cáo này dc ko
+tôi sẽ nộp cho thầy 1 file HTML , 1 FILE PDF
+cả 2 thống nhất nội dung khớp nhé
+```
+
+**Kết quả:**
+
+- Thêm "Ngày nộp: 24/12/2026" vào đầu báo cáo (HTML, PDF, BAO_CAO.md).
+- PDF được xuất thẳng từ file HTML nên hai file cùng nội dung.

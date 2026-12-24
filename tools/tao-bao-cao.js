@@ -35,7 +35,7 @@ code{font:600 .8125rem/1.4 'Be Vietnam Pro',sans-serif;background:#CFE0D7;paddin
 .brand img{width:36px}
 .cover h1{font-size:clamp(3.25rem,16.5vw,7rem);line-height:.92;margin:96px 0 34px;text-shadow:0 3px 24px rgba(13,36,34,.5)}
 .who{display:grid;gap:8px 28px;margin:0}
-.who div{display:grid;grid-template-columns:76px 1fr;gap:10px}
+.who div{display:grid;grid-template-columns:80px 1fr;gap:8px}
 .who dt{color:#B9CEC6}.who dd{margin:0;font-weight:600;overflow-wrap:anywhere}.who a{color:var(--vang);font-size:.9375rem;letter-spacing:-.01em}
 .toc{position:sticky;top:0;z-index:20;background:var(--suong);border-bottom:1px solid var(--ke)}
 .toc div{display:flex;gap:8px;overflow-x:auto;padding:9px 16px;scrollbar-width:none;max-width:992px;margin:auto}
@@ -55,7 +55,7 @@ figcaption{margin-top:9px;font-size:.9375rem;line-height:1.45;color:var(--chu)}f
 .prompts i{font:800 1rem/1.6 'Bricolage Grotesque',sans-serif;color:var(--cafe)}
 .prompts code{font:inherit;background:none;padding:0}.prompts b{font-weight:600}.prompts span{grid-column:2;color:var(--chu);overflow-wrap:anywhere}
 @media(min-width:760px){
- .cover{--hz:372px}.sun{left:74%;top:104px;width:160px}.cover h1{margin:190px 0 44px}.who{grid-template:auto auto/1fr 1.4fr;grid-auto-flow:column}
+ .cover{--hz:372px}.sun{left:74%;top:104px;width:160px}.cover h1{margin:190px 0 44px}.who{grid-template:auto auto auto/1fr 1.4fr;grid-auto-flow:column}
  .pics{grid-template-columns:repeat(4,1fr);gap:28px 18px}.pics.p3{grid-template-columns:repeat(3,1fr);max-width:760px}
  .rows div{display:grid;grid-template-columns:200px 1fr;gap:24px}.rows dd{margin:0}
  .prompts li{grid-template-columns:30px 1fr 1.3fr;gap:16px}.prompts span{grid-column:3}
@@ -96,6 +96,7 @@ const html = `<!DOCTYPE html>
 <dl class="who">
 <div><dt>Sinh viên</dt><dd>Trần Lê Tiến Đạt</dd></div>
 <div><dt>Lớp</dt><dd>AVC1_318C7N</dd></div>
+<div><dt>Ngày nộp</dt><dd>24/12/2026</dd></div>
 <div><dt>Website</dt><dd><a href="${WEB}">it1993tiendat.github.io/ben-tu</a></dd></div>
 <div><dt>GitHub</dt><dd><a href="${REPO}">github.com/it1993tiendat/ben-tu</a></dd></div>
 </dl>
