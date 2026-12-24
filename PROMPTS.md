@@ -1059,3 +1059,22 @@ Cần 1 file là dc dung k
 **Kết quả:**
 
 - Viết đoạn tin nhắn nộp bài kèm link GitHub và link website; khuyên đính kèm 1 file PDF là đủ.
+
+---
+
+## Prompt 57 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+có thể viết ngắn gọn hơn dc ko
+trong phần báo cáo mà file html hay file pdf là dẵ có đủ thông tin r đúng k
+và tôi hỏi thêm
+phần báo cáo có ghi rõ là Code đã gửi github
+còn db là bạn đã chọn super pase chưa
+```
+
+**Kết quả:**
+
+- Rút ngắn đoạn tin nhắn nộp bài.
+- Xem lại báo cáo: database Supabase đã ghi rõ; GitHub mới có link ở đầu báo cáo, chưa có câu ghi rõ mã nguồn đã đưa lên.
