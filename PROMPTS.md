@@ -582,3 +582,64 @@ Data luôn luôn có sẵn default
 - Trang đăng nhập quầy có 2 nút điền sẵn tài khoản mẫu.
 - Khách không cần tài khoản: mở Trang Chủ hoặc quét mã QR bàn là đóng vai khách.
 - Ghi tài khoản mẫu vào README, BAO_CAO, PRD.
+
+---
+
+## Prompt 29 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+Làm GitHub luôn
+```
+
+**Kết quả:**
+
+- Kiểm tra danh sách file trước khi đưa lên: không có khóa bí mật, mật khẩu database, đề bài PDF hay thư mục AgentKit.
+- Lưu bản đầu tiên vào Git, cài GitHub CLI, mở bước đăng nhập GitHub để bạn tự xác nhận.
+
+---
+
+## Prompt 30 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+code o dau toi ko thấy
+gmail hay tren dt tôi ko thấy code
+```
+
+**Kết quả:**
+
+- Giải thích mã đăng nhập một lần hiện trong tab Terminal (không gửi qua Gmail hay điện thoại) và chỉ cách nhập.
+
+---
+
+## Prompt 31 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+máy tính tôi có guthub dekstop đó
+ko dc hả
+```
+
+**Kết quả:**
+
+- GitHub Desktop cũng dùng được nhưng phải tự bấm nhiều bước; cách hiện tại chỉ còn nhập mã là xong, nên làm tiếp.
+
+---
+
+## Prompt 32 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+(gửi ảnh chụp trang GitHub "Congratulations, you're all set!")
+```
+
+**Kết quả:**
+
+- Tạo repo công khai <https://github.com/it1993tiendat/ben-tu> và đẩy code lên.
+- Bật GitHub Pages: website <https://it1993tiendat.github.io/ben-tu/>.
+- Điền link website và mã nguồn vào README.md, BAO_CAO.md.

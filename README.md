@@ -4,7 +4,8 @@ Website và ứng dụng gọi món cho **Bến Tư**, một quán cà phê hư 
 
 - **Sinh viên:** Trần Lê Tiến Đạt – lớp **AVC1_318C7N**
 - **Công nghệ:** HTML, CSS, JavaScript thuần · Supabase (database, đăng nhập, kho ảnh, realtime) · GitHub Pages
-- **Website:** `https://<tên-tài-khoản>.github.io/<tên-repo>/` *(điền sau khi bật GitHub Pages, xem Bước 4)*
+- **Website:** <https://it1993tiendat.github.io/ben-tu/> · **Quầy:** <https://it1993tiendat.github.io/ben-tu/admin.html>
+- **Mã nguồn:** <https://github.com/it1993tiendat/ben-tu>
 
 ![Logo Bến Tư](assets/logo.svg)
 

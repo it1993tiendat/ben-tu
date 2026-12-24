@@ -8,8 +8,8 @@
 | **Lớp** | AVC1_318C7N |
 | **Đề tài** | Website quán cà phê hư cấu "Bến Tư", ven sông Quận 4, TP.HCM, có ứng dụng gọi món tại bàn |
 | **Ngày nộp** | 27/12/2026 |
-| **Website** | `https://<tên-tài-khoản>.github.io/<tên-repo>/` *(điền sau khi bật GitHub Pages)* |
-| **Mã nguồn (GitHub, công khai)** | `https://github.com/<tên-tài-khoản>/<tên-repo>` *(điền sau khi tạo repo)* |
+| **Website** | <https://it1993tiendat.github.io/ben-tu/> |
+| **Mã nguồn (GitHub, công khai)** | <https://github.com/it1993tiendat/ben-tu> |
 | **Đăng nhập thử** | Quản trị: `quantri@example.com` / `BenTu2026` · Nhân viên: `nhanvien@example.com` / `BenTu2026` · Khách: không cần đăng nhập |
 | **Công cụ hỗ trợ** | Trợ lý AI Claude (Claude Code), xem [PROMPTS.md](PROMPTS.md) |
 
@@ -184,6 +184,7 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 | 21 | Hỏi logic đã đúng chưa; quét mã là vào thực đơn ngay, Trang Chủ có mã QR để quét đặt món | Rà lại luồng; quét mã bàn mở thẳng thực đơn; khối mã QR trên Trang Chủ; thanh giỏ hàng nổi trên điện thoại |
 | 22–25 | Hỏi đưa lên mạng thì điện thoại quét có ra món không; bắt đầu làm Supabase | Giải thích cần cả GitHub Pages và Supabase; tạo project `ben-tu`, bật đăng nhập ẩn danh |
 | 26–28 | Dữ liệu mặc định, hóa đơn giả lập 30 ngày, tài khoản mẫu Quản trị/Nhân viên; tự chạy SQL | Thêm hàm tạo dữ liệu mặc định, nút khôi phục, 2 tài khoản mẫu; sửa lỗi ký tự trong schema.sql; chạy trên Supabase thật: 29 món, 12 bàn, 635 đơn; thử đặt đơn và đăng nhập quầy thành công |
+| 29–32 | Đưa lên GitHub | Kiểm tra không lọt thông tin bí mật; tạo repo công khai `ben-tu`, bật GitHub Pages, điền link vào báo cáo |
 
 ---
 
