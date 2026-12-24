@@ -26,8 +26,8 @@
       <div id="login-msg"></div>
       <form id="login-form" novalidate>
         <div class="field">
-          <label for="l-email">Email</label>
-          <input id="l-email" name="email" type="email" autocomplete="username" required>
+          <label for="l-email">Tên đăng nhập hoặc email</label>
+          <input id="l-email" name="email" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
         </div>
         <div class="field">
           <label for="l-pass">Mật khẩu</label>
@@ -36,7 +36,14 @@
         <button class="btn" type="submit" id="login-btn" style="width:100%">Đăng nhập</button>
       </form>
       <div class="demo-login">
-        <p class="small">Tài khoản mẫu (mật khẩu <b>BenTu2026</b>):</p>
+        <p class="small"><b>Tài khoản mẫu</b>: bấm một nút để vào ngay, hoặc gõ tay.</p>
+        <table class="demo-table">
+          <thead><tr><th scope="col">Vai trò</th><th scope="col">Tên đăng nhập</th><th scope="col">Mật khẩu</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Quản trị</th><td><code>quantri</code></td><td><code>BenTu2026</code></td></tr>
+            <tr><th scope="row">Nhân viên</th><td><code>nhanvien</code></td><td><code>BenTu2026</code></td></tr>
+          </tbody>
+        </table>
         <div class="demo-login-btns">
           <button type="button" class="btn btn--ghost btn--sm" data-demo="quantri@example.com">Quản trị</button>
           <button type="button" class="btn btn--ghost btn--sm" data-demo="nhanvien@example.com">Nhân viên</button>

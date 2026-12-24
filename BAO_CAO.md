@@ -10,7 +10,7 @@
 | **Ngày nộp** | 27/12/2026 |
 | **Website** | <https://it1993tiendat.github.io/ben-tu/> |
 | **Mã nguồn (GitHub, công khai)** | <https://github.com/it1993tiendat/ben-tu> |
-| **Đăng nhập thử** | Quản trị: `quantri@example.com` / `BenTu2026` · Nhân viên: `nhanvien@example.com` / `BenTu2026` · Khách: không cần đăng nhập |
+| **Đăng nhập thử** | Bấm **Quản trị** trên thanh đầu trang. Quản trị: `quantri` / `BenTu2026` · Nhân viên: `nhanvien` / `BenTu2026` · Khách: không cần đăng nhập |
 | **Công cụ hỗ trợ** | Trợ lý AI Claude (Claude Code), xem [PROMPTS.md](PROMPTS.md) |
 
 ---
@@ -185,6 +185,7 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 | 22–25 | Hỏi đưa lên mạng thì điện thoại quét có ra món không; bắt đầu làm Supabase | Giải thích cần cả GitHub Pages và Supabase; tạo project `ben-tu`, bật đăng nhập ẩn danh |
 | 26–28 | Dữ liệu mặc định, hóa đơn giả lập 30 ngày, tài khoản mẫu Quản trị/Nhân viên; tự chạy SQL | Thêm hàm tạo dữ liệu mặc định, nút khôi phục, 2 tài khoản mẫu; sửa lỗi ký tự trong schema.sql; chạy trên Supabase thật: 29 món, 12 bàn, 635 đơn; thử đặt đơn và đăng nhập quầy thành công |
 | 29–32 | Đưa lên GitHub | Kiểm tra không lọt thông tin bí mật; tạo repo công khai `ben-tu`, bật GitHub Pages, điền link vào báo cáo |
+| 33 | Nút Quản trị lên đầu trang; ghi rõ tài khoản mẫu | Nút Quản trị trên thanh đầu trang; bảng tài khoản `quantri` / `nhanvien`, mật khẩu `BenTu2026`; đăng nhập bằng tên ngắn |
 
 ---
 

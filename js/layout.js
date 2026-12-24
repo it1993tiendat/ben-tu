@@ -63,6 +63,7 @@
           ${PAGES.map((p) => p.key === 'cart'
             ? `<li><a class="nav-cart" href="${p.href}"${isCurrent(p)}>${p.label} <span class="cart-count" data-cart-count hidden>0</span></a></li>`
             : `<li><a href="${p.href}"${isCurrent(p)}>${p.label}</a></li>`).join('')}
+          <li><a class="nav-admin" href="admin.html">Quản trị</a></li>
         </ul>
       </nav>`;
 

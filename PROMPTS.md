@@ -643,3 +643,30 @@ ko dc hả
 - Tạo repo công khai <https://github.com/it1993tiendat/ben-tu> và đẩy code lên.
 - Bật GitHub Pages: website <https://it1993tiendat.github.io/ben-tu/>.
 - Điền link website và mã nguồn vào README.md, BAO_CAO.md.
+
+---
+
+## Prompt 33 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+tôi quét bằng điện thoại thử rồi, ra menu ok
+mà cái quản quản trị để phía trên dc ko
+
+
+Tài khoản mẫu (mật khẩu BenTu2026):
+ko phải email nhé
+ghi rõ luôn cho tôi admin là gì
+pass là gì nhé
+tôi vừa thử ko vào dc
+```
+
+(kèm ảnh chụp link "Quản trị" ở chân trang và trang đăng nhập)
+
+**Kết quả:**
+
+- Thêm nút **Quản trị** trên thanh đầu mọi trang (trên điện thoại nằm trong menu ☰); vẫn giữ link ở chân trang.
+- Trang đăng nhập có bảng ghi rõ: Quản trị `quantri` / `BenTu2026`, Nhân viên `nhanvien` / `BenTu2026`, kèm 2 nút vào ngay.
+- Ô đăng nhập nhận tên ngắn (`quantri`), tự thêm phần `@example.com`; báo lỗi sai tài khoản có nhắc tài khoản mẫu.
+- Lý do lần trước không vào được: ô Email bị gõ `BenTu2026` (là mật khẩu).

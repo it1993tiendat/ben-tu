@@ -108,7 +108,7 @@ Mọi trang khách có chân trang với địa chỉ, giờ mở cửa và link
 | A11 | **Mã QR bàn**: tạo và in mã QR cho mọi bàn trong sơ đồ | SELECT `cafe_tables` |
 | A12 | **Sơ đồ quán**: xem bàn theo khu (Hiên sông, Trong nhà, Sân thượng), số bàn trống, số khách đang ngồi; mỗi bàn có khách hiện số khách, ngồi bao lâu, số đơn, tiền chưa thu; nút **Có khách** (khách vào chưa gọi món), **+/− khách**, **Trả bàn** (khách về). Quản trị thêm hoặc xóa bàn | SELECT / **UPDATE** / INSERT / DELETE `cafe_tables` |
 | A13 | **Khôi phục dữ liệu mẫu** (Tổng quan, chỉ Quản trị): xóa món, bàn, đơn rồi tạo lại dữ liệu mặc định gồm hóa đơn giả lập 30 ngày | RPC `reset_demo_data` |
-| A14 | **Tài khoản mẫu**: `quantri@example.com` (Quản trị) và `nhanvien@example.com` (Nhân viên), mật khẩu `BenTu2026`; trang đăng nhập có nút điền sẵn | `auth.users` |
+| A14 | **Tài khoản mẫu**: tên đăng nhập `quantri` (Quản trị) và `nhanvien` (Nhân viên), mật khẩu `BenTu2026` (email đầy đủ `…@example.com` cũng được); trang đăng nhập có bảng tài khoản và nút vào ngay; nút **Quản trị** trên thanh đầu mọi trang | `auth.users` |
 
 ### 5.3. Quy tắc nghiệp vụ
 

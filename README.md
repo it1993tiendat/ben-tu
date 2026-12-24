@@ -59,12 +59,13 @@ Quyền do **database** kiểm tra (Row Level Security), không chỉ ẩn nút 
 
 Database đã có sẵn dữ liệu, mở web là dùng được ngay:
 
-| Vai trò | Cách vào | Email | Mật khẩu |
+| Vai trò | Cách vào | Tên đăng nhập | Mật khẩu |
 |---|---|---|---|
 | **Khách** | Mở Trang Chủ hoặc quét mã QR bàn, không cần đăng nhập | – | – |
-| **Quản trị** | `admin.html` → nút **Quản trị** | `quantri@example.com` | `BenTu2026` |
-| **Nhân viên** | `admin.html` → nút **Nhân viên** | `nhanvien@example.com` | `BenTu2026` |
+| **Quản trị** | `admin.html` → nút **Quản trị** | `quantri` | `BenTu2026` |
+| **Nhân viên** | `admin.html` → nút **Nhân viên** | `nhanvien` | `BenTu2026` |
 
+- Nút **Quản trị** nằm trên thanh đầu mọi trang. Tên đăng nhập gõ ngắn (`quantri`) hoặc đầy đủ (`quantri@example.com`) đều được.
 - Dữ liệu mặc định: 6 nhóm món, 29 món có ảnh, 12 bàn, và **hóa đơn giả lập 30 ngày gần nhất** (khoảng 600 đơn) để trang báo cáo có số liệu.
 - **Lỡ xóa hết dữ liệu?** Đăng nhập Quản trị → **Tổng quan** → **Khôi phục dữ liệu mẫu**. Database xóa món, bàn, đơn hiện có rồi tạo lại toàn bộ dữ liệu mặc định. Hai tài khoản mẫu không bị xóa (mất thì tự tạo lại).
 - Hai tài khoản mẫu được công khai có chủ đích để giáo viên đăng nhập thử. Ai đăng nhập cũng chỉ làm được trong phạm vi vai trò; dữ liệu hỏng thì bấm khôi phục.

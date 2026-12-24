@@ -568,3 +568,10 @@ dialog.confirm .actions { display: flex; justify-content: flex-end; gap: 10px; m
 }
 @keyframes bar-in { from { transform: translateY(120%); } }
 .calm .cart-bar { animation: none !important; }
+
+/* Nút Quản trị trên thanh đầu trang */
+.nav-links .nav-admin { margin-left: 6px; border: 1.5px solid var(--nuoc-kenh); color: var(--nuoc-kenh); font-weight: 600; padding-block: 8px; }
+.nav-links .nav-admin:hover { background: var(--nuoc-kenh); color: #fff; }
+@media (max-width: 760px) {
+  .nav-links .nav-admin { margin: 8px 0 0; text-align: center; }
+}

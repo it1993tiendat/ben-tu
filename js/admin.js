@@ -120,9 +120,11 @@
 
   $('login-form').addEventListener('submit', async (e) => {
     e.preventDefault();
-    const email = $('l-email').value.trim();
+    // Gõ tên ngắn (quantri, nhanvien) thì tự thêm phần @example.com
+    let email = $('l-email').value.trim().toLowerCase();
+    if (email && !email.includes('@')) email += '@example.com';
     const password = $('l-pass').value;
-    if (!email || !password) return msg($('login-msg'), 'Nhập email và mật khẩu.', 'error');
+    if (!email || !password) return msg($('login-msg'), 'Nhập tên đăng nhập và mật khẩu.', 'error');
     const btn = $('login-btn');
     btn.classList.add('is-loading');
     try {
