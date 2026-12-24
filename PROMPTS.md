@@ -777,3 +777,49 @@ dây dau phải bán sản pham dau mà dùng từ giỏ hàng
 **Kết quả:**
 
 - Đổi mọi chữ khách nhìn thấy: "Giỏ hàng" → **"Món đã chọn"**, "Thêm vào giỏ" → **"Chọn món"**, "Xem giỏ, gửi đơn" → **"Xem món, gửi đơn"**, thông báo "Đã chọn … (N phần)", hộp hỏi "Bỏ món này?"; biểu tượng túi mua hàng → tờ phiếu gọi món. File vẫn là `cart.html` (trang Giỏ hàng theo đề bài), báo cáo ghi rõ.
+
+---
+
+## Prompt 40 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+cập nhật realtime chưa
+Đẩy dữ liệu github và db luôn r đúng k
+```
+
+**Kết quả:**
+
+- GitHub đã khớp với máy. Chạy lại `schema.sql` bản mới nhất lên Supabase (giữ nguyên dữ liệu: 663 đơn, 29 món, 12 bàn).
+- Realtime bật cho bảng `orders` và `cafe_tables`. Thử thật bằng 2 tab: khách gửi đơn BT-0664 → quầy hiện ngay không tải lại; quầy bấm "Nhận đơn" → máy khách tự đổi "Đang pha chế"; sơ đồ quán tự báo bàn 2 có khách.
+
+---
+
+## Prompt 41 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+© 2026 Bến Tư · Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N)
+Nộp đồ án tốt nghiệp môn - Ngày hôm nay ghi ra
+```
+
+**Kết quả:**
+
+- Chân trang thêm dòng "Nộp đồ án tốt nghiệp môn – Ngày 24/12/2026"; bìa BAO_CAO ghi ngày nộp 24/12/2026.
+
+---
+
+## Prompt 42 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+vậy tôi thử tự dùng dt quét mã -> tôi thử tư dat món ->
+ban tự vào xem quan quản tri hay trang nhân viên có thấy tôi gọi ko nhé hỉu ý tôi k
+```
+
+**Kết quả:**
+
+- Mở trang quầy trên web thật để xem đơn bạn gửi từ điện thoại (kết quả ghi ở câu trả lời).
