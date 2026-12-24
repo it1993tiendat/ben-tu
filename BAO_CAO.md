@@ -230,6 +230,7 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 | 48 | Đọc kỹ đề, có cần Cloudflare không? | Đối chiếu lại toàn bộ đề; GitHub Pages là đủ |
 | 49 | Bổ sung cho đủ yêu cầu | Tách từng prompt thành từng dòng, sửa chỗ cũ trong báo cáo |
 | 50 | Nộp báo cáo HTML được không hay bắt buộc PDF? | Đề không quy định; có cả .md, trang HTML và bản PDF |
+| 51 | Khôi phục dữ liệu mẫu | Đã khôi phục: 6 nhóm, 29 món, 12 bàn trống, 624 đơn mẫu trong 30 ngày |
 
 ---
 

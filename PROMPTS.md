@@ -950,3 +950,18 @@ hay bat buoc Pdf hay nội dung k nói đến
 **Kết quả:**
 
 - Đề không quy định định dạng, chỉ yêu cầu link GitHub có báo cáo, source code và link website. Báo cáo có ở 2 dạng: BAO_CAO.md và trang `bao-cao.html`; tạo thêm bản HTML một file và bản PDF để gửi trực tiếp khi cần.
+
+---
+
+## Prompt 51 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+bạn khôi phục dữ liệu mẫu giúp tôi luôn nhé
+```
+
+**Kết quả:**
+
+- Kiểm tra trước khi xóa: thực đơn và bàn vẫn nguyên mặc định, các đơn ngoài dữ liệu mẫu đều là đơn thử.
+- Khôi phục trên database thật: 6 nhóm, 29 món, 12 bàn trống, 624 đơn mẫu trải đều 30 ngày (25/11–24/12/2026), không còn đơn thử.
