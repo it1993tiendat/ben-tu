@@ -1042,3 +1042,20 @@ cả 2 thống nhất nội dung khớp nhé
 
 - Thêm "Ngày nộp: 24/12/2026" vào đầu báo cáo (HTML, PDF, BAO_CAO.md).
 - PDF được xuất thẳng từ file HTML nên hai file cùng nội dung.
+
+---
+
+## Prompt 56 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+viết cho tôi đoạn gửi báo cáo nhé
+file tôi se dinh kèm
+theo bạn toi dinh kèm html hay pdf
+Cần 1 file là dc dung k
+```
+
+**Kết quả:**
+
+- Viết đoạn tin nhắn nộp bài kèm link GitHub và link website; khuyên đính kèm 1 file PDF là đủ.
