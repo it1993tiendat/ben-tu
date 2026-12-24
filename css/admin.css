@@ -333,3 +333,7 @@ body[data-role='staff'] .admin-only { display: none !important; }
 .report-grid b { white-space: nowrap; }
 @media (max-width: 480px) { .report-grid b { font-size: 1.25rem; } .report-grid div { padding: 12px; } }
 @media (max-width: 860px) { .side-count { right: auto; left: calc(50% + 7px); top: 3px; min-width: 19px; height: 19px; padding: 0 5px; font-size: .6875rem; } }
+/* Tổng quan trên điện thoại: số tiền một dòng, cột tên món đủ rộng */
+.stat b { white-space: nowrap; }
+@media (max-width: 480px) { .stats { gap: 18px 14px; } .stat b { font-size: 1.75rem; } }
+@media (max-width: 760px) { .report-table tr { grid-template-columns: 1fr auto 92px; } .report-table td:last-child { text-align: right; } }

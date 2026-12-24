@@ -14,6 +14,7 @@ AgentKit*.zip
 
 # Đề bài của giảng viên: không cần đưa lên repo công khai
 *.pdf
+!nop-bai/*.pdf
 
 # Cấu hình riêng của trình soạn thảo / trợ lý
 .claude/

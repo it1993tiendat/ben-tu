@@ -5,6 +5,7 @@ Website và ứng dụng gọi món cho **Bến Tư**, một quán cà phê hư 
 - **Sinh viên:** Trần Lê Tiến Đạt – lớp **AVC1_318C7N**
 - **Công nghệ:** HTML, CSS, JavaScript thuần · Supabase (database, đăng nhập, kho ảnh, realtime) · GitHub Pages
 - **Website:** <https://it1993tiendat.github.io/ben-tu/> · **Quầy:** <https://it1993tiendat.github.io/ben-tu/admin.html>
+- **Báo cáo có ảnh chụp:** <https://it1993tiendat.github.io/ben-tu/bao-cao.html> (bản văn bản: [BAO_CAO.md](BAO_CAO.md))
 - **Mã nguồn:** <https://github.com/it1993tiendat/ben-tu>
 
 ![Logo Bến Tư](assets/logo.svg)
@@ -90,6 +91,8 @@ Database đã có sẵn dữ liệu, mở web là dùng được ngay:
 ├── supabase/
 │   ├── schema.sql       tạo toàn bộ database + dữ liệu mẫu
 │   └── make-admin.sql   gắn vai trò Quản trị / Nhân viên
+├── bao-cao.html         Báo cáo có ảnh chụp (tạo bằng tools/tao-bao-cao.js)
+├── nop-bai/             Báo cáo bản PDF và bản HTML một file
 └── PRD.md, DESIGN.md, README.md, BAO_CAO.md, PROMPTS.md
 ```
 

@@ -14,7 +14,7 @@ Bốn nguyên tắc:
 
 1. **Đường mặt nước là điểm nhấn duy nhất.** Phần mở đầu Trang Chủ có một đường chân trời chia trời và nước; tên quán in phía trên, bóng của nó in ngược, mờ dần dưới nước. Chỗ "táo bạo" chỉ có ở đây, phần còn lại giữ yên tĩnh.
 2. **Thực đơn đọc như tấm bảng giá treo ở quán**, không phải lưới thẻ sản phẩm: mỗi món một dòng, tên bên trái, giá bên phải, nối bằng hàng chấm.
-3. **Viết như người bán quán nói chuyện**: câu ngắn, rõ, không quảng cáo quá lời. Nút ghi đúng việc nó làm ("Thêm vào giỏ", "Đặt món").
+3. **Viết như người bán quán nói chuyện**: câu ngắn, rõ, không quảng cáo quá lời. Nút ghi đúng việc nó làm ("Chọn món", "Gửi đơn tới quầy").
 4. **Trang quản trị là "quầy pha chế"**: cùng màu, cùng logo với trang khách nhưng dày thông tin hơn, ưu tiên đọc nhanh và bấm nhanh. Đơn mới phải nổi bật nhất.
 
 ## 2. Logo
@@ -143,9 +143,9 @@ Máy tính
                                           ← nút lọc nhóm, cuộn ngang trên điện thoại
 
   Điểm tâm sáng          phục vụ 6:00 – 10:30   ← tên nhóm + giờ phục vụ
-  ┌──┐ Bánh mì ốp la ............. 35.000 ₫  [Thêm vào giỏ]
+  ┌──┐ Bánh mì ốp la ............. 35.000 ₫  [ + ]
   └──┘ hai trứng, pa-tê, đồ chua       Xem chi tiết
-  ┌──┐ Hủ tiếu Nam Vang .......... 55.000 ₫  [Thêm vào giỏ]
+  ┌──┐ Hủ tiếu Nam Vang .......... 55.000 ₫  [ + ]
   └──┘ ...
   (2 cột trên máy tính, 1 cột trên điện thoại)
 
@@ -201,7 +201,7 @@ Trục "Một ngày ở Bến Tư" là một trình tự thời gian thật nên
   │ (khung vòm) │   Mô tả dài
   └─────────────┘   Thành phần: ...
                     Số lượng  [–] 1 [+]
-                    [ Thêm vào giỏ ]
+                    [ Chọn món ]
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
   Gọi kèm cũng ngon                        (3 món cùng nhóm hoặc đồ uống)
 ```
@@ -430,3 +430,10 @@ Bản nháp đầu tiên rơi vào lối quen "nền kem + nâu cà phê + font 
 - **Thanh đầu trang:** tên quán một dòng, nút hiệu ứng chỉ còn biểu tượng ✦ trên điện thoại và máy tính bảng.
 - **Từ ngữ:** quán gọi món nên không dùng "giỏ hàng": trang ghi **"Món đã chọn"**, nút **"Chọn món"**, thanh nổi **"Xem món, gửi đơn"**, biểu tượng là tờ phiếu gọi món thay cho túi mua hàng.
 - **Trang đăng nhập quầy:** 3 nút to, mỗi nút một việc: "Bấm vào đây để vào trang Quản trị / Nhân viên / Khách (gọi món)", ghi sẵn tên đăng nhập và mật khẩu mẫu. Ô nhập tay để trong mục gập "Đăng nhập bằng tài khoản khác".
+
+### Cảnh sông theo buổi và trang báo cáo (24/12/2026)
+
+- **Màu trời theo buổi:** sáng (xanh lam nhạt → vàng), trưa (xanh ngọc → vàng kem), chiều (xanh đêm → nâu đỏ → cam), tối (xanh đen, trăng sao, cửa sổ sáng đèn). Mặt nước lấy một phần màu chân trời để trời và sông ăn nhập nhau.
+- **Lớp hình:** tia nắng, mây, đàn chim, dãy phố xa, kho cảng, chữ "Bến Tư", bóng chữ cắt sọc trên nước, vệt nắng, ghe, cọc bến. Trên điện thoại dãy phố phóng to gấp đôi, chữ cao gần 1/3 bề ngang màn hình.
+- **Về Chúng Tôi:** ba cửa vòm (phin cà phê, logo, cơm tấm) đứng trên một đường mặt nước; mỗi buổi trong "Một ngày ở Bến Tư" có ảnh món.
+- **Báo cáo (`bao-cao.html`):** cùng màu, chữ và logo với website; ảnh chụp màn hình xếp thành dải vuốt ngang; prompt gập lại, bấm để mở; in ra PDF được.

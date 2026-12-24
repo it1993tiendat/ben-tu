@@ -117,7 +117,7 @@
         </div>
         <div class="footer-note">
           <span>© 2026 Bến Tư · Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N)</span>
-          <span>Nộp đồ án tốt nghiệp môn – Ngày 24/12/2026</span>
+          <span>Nộp đồ án tốt nghiệp môn – Ngày 24/12/2026 · <a href="bao-cao.html">Báo cáo đồ án</a></span>
         </div>
       </div>`;
   }

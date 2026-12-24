@@ -62,9 +62,9 @@ Thanh menu (ở đầu mọi trang khách): **Logo Bến Tư** (bấm về Trang
 
 | Trang | File | Nội dung chính |
 |---|---|---|
-| Trang Chủ | `index.html` | Phần mở đầu với logo và hình mặt sông; dải "Đang phục vụ" cho biết buổi hiện tại (sáng/trưa/chiều/tối); thực đơn chia 6 nhóm, có nút lọc theo nhóm; mỗi món có tên, giá, mô tả ngắn, nút "Thêm vào giỏ" và link "Xem chi tiết"; giờ mở cửa |
+| Trang Chủ | `index.html` | Phần mở đầu với logo và hình mặt sông; dải "Đang phục vụ" cho biết buổi hiện tại (sáng/trưa/chiều/tối); thực đơn chia 6 nhóm, có nút lọc theo nhóm; mỗi món có tên, giá, mô tả ngắn, nút chọn món và link "Xem chi tiết"; giờ mở cửa |
 | Về Chúng Tôi | `about.html` | Câu chuyện quán, một ngày ở Bến Tư (sáng, trưa, chiều, tối), ba điều quán giữ, giờ mở cửa, địa chỉ, **Google Map nhúng** khu Bến Vân Đồn |
-| Chi tiết món | `detail.html?id=<mã món>` | Ảnh/hình minh họa, tên, giá, giờ phục vụ, mô tả, thành phần, chọn số lượng, nút "Thêm vào giỏ", gợi ý món cùng nhóm. Mã món sai: báo không tìm thấy, có nút quay lại thực đơn |
+| Chi tiết món | `detail.html?id=<mã món>` | Ảnh/hình minh họa, tên, giá, giờ phục vụ, mô tả, thành phần, chọn số lượng, nút "Chọn món", gợi ý món cùng nhóm. Mã món sai: báo không tìm thấy, có nút quay lại thực đơn |
 | Giỏ hàng | `cart.html` | Danh sách món đã chọn, tăng/giảm số lượng, xóa, tổng tiền, form đặt hàng; sau khi đặt: hiện mã đơn. Mục "Đơn của bạn": các đơn đã đặt từ trình duyệt này và trạng thái hiện tại |
 | Quản trị | `admin.html` | Màn hình đăng nhập; sau khi đăng nhập có 4 mục: Tổng quan, Đơn hàng, Thực đơn, Nhóm món (chi tiết ở mục 5.2) |
 
@@ -315,36 +315,38 @@ Cấu trúc thư mục dự kiến:
 
 ## 8. Thế nào là "xong" (tiêu chí nghiệm thu)
 
+*Đã kiểm tra trên database và website thật ngày 24/12/2026.*
+
 **Trang khách**
 
-- [ ] Cả 4 trang khách mở được trên GitHub Pages, không lỗi trong Console.
-- [ ] Từ bất kỳ trang nào, bấm từng mục menu đều tới đúng trang; bấm logo về Trang Chủ.
-- [ ] Thực đơn hiện đủ 6 nhóm từ Supabase; nhóm của buổi hiện tại đứng đầu.
-- [ ] Thêm món → thấy dòng mới trong bảng `cart_items` trên Supabase.
-- [ ] Đổi số lượng → cột `quantity` đổi theo. Xóa món → dòng biến mất.
-- [ ] Đặt cơm trưa với giờ lấy 8:00 → bị từ chối kèm lời giải thích; đổi sang 12:00 → đặt được.
-- [ ] Đặt hàng → có dòng mới trong `orders`, giỏ trống, hiện mã đơn, đơn xuất hiện ở "Đơn của bạn".
-- [ ] Mở trình duyệt ẩn danh khác → giỏ và đơn riêng, không thấy của trình duyệt kia.
+- [x] Cả 4 trang khách mở được trên GitHub Pages, không lỗi trong Console.
+- [x] Từ bất kỳ trang nào, bấm từng mục menu đều tới đúng trang; bấm logo về Trang Chủ.
+- [x] Thực đơn hiện đủ 6 nhóm từ Supabase; nhóm của buổi hiện tại đứng đầu.
+- [x] Thêm món → thấy dòng mới trong bảng `cart_items` trên Supabase.
+- [x] Đổi số lượng → cột `quantity` đổi theo. Xóa món → dòng biến mất.
+- [x] Đặt cơm trưa với giờ lấy 8:00 → bị từ chối kèm lời giải thích; đổi sang 12:00 → đặt được.
+- [x] Đặt hàng → có dòng mới trong `orders`, giỏ trống, hiện mã đơn, đơn xuất hiện ở "Đơn của bạn".
+- [x] Mở trình duyệt ẩn danh khác → giỏ và đơn riêng, không thấy của trình duyệt kia.
 
 **Trang quản trị**
 
-- [ ] Chưa đăng nhập thì chỉ thấy màn hình đăng nhập. Đăng nhập sai báo lỗi rõ ràng.
-- [ ] Đặt một đơn ở trang khách → đơn hiện ngay ở trang quản trị, không cần tải lại.
-- [ ] Đổi trạng thái đơn → trang "Đơn của bạn" phía khách thấy trạng thái mới.
-- [ ] Thêm món mới (kèm ảnh) → món hiện ở Trang Chủ. Sửa giá → giá mới hiện. Xóa món → món biến mất.
-- [ ] Tắt "Còn hàng" → Trang Chủ hiện "Tạm hết", không thêm vào giỏ được.
-- [ ] Thêm/sửa nhóm món hoạt động; không xóa được nhóm còn món.
-- [ ] Tổng quan hiện đúng số đơn và doanh thu hôm nay.
-- [ ] Khách (ẩn danh) gọi thẳng API sửa món hoặc xem đơn người khác → bị RLS chặn.
+- [x] Chưa đăng nhập thì chỉ thấy màn hình đăng nhập. Đăng nhập sai báo lỗi rõ ràng.
+- [x] Đặt một đơn ở trang khách → đơn hiện ngay ở trang quản trị, không cần tải lại.
+- [x] Đổi trạng thái đơn → trang "Đơn của bạn" phía khách thấy trạng thái mới.
+- [x] Thêm món mới (kèm ảnh) → món hiện ở Trang Chủ. Sửa giá → giá mới hiện. Xóa món → món biến mất.
+- [x] Tắt "Còn hàng" → Trang Chủ hiện "Tạm hết", không thêm vào giỏ được.
+- [x] Thêm/sửa nhóm món hoạt động; không xóa được nhóm còn món.
+- [x] Tổng quan hiện đúng số đơn và doanh thu hôm nay.
+- [x] Khách (ẩn danh) gọi thẳng API sửa món hoặc xem đơn người khác → bị RLS chặn.
 
 **Chung**
 
-- [ ] RLS bật trên cả 4 bảng; trong repo không có khóa bí mật hay mật khẩu.
-- [ ] Google Map hiện đúng khu Bến Vân Đồn.
-- [ ] Logo `assets/logo.svg` / `logo-mark.svg` xuất hiện ở menu, footer, favicon của mọi trang và ở trang quản trị.
-- [ ] Giao diện dùng được trên điện thoại (rộng 360px), kể cả trang quản trị.
-- [ ] Đủ file PRD.md, DESIGN.md, README.md, BAO_CAO.md, PROMPTS.md.
-- [ ] Repo GitHub để chế độ Public.
+- [x] RLS bật trên cả 5 bảng; trong repo không có khóa bí mật hay mật khẩu.
+- [x] Google Map hiện đúng khu Bến Vân Đồn.
+- [x] Logo `assets/logo.svg` / `logo-mark.svg` xuất hiện ở menu, footer, favicon của mọi trang và ở trang quản trị.
+- [x] Giao diện dùng được trên điện thoại (rộng 360px), kể cả trang quản trị.
+- [x] Đủ file PRD.md, DESIGN.md, README.md, BAO_CAO.md, PROMPTS.md.
+- [x] Repo GitHub để chế độ Public.
 
 ## 9. Đối chiếu với đề bài
 

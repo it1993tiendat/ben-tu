@@ -854,3 +854,99 @@ Check thử xem khớp thông tin ko nhé
 
 - Khớp hoàn toàn giữa điện thoại và quầy: BT-0665, Bàn 3, tiền mặt chưa trả, 136.000 ₫, trạng thái Mới. Món: 1 Cơm tấm sườn bì chả 55.000 ₫, 1 Cà phê cốt dừa 49.000 ₫, 1 Trà tắc xí muội 32.000 ₫ (cộng đúng 136.000 ₫).
 - Sơ đồ quán tự chuyển Bàn 3 sang "Có khách", "Chưa thu 136.000 ₫". Chân trang ngày nộp đã lên web thật.
+
+---
+
+## Prompt 45 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+sau khi oke mọi thứ
+viết cho tôi 1 trang báo cáp do án tôt nghiệp đầy đủ chi tiết
+có hình ảnh thông tin chụp hình nhé
+chế độ xem qua dt là chủ yếu nhá
+tôi tâp trung khách hàng trẻ dùng thiết bị di dong là 9
+```
+
+**Kết quả:**
+
+- Tạo trang báo cáo `bao-cao.html`, ưu tiên đọc trên điện thoại: ảnh chụp màn hình thật vuốt ngang, đủ 5 mục báo cáo theo đề, bảng đối chiếu từng yêu cầu, toàn bộ prompt bấm để mở.
+- Chụp 20 ảnh màn hình trên web thật, để trong `assets/bao-cao/`.
+- Lúc chụp phát hiện và sửa lỗi: mỗi món trong thực đơn trên điện thoại cao gần gấp đôi mức cần thiết.
+
+---
+
+## Prompt 46 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+có thể nâng cấp thiết kế bắt mắt siêu đỉnh hơn dc k
+(kèm ảnh chụp phần mở đầu Trang Chủ trên máy tính)
+```
+
+**Kết quả:**
+
+- Làm lại cảnh sông ở Trang Chủ: mỗi buổi một bảng màu trời (sáng, trưa, hoàng hôn, đêm có sao), tia nắng xoay chậm, mây trôi, đàn chim, vệt nắng lấp lánh và bóng chữ gợn trên mặt nước, chữ "Bến Tư" to hơn.
+- Sửa lỗi dãy phố và sóng nước bị cụt ở mép phải màn hình; giấu chiếc ghe nhỏ khi chưa cuộn trang.
+
+---
+
+## Prompt 47 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+dùng mô hình opus 5.6 review và kiểm tra tip16 tục nâng cấp webiste tôi nha
+```
+
+**Kết quả:**
+
+- Review mọi trang trên điện thoại và máy tính, sửa: Về Chúng Tôi có ảnh (ba cửa vòm, ảnh món theo từng buổi); Chi tiết món đưa nút "Chọn món" lên ngay dưới giá; Sơ đồ quán không còn chữ rớt dòng; trang Tổng quan không rớt ký hiệu ₫.
+
+---
+
+## Prompt 48 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+Bài kiểm tra cuối khóa
+bạn đọc kỹ yêu cau hết chưa
+Bài hiện tại của chúng ta có đẩy ra link cloufade chưa
+nhớ rà soát dắp ung yêu cầu thầy giáo nhé
+```
+
+**Kết quả:**
+
+- Đọc lại toàn bộ đề, đối chiếu từng mục. Cloudflare không bắt buộc: đề cho chọn một trong GitHub Pages, Cloudflare, Render.com; dự án dùng GitHub Pages.
+
+---
+
+## Prompt 49 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+đọc kỹ toàn bộ yêu cầu để bổ sung cho phù hợp và đẩy đủ yêu cầu nhé
+```
+
+**Kết quả:**
+
+- Bổ sung BAO_CAO.md: bảng prompt tách từng dòng, sửa các chỗ còn ghi cách gọi cũ hoặc "điền link", thêm link trang báo cáo; đánh dấu các mục nghiệm thu đã kiểm tra trong PRD.md.
+
+---
+
+## Prompt 50 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+cho hỏi vậy tôi nộp qua thầy xuất file báo cáo HTML dc ko
+hay bat buoc Pdf hay nội dung k nói đến
+```
+
+**Kết quả:**
+
+- Đề không quy định định dạng, chỉ yêu cầu link GitHub có báo cáo, source code và link website. Báo cáo có ở 2 dạng: BAO_CAO.md và trang `bao-cao.html`; tạo thêm bản HTML một file và bản PDF để gửi trực tiếp khi cần.
