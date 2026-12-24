@@ -13,7 +13,7 @@
 - **Thương hiệu:** Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.
 - **Website dùng để:** Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.
 - **Công nghệ:** HTML, CSS, JavaScript.
-- **Database:** Supabase: <https://bmnbnyxobnitunehkiru.supabase.co>. File tạo 5 bảng: [supabase/schema.sql](supabase/schema.sql)
+- **Database:** Supabase: `bmnbnyxobnitunehkiru.supabase.co`. File tạo 5 bảng: [supabase/schema.sql](supabase/schema.sql)
 - **Mã nguồn:** Đã đưa lên GitHub, chế độ công khai (Public): <https://github.com/it1993tiendat/ben-tu>
 - **Deploy:** GitHub Pages: <https://it1993tiendat.github.io/ben-tu/>
 

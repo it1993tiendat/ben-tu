@@ -114,7 +114,7 @@ const html = `<!DOCTYPE html>
 <div><dt>Thương hiệu</dt><dd>Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.</dd></div>
 <div><dt>Website dùng để</dt><dd>Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.</dd></div>
 <div><dt>Công nghệ</dt><dd>HTML, CSS, JavaScript.</dd></div>
-<div><dt>Database</dt><dd>Supabase: <a href="https://bmnbnyxobnitunehkiru.supabase.co">bmnbnyxobnitunehkiru.supabase.co</a><br>File tạo 5 bảng: <a href="${REPO}/blob/main/supabase/schema.sql">supabase/schema.sql</a></dd></div>
+<div><dt>Database</dt><dd>Supabase: bmnbnyxobnitunehkiru.supabase.co<br>File tạo 5 bảng: <a href="${REPO}/blob/main/supabase/schema.sql">supabase/schema.sql</a></dd></div>
 <div><dt>Mã nguồn</dt><dd>Đã đưa lên GitHub, chế độ công khai (Public): <a href="${REPO}">github.com/it1993tiendat/ben-tu</a></dd></div>
 <div><dt>Deploy</dt><dd>GitHub Pages: <a href="${WEB}">it1993tiendat.github.io/ben-tu</a></dd></div>
 </dl>
