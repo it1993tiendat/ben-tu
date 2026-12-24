@@ -1,0 +1,77 @@
+/* =====================================================================
+   BẾN TƯ – hiệu ứng nâng cao (đi cùng js/fx.js)
+   ===================================================================== */
+
+/* ---------- Chuyển trang mượt như mở cửa sổ ra sông ----------
+   Trình duyệt Chrome/Edge mới: trang cũ chìm xuống, trang mới dâng lên như mặt nước.
+   Trình duyệt cũ bỏ qua đoạn này, chuyển trang bình thường. */
+@view-transition { navigation: auto; }
+.site-header { view-transition-name: dau-trang; }
+::view-transition-old(root) { animation: fx-page-out 320ms var(--ease-out) both; }
+::view-transition-new(root) { animation: fx-page-in 620ms var(--ease-expo) both; }
+html.calm::view-transition-group(*), html.calm::view-transition-old(*), html.calm::view-transition-new(*) { animation: none !important; }
+@keyframes fx-page-out { to { opacity: 0; transform: translateY(-18px) scale(.985); filter: blur(3px); } }
+@keyframes fx-page-in {
+  from { opacity: 0; transform: translateY(36px); clip-path: inset(100% 0 0 0 round 50% 50% 0 0); }
+  to { opacity: 1; transform: none; clip-path: inset(0 0 0 0 round 0 0 0 0); }
+}
+
+/* ---------- Gợn nước khi bấm ---------- */
+.btn, .filter-btn, .seg button { position: relative; overflow: hidden; isolation: isolate; }
+.fx-ripple {
+  position: absolute; z-index: -1; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 255, 255, .5) 0 18%, rgba(255, 255, 255, .18) 40%, transparent 62%);
+  transform: scale(0); animation: fx-ripple 650ms var(--ease-out) forwards;
+}
+@keyframes fx-ripple { to { transform: scale(1); opacity: 0; } }
+
+/* ---------- Nút nam châm ---------- */
+[data-magnetic] { transition: translate 380ms var(--ease-expo), transform var(--t-state) var(--ease-out), background-color var(--t-state) var(--ease-out), border-color var(--t-state) var(--ease-out), color var(--t-state) var(--ease-out); }
+
+/* ---------- Ghe chạy theo thanh cuộn ---------- */
+.fx-river { position: absolute; left: 0; right: 0; bottom: -2px; height: 3px; pointer-events: none; opacity: 0; transition: opacity var(--t-state); }
+.fx-river.is-on { opacity: 1; }
+.fx-river-fill { position: absolute; inset: 0; transform-origin: left; transform: scaleX(var(--p, 0)); background: linear-gradient(90deg, var(--nuoc-kenh), var(--vang-ghe)); }
+.fx-boat { position: absolute; bottom: -2px; left: calc(var(--p, 0) * (100% - 34px)); width: 34px; height: auto; animation: fx-bob 2.4s ease-in-out infinite; filter: drop-shadow(0 2px 2px rgba(18, 48, 44, .3)); }
+@keyframes fx-bob { 50% { transform: translateY(-2px) rotate(-3deg); } }
+
+/* ---------- Chữ nổi lên từ mặt nước ---------- */
+.hero-title .ch {
+  display: inline-block; transform-origin: 50% 100%;
+  transform: translateY(calc(var(--lift, 0) * -18px)) scale(calc(1 + var(--lift, 0) * .08));
+  transition: transform 500ms var(--ease-expo), color 400ms;
+  color: color-mix(in srgb, var(--mat-nuoc), var(--sun, #F0A830) calc(var(--lift, 0) * 55%));
+}
+.hero-title.is-rising .ch { animation: fx-rise 1100ms var(--ease-expo) both; animation-delay: calc(250ms + var(--i) * 70ms); }
+@keyframes fx-rise {
+  from { opacity: 0; transform: translateY(70%) rotateX(-75deg); filter: blur(8px); }
+  60% { opacity: 1; filter: blur(0); }
+  to { opacity: 1; transform: none; }
+}
+.hero-title { perspective: 600px; }
+
+/* ---------- Mặt sông gợn sóng ---------- */
+.fx-water { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none; mix-blend-mode: screen; }
+
+/* ---------- Kính phản chiếu trên hình món khi nghiêng 3D ---------- */
+.tilt { position: relative; }
+.tilt::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 0%), rgba(255, 255, 255, .55), rgba(255, 255, 255, 0) 55%);
+  mix-blend-mode: soft-light; transition: opacity 300ms var(--ease-out);
+}
+[data-tilt]:hover .tilt::after { opacity: 1; }
+
+/* ---------- Vòng sáng theo con trỏ ---------- */
+.fx-cursor {
+  position: fixed; left: 0; top: 0; z-index: 200; width: 34px; height: 34px; margin: -17px 0 0 -17px;
+  border-radius: 50%; border: 1.5px solid rgba(240, 168, 48, .9); pointer-events: none; opacity: 0;
+  transition: opacity 200ms, width 250ms var(--ease-expo), height 250ms var(--ease-expo), margin 250ms var(--ease-expo), background-color 250ms, border-color 250ms;
+}
+.fx-cursor.is-on { opacity: 1; }
+.fx-cursor.is-link { width: 58px; height: 58px; margin: -29px 0 0 -29px; background: rgba(240, 168, 48, .16); border-color: rgba(240, 168, 48, .6); }
+.fx-cursor.is-text { opacity: 0; }
+.fx-cursor.is-down { width: 24px; height: 24px; margin: -12px 0 0 -12px; background: rgba(240, 168, 48, .35); }
+
+.calm .fx-cursor, .calm .fx-water, .calm .fx-boat { display: none; }
+.calm .hero-title .ch { animation: none !important; transform: none !important; }

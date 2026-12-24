@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img" aria-labelledby="t">
+  <title id="t">Bến Tư – biểu tượng</title>
+  <defs>
+    <clipPath id="ben-tu-arch">
+      <path d="M16 236V100a84 84 0 0 1 168 0v136z"/>
+    </clipPath>
+  </defs>
+  <!-- Khung vòm: cửa sổ kho cảng cũ -->
+  <path d="M16 236V100a84 84 0 0 1 168 0v136z" fill="#1E5B54"/>
+  <g clip-path="url(#ben-tu-arch)">
+    <!-- Mặt trời lặn trên sông -->
+    <circle cx="94" cy="162" r="48" fill="#F0A830"/>
+    <!-- Mặt nước -->
+    <rect x="0" y="162" width="200" height="80" fill="#164842"/>
+    <!-- Bóng mặt trời dưới nước -->
+    <g stroke="#F0A830" stroke-width="7" stroke-linecap="round">
+      <line x1="66" y1="178" x2="122" y2="178"/>
+      <line x1="77" y1="193" x2="111" y2="193" opacity=".7"/>
+      <line x1="86" y1="208" x2="102" y2="208" opacity=".45"/>
+    </g>
+    <!-- Sóng -->
+    <path d="M16 226q14-9 28 0t28 0 28 0 28 0 28 0 28 0" fill="none" stroke="#E3E9E1" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  </g>
+  <!-- Số 4 (Quận Tư) dựng từ cọc bến cắm xuống nước -->
+  <path d="M122 54 60 138h90M122 54v150" fill="none" stroke="#F3F6F1" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giỏ hàng – Bến Tư</title>
+  <meta name="description" content="Giỏ hàng và đặt món mang đi tại quán cà phê Bến Tư, Quận 4.">
+  <meta name="theme-color" content="#1E5B54">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700..800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/fx.css">
+  <script>(function(d){var p=null;try{p=localStorage.getItem('bt-motion')}catch(e){}var calm=p==='off'||(p!=='on'&&matchMedia('(prefers-reduced-motion: reduce)').matches);window.BT_CALM=calm;d.classList.add('js');if(calm)d.classList.add('calm')})(document.documentElement);</script>
+</head>
+<body data-page="cart">
+  <header id="site-header"></header>
+
+  <main id="noi-dung" class="wrap">
+    <div class="page-head">
+      <h1>Giỏ hàng</h1>
+      <p class="table-badge" id="table-badge" hidden></p>
+    </div>
+
+    <div class="cart-layout">
+      <section class="panel" aria-labelledby="cart-title">
+        <h2 id="cart-title" class="visually-hidden">Món đã chọn</h2>
+        <div id="cart">
+          <div class="loading" role="status"><span class="ripple" aria-hidden="true"><i></i><i></i><i></i></span>Đang tải giỏ hàng…</div>
+        </div>
+      </section>
+
+      <section class="panel" id="checkout" aria-labelledby="checkout-title" hidden>
+        <h2 id="checkout-title" style="font-size:1.5rem">Gọi món</h2>
+        <form id="order-form" novalidate>
+          <div class="field-pair">
+            <div class="field">
+              <label for="f-name">Tên của bạn</label>
+              <input id="f-name" name="name" autocomplete="name" maxlength="60" required>
+              <span class="err" id="e-name"></span>
+            </div>
+            <div class="field">
+              <label for="f-phone">Số điện thoại</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="12" placeholder="0901234567" required>
+              <span class="err" id="e-phone"></span>
+            </div>
+          </div>
+
+          <fieldset class="table-pick">
+            <legend>Chọn bàn</legend>
+            <p class="table-legend" aria-hidden="true"><span class="dot dot--free"></span>Trống <span class="dot dot--busy"></span>Có khách</p>
+            <div id="table-grid" class="table-grid">
+              <div class="loading" role="status"><span class="ripple" aria-hidden="true"><i></i><i></i><i></i></span>Đang tải sơ đồ bàn…</div>
+            </div>
+            <span class="err" id="e-table"></span>
+          </fieldset>
+
+          <div class="field guests-row" id="row-guests" hidden>
+            <span class="label" id="l-guests">Mấy người?</span>
+            <div class="qty" role="group" aria-labelledby="l-guests">
+              <button type="button" data-guests="-1" aria-label="Bớt 1 người">–</button>
+              <output id="f-guests" name="guests">2</output>
+              <button type="button" data-guests="1" aria-label="Thêm 1 người">+</button>
+            </div>
+          </div>
+
+          <div class="field" id="row-time" hidden>
+            <label for="f-time">Giờ ghé lấy</label>
+            <input id="f-time" name="pickup" type="time" step="300" aria-describedby="window-hint">
+            <span class="err" id="e-time"></span>
+          </div>
+          <p class="window-hint" id="window-hint"></p>
+
+          <fieldset class="choice">
+            <legend>Thanh toán</legend>
+            <div class="choice-grid">
+              <label class="choice-card">
+                <input type="radio" name="pay" value="tien_mat" checked>
+                <span class="choice-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+                <span><b>Tiền mặt</b><small>Trả khi nhận món</small></span>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="pay" value="qr">
+                <span class="choice-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM14 18h2v2h-2zM18 18h2v2h-2z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+                <span><b>Quét mã QR</b><small>Ví hoặc app ngân hàng</small></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <details class="note-more">
+            <summary>Thêm ghi chú</summary>
+            <textarea id="f-note" name="note" maxlength="200" aria-label="Ghi chú cho quầy" placeholder="Ít đá, không hành, thêm ớt…"></textarea>
+          </details>
+          <button type="submit" class="btn" id="submit" style="width:100%" data-magnetic>Gửi đơn tới quầy</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="section" id="my-orders" aria-labelledby="orders-title" hidden>
+      <svg class="wave-rule" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9q25-8 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <h2 id="orders-title">Đơn của bạn</h2>
+      <p class="small muted">Trạng thái tự cập nhật khi quán xử lý đơn.</p>
+      <ul class="orders" id="orders" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <dialog class="confirm" id="confirm" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">Xóa món này khỏi giỏ?</h2>
+    <p id="confirm-text"></p>
+    <div class="actions">
+      <button type="button" class="btn btn--ghost" value="cancel" autofocus>Giữ lại</button>
+      <button type="button" class="btn btn--danger" value="ok">Xóa</button>
+    </div>
+  </dialog>
+
+  <!-- Thanh toán bằng mã QR (mô phỏng: mã không nối với ví hay ngân hàng thật) -->
+  <dialog class="pay-dialog" id="pay-dialog" aria-labelledby="pay-title">
+    <div id="pay-body"></div>
+  </dialog>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
