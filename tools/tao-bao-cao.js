@@ -175,5 +175,5 @@ fs.writeFileSync(path.join(ROOT, 'bao-cao.html'), html);
 const type = { jpg: 'image/jpeg', svg: 'image/svg+xml' };
 const one = html.replace(/(src|href)="(assets\/[^"]+\.(jpg|svg))"/g, (_, k, f, ext) => `${k}="data:${type[ext]};base64,${fs.readFileSync(path.join(ROOT, f)).toString('base64')}"`);
 fs.mkdirSync(path.join(ROOT, 'nop-bai'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'nop-bai', 'BaoCao_TranLeTienDat_AVC1_318C7N.html'), one.replace(/ loading="lazy"/g, ''));
+fs.writeFileSync(path.join(ROOT, 'nop-bai', 'NOP_DO_AN_TranLeTienDat_AVC1_318C7N.html'), one.replace(/ loading="lazy"/g, ''));
 console.log(prompts.length, 'prompt,', Math.round(html.length / 1024) + ' KB, một file', Math.round(one.length / 1024) + ' KB');

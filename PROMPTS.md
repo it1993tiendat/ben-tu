@@ -1179,3 +1179,17 @@ gửi cho thầy giáo chứ k phải gửi sep
 **Kết quả:**
 
 - Sửa lại tin nhắn nộp bài, xưng hô với thầy.
+
+---
+
+## Prompt 65 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+sửa tên file thành : BAOCAO_ thành NOP_DO_AN_... di
+```
+
+**Kết quả:**
+
+- Đổi tên 2 file nộp bài thành `NOP_DO_AN_TranLeTienDat_AVC1_318C7N` (.pdf và .html), nội dung giữ nguyên.
