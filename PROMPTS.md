@@ -1108,3 +1108,18 @@ bạn có báo cáo link  chứa db là supa pase là link nào chưa
 
 - Mục 1 của báo cáo (HTML, PDF, BAO_CAO.md) có địa chỉ project Supabase và link file `supabase/schema.sql` tạo 5 bảng.
 - Địa chỉ project là thông tin công khai; không ghi mật khẩu database hay khóa bí mật.
+
+---
+
+## Prompt 60 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+đủ yêu cầu theo đề bai rồi dung k bạn
+K còn thiếu gì phải k
+```
+
+**Kết quả:**
+
+- Xác nhận bài đã đủ 7 yêu cầu và 5 mục báo cáo của đề; việc còn lại là gửi bài cho thầy.
