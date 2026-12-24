@@ -1092,3 +1092,19 @@ Thêm vào
 **Kết quả:**
 
 - Mục 1 của báo cáo (HTML, PDF, BAO_CAO.md) ghi rõ: database Supabase, mã nguồn đã đưa lên GitHub ở chế độ công khai, deploy trên GitHub Pages.
+
+---
+
+## Prompt 59 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+bạn có báo cáo link  chứa db là supa pase là link nào chưa
+Điền báo cáo luôn cho đầy đủ chứ
+```
+
+**Kết quả:**
+
+- Mục 1 của báo cáo (HTML, PDF, BAO_CAO.md) có địa chỉ project Supabase và link file `supabase/schema.sql` tạo 5 bảng.
+- Địa chỉ project là thông tin công khai; không ghi mật khẩu database hay khóa bí mật.

@@ -66,7 +66,7 @@ figcaption{margin-top:9px;font-size:.9375rem;line-height:1.45;color:var(--chu)}f
  @page{size:A4;margin:14mm 13mm}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  body{font-size:10.5pt;background:#fff}.toc{display:none}.w{width:auto;margin:0 5mm}
- .cover{--hz:250px;border-radius:14px}.sun{top:80px;width:110px}.cover h1{font-size:58pt;margin:130px 0 40px}.who{grid-template:none;grid-auto-flow:row}
+ .cover{--hz:205px;border-radius:14px;padding-bottom:26px}.sun{top:52px;width:100px}.cover h1{font-size:54pt;margin:90px 0 38px}.who{grid-template:none;grid-auto-flow:row}
  #chuc-nang{break-before:page}section,section:last-child{padding:24px 0 4px}h2{font-size:22pt;margin-bottom:10px}h3{font-size:14pt;margin-top:20px}h2,h3{break-after:avoid}
  .pics,.pics.p3{grid-template-columns:repeat(4,1fr);gap:14px 10px;max-width:none}.pics.p3{grid-template-columns:repeat(3,1fr);max-width:135mm}
  figure img{border-width:3px;border-radius:11px}figcaption{font-size:8.5pt;margin-top:4px}
@@ -114,7 +114,7 @@ const html = `<!DOCTYPE html>
 <div><dt>Thương hiệu</dt><dd>Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.</dd></div>
 <div><dt>Website dùng để</dt><dd>Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.</dd></div>
 <div><dt>Công nghệ</dt><dd>HTML, CSS, JavaScript.</dd></div>
-<div><dt>Database</dt><dd>Supabase.</dd></div>
+<div><dt>Database</dt><dd>Supabase: <a href="https://bmnbnyxobnitunehkiru.supabase.co">bmnbnyxobnitunehkiru.supabase.co</a><br>File tạo 5 bảng: <a href="${REPO}/blob/main/supabase/schema.sql">supabase/schema.sql</a></dd></div>
 <div><dt>Mã nguồn</dt><dd>Đã đưa lên GitHub, chế độ công khai (Public): <a href="${REPO}">github.com/it1993tiendat/ben-tu</a></dd></div>
 <div><dt>Deploy</dt><dd>GitHub Pages: <a href="${WEB}">it1993tiendat.github.io/ben-tu</a></dd></div>
 </dl>

@@ -13,7 +13,7 @@
 - **Thương hiệu:** Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.
 - **Website dùng để:** Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.
 - **Công nghệ:** HTML, CSS, JavaScript.
-- **Database:** Supabase.
+- **Database:** Supabase: <https://bmnbnyxobnitunehkiru.supabase.co>. File tạo 5 bảng: [supabase/schema.sql](supabase/schema.sql)
 - **Mã nguồn:** Đã đưa lên GitHub, chế độ công khai (Public): <https://github.com/it1993tiendat/ben-tu>
 - **Deploy:** GitHub Pages: <https://it1993tiendat.github.io/ben-tu/>
 
@@ -147,3 +147,4 @@ Bảng tóm tắt từng prompt theo thứ tự. Nguyên văn có trong [PROMPTS
 | 56 | Viết đoạn tin nhắn gửi báo cáo; đính kèm HTML hay PDF | Viết tin nhắn nộp bài kèm 2 link; đính kèm 1 file PDF là đủ |
 | 57 | Viết ngắn hơn; báo cáo đã ghi rõ GitHub và Supabase chưa | Rút ngắn tin nhắn; Supabase đã ghi rõ, GitHub mới có link |
 | 58 | Thêm dòng mã nguồn GitHub vào báo cáo | Mục 1 ghi rõ database Supabase, mã nguồn trên GitHub công khai, deploy GitHub Pages |
+| 59 | Điền luôn link database Supabase vào báo cáo | Mục 1 có địa chỉ project Supabase và link file tạo database |
