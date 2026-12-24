@@ -1165,3 +1165,17 @@ soan lại cau ngon gon nop bài cho sep
 **Kết quả:**
 
 - Soạn lại tin nhắn nộp bài ngắn hơn, xưng hô với sếp.
+
+---
+
+## Prompt 64 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+gửi cho thầy giáo chứ k phải gửi sep
+```
+
+**Kết quả:**
+
+- Sửa lại tin nhắn nộp bài, xưng hô với thầy.
