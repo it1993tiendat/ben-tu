@@ -198,7 +198,7 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 | 29–32 | Đưa lên GitHub | Kiểm tra không lọt thông tin bí mật; tạo repo công khai `ben-tu`, bật GitHub Pages, điền link vào báo cáo |
 | 33 | Nút Quản trị lên đầu trang; ghi rõ tài khoản mẫu | Nút Quản trị trên thanh đầu trang; bảng tài khoản `quantri` / `nhanvien`, mật khẩu `BenTu2026`; đăng nhập bằng tên ngắn |
 | 34–39 | Giao diện điện thoại đẹp hơn; review 3 vai trò; trang đăng nhập rõ ràng; bỏ chữ "giỏ hàng" | Dải ảnh vuốt ngang, danh sách gọn, nhóm món dính; review đạt, sửa lỗi xóa ảnh; 3 nút to vào Quản trị/Nhân viên/Khách; đổi thành "Món đã chọn" |
-| 40–42 | Kiểm tra realtime, đồng bộ GitHub và database; ghi ngày nộp | Chạy lại schema.sql; realtime 2 chiều đạt; chân trang ghi "Nộp đồ án tốt nghiệp môn – Ngày 24/12/2026" |
+| 40–44 | Kiểm tra realtime, đồng bộ GitHub và database; ghi ngày nộp; thử gọi món thật bằng điện thoại | Chạy lại schema.sql; realtime 2 chiều đạt; chân trang ghi "Nộp đồ án tốt nghiệp môn – Ngày 24/12/2026"; đơn BT-0665 từ điện thoại hiện ngay ở quầy, khớp món và tiền |
 
 ---
 

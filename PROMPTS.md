@@ -822,4 +822,35 @@ ban tự vào xem quan quản tri hay trang nhân viên có thấy tôi gọi ko
 
 **Kết quả:**
 
-- Mở trang quầy trên web thật để xem đơn bạn gửi từ điện thoại (kết quả ghi ở câu trả lời).
+- Mở trang Nhân viên trên web thật, lọc đơn "Mới", chờ đơn từ điện thoại.
+
+---
+
+## Prompt 43 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+Đã gửi đơn
+```
+
+**Kết quả:**
+
+- Đơn BT-0665 từ điện thoại hiện ngay ở trang Nhân viên trên web thật (realtime).
+
+---
+
+## Prompt 44 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+toi đã gui don r
+Check thử xem khớp thông tin ko nhé
+(kèm ảnh chụp điện thoại: "Quầy đã nhận đơn BT-0665", bàn 3, tiền mặt, 136.000 ₫, trạng thái Mới)
+```
+
+**Kết quả:**
+
+- Khớp hoàn toàn giữa điện thoại và quầy: BT-0665, Bàn 3, tiền mặt chưa trả, 136.000 ₫, trạng thái Mới. Món: 1 Cơm tấm sườn bì chả 55.000 ₫, 1 Cà phê cốt dừa 49.000 ₫, 1 Trà tắc xí muội 32.000 ₫ (cộng đúng 136.000 ₫).
+- Sơ đồ quán tự chuyển Bàn 3 sang "Có khách", "Chưa thu 136.000 ₫". Chân trang ngày nộp đã lên web thật.
