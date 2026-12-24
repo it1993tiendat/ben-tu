@@ -575,3 +575,106 @@ dialog.confirm .actions { display: flex; justify-content: flex-end; gap: 10px; m
 @media (max-width: 760px) {
   .nav-links .nav-admin { margin: 8px 0 0; text-align: center; }
 }
+
+/* ---------- 17. Điện thoại trước: dải "Gợi ý lúc này", danh sách gọn ---------- */
+/* Ảnh món: tăng nhẹ độ tươi cho đồng đều giữa các ảnh chụp khác nhau */
+.arch img, .now-img img { filter: saturate(1.08) contrast(1.04); }
+
+/* Nút thêm món: icon + chữ (máy tính), chỉ icon tròn (điện thoại) */
+.add-btn { gap: 6px; }
+.add-btn .add-ico { width: 18px; height: 18px; flex: none; }
+@keyframes add-pop { 0% { transform: scale(1); } 35% { transform: scale(.82); } 70% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.is-added { animation: add-pop 420ms var(--ease-out); }
+
+/* Dải ảnh vuốt ngang */
+.now { padding-block: var(--s6) var(--s4); overflow: hidden; }
+.now-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: var(--s3); }
+.now-head h2 { margin: 0; }
+.now-sub { margin: 0; font-size: .9375rem; color: #43605A; }
+.now-track {
+  --card: min(72vw, 300px);
+  display: grid; grid-auto-flow: column; grid-auto-columns: var(--card); gap: 16px;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none;
+  padding: 10px max(16px, calc((100vw - var(--wrap, 1160px)) / 2)) 26px;
+  scroll-padding-inline: max(16px, calc((100vw - var(--wrap, 1160px)) / 2));
+}
+.now-track::-webkit-scrollbar { display: none; }
+.now-card {
+  --k: 1; --off: 0;
+  scroll-snap-align: center; position: relative; display: flex; flex-direction: column;
+  border-radius: 999px 999px 22px 22px; background: var(--song-dem); color: var(--mat-nuoc); overflow: hidden;
+  box-shadow: 0 26px 40px -26px rgba(18, 48, 44, .85);
+  transform: scale(calc(.9 + .1 * var(--k))); transform-origin: 50% 70%;
+  transition: transform 180ms var(--ease-out);
+}
+.now-img { display: block; aspect-ratio: 4 / 4.4; overflow: hidden; }
+.now-img img { width: 100%; height: 100%; object-fit: cover; transform: translateX(calc(var(--off) * -7%)) scale(1.14); transition: transform 180ms var(--ease-out); }
+.now-body { padding: 14px 18px 16px; display: grid; gap: 4px; }
+.now-body h3 { margin: 0; font-size: 1.1875rem; line-height: 1.25; color: var(--mat-nuoc); }
+.now-body h3 a { color: inherit; text-decoration: none; }
+.now-body p { margin: 0; font-size: .875rem; color: #B9CBC4; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.now-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; }
+.now-price { font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; color: var(--vang-ghe); }
+.add-round {
+  display: inline-grid; place-items: center; width: 46px; height: 46px; flex: none; border-radius: 50%; border: 0;
+  background: var(--vang-ghe); color: var(--song-dem); cursor: pointer; box-shadow: 0 8px 16px -8px rgba(0, 0, 0, .6);
+  transition: transform var(--t-fast, 120ms) var(--ease-out), background-color var(--t-state) var(--ease-out);
+}
+.add-round:active { transform: scale(.9); }
+.add-round .add-ico { width: 22px; height: 22px; }
+.add-round .add-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.add-round.is-loading { opacity: .7; }
+.now-dots { display: flex; justify-content: center; gap: 6px; }
+.now-dots i { width: 6px; height: 6px; border-radius: 99px; background: #A9BDB5; transition: width 260ms var(--ease-out), background-color 260ms; }
+.now-dots i.is-on { width: 22px; background: var(--nuoc-kenh); }
+@media (min-width: 761px) { .now-track { --card: 260px; } .now-dots { display: none; } }
+
+@media (max-width: 760px) {
+  /* Thanh đầu trang gọn: tên quán một dòng, nút hiệu ứng chỉ còn biểu tượng */
+  .brand-name { white-space: nowrap; font-size: 1.25rem; }
+  .fx-toggle { padding: 0; width: 44px; justify-content: center; }
+  .fx-toggle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  .hero { min-height: clamp(460px, 72svh, 620px); }
+  .serving { margin-top: -22px; }
+  .serving-box { padding: 10px 12px 10px 16px; font-size: .9375rem; }
+  .serving-box .btn { display: none; }
+  .now { padding-top: var(--s5); }
+
+  /* Thực đơn: dòng phụ chỉ còn nhãn số bàn */
+  .menu-head { margin-bottom: var(--s2); }
+  .menu-sub { font-size: 0; }
+  .menu-sub .table-badge { font-size: .875rem; }
+
+  /* Nút nhóm món: nhỏ lại, dính dưới thanh đầu trang khi cuộn */
+  .filters { position: sticky; top: 64px; z-index: 20; margin: 0 -16px var(--s3); padding: 10px 16px; background: rgba(227, 233, 225, .94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); scrollbar-width: none; }
+  .filters::-webkit-scrollbar { display: none; }
+  .filter-btn { min-height: 38px; padding: 6px 14px; font-size: .875rem; border-width: 1.5px; }
+  .menu-group { scroll-margin-top: 130px; }
+  .group-head { border-bottom-width: 1.5px; }
+  .group-head h3 { font-size: 1.125rem; }
+  .serve-time { font-size: .8125rem; }
+
+  /* Mỗi món một hàng gọn: ảnh | tên, mô tả, giá | nút + */
+  .menu-row { grid-template-columns: 76px 1fr 46px; grid-template-areas: "img name name" "img desc desc" "img price add"; gap: 3px 14px; padding: 14px 0; align-items: center; align-content: center; }
+  .menu-row .row-img { grid-area: img; grid-row: auto; align-self: start; }
+  .menu-row .arch { width: 76px; }
+  .row-head, .row-foot { display: contents; }
+  .menu-row .leader { display: none; }
+  .row-name { grid-area: name; font-size: 1rem; line-height: 1.3; }
+  .row-desc { grid-area: desc; font-size: .8125rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .row-price { grid-area: price; font-size: 1rem; }
+  .menu-row .add-btn, .menu-row .badge-out { grid-area: add; justify-self: end; }
+  .menu-row .add-btn { width: 44px; min-height: 44px; height: 44px; padding: 0; border-radius: 50%; justify-content: center; }
+  .menu-row .add-btn .add-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .menu-row .add-btn .add-ico { width: 20px; height: 20px; }
+  .menu-row .badge-out { font-size: .75rem; white-space: nowrap; }
+  .menu-row:hover .arch img { transform: none; }
+}
+@media (max-width: 420px) {
+  .menu-row { grid-template-columns: 72px 1fr 44px; }
+  .menu-row .arch { width: 72px; }
+}
+.calm .now-card, .calm .now-img img { transition: none; }
+@keyframes bar-bump { 40% { transform: translateY(-6px) scale(1.02); } }
+.cart-bar.is-bump { animation: bar-bump 380ms var(--ease-out); }

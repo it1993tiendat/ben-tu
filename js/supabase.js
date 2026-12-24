@@ -174,7 +174,10 @@
       const total = data.reduce((s, r) => s + r.quantity * ((r.menu_items && r.menu_items.price) || 0), 0);
       const bar = document.querySelector('.cart-bar');
       if (bar) {
+        const grew = !bar.hidden && Number(bar.dataset.n || 0) < n;
+        bar.dataset.n = n;
         bar.hidden = n === 0;
+        if (grew) { bar.classList.remove('is-bump'); void bar.offsetWidth; bar.classList.add('is-bump'); }
         document.body.classList.toggle('has-cart-bar', n > 0);
         bar.querySelector('[data-cart-bar-n]').textContent = `${n} món`;
         bar.querySelector('[data-cart-bar-total]').textContent = BT.price(total);
