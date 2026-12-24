@@ -180,7 +180,7 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 
 | # | Yêu cầu (tóm tắt) | Kết quả chính |
 |---|---|---|
-| 1 | Đọc đề, nêu yêu cầu dự án; tạo logo, PRD.md, DESIGN.md trước rồi dừng chờ duyệt | Phân tích đề (tiêu chí chấm, lỗi trừ điểm); **tạo logo** `logo-mark.svg`, `logo.svg`; viết PRD.md, DESIGN.md, PROMPTS.md |
+| 1 | Đọc đề, nêu yêu cầu dự án; tạo logo, PRD.md, DESIGN.md trước rồi dừng chờ duyệt | Đọc đề; **tạo logo** `logo-mark.svg`, `logo.svg`; viết PRD.md, DESIGN.md, PROMPTS.md |
 | 2 | Gửi thông tin dự án cũ để tham khảo; nhắc phải đưa lên GitHub và Supabase | Xác nhận cách nộp; dùng project Supabase mới, không dùng và không lưu thông tin cũ; khuyên đổi mật khẩu đã lộ |
 | 3 | Hỏi có cần đăng nhập/kết nối gì không | Giải thích chỉ cần Project URL và khóa public; đề xuất cài GitHub CLI |
 | 4 | Quán ven sông Quận 4, thực đơn đồ ăn đồ uống theo buổi, trang admin đầy đủ | PRD 1.1: 29 món, 6 nhóm có giờ phục vụ, trang quản trị 9 chức năng; DESIGN: mặt trời theo giờ |
@@ -231,29 +231,4 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 | 49 | Bổ sung cho đủ yêu cầu | Tách từng prompt thành từng dòng, sửa chỗ cũ trong báo cáo |
 | 50 | Nộp báo cáo HTML được không hay bắt buộc PDF? | Đề không quy định; có cả .md, trang HTML và bản PDF |
 | 51 | Khôi phục dữ liệu mẫu | Đã khôi phục: 6 nhóm, 29 món, 12 bàn trống, 624 đơn mẫu trong 30 ngày |
-
----
-
-## 6. Đối chiếu với tiêu chí chấm điểm
-
-| Tiêu chí | Điểm | Đáp ứng |
-|---|---|---|
-| Tối thiểu 3 trang | 3 | 4 trang khách (Trang Chủ, Về Chúng Tôi, Chi tiết món, Giỏ hàng – ghi là "Món đã chọn") + trang Quầy, liên kết đầy đủ |
-| Có database | 3 | Supabase: 5 bảng + kho ảnh, Row Level Security |
-| Tối thiểu 2 chức năng chỉnh sửa database | 2 | Thêm/sửa/xóa giỏ hàng, gọi món, đổi trạng thái đơn, xác nhận tiền, sơ đồ bàn, quản lý món và nhóm món (mục 3.2) |
-| Google Map hoặc YouTube | 0,5 | Google Map Bến Vân Đồn ở trang Về Chúng Tôi |
-| File .md | 0,5 | PRD.md, DESIGN.md, README.md, BAO_CAO.md, PROMPTS.md |
-| GitHub công khai | 0,5 | Repo Public: <https://github.com/it1993tiendat/ben-tu> |
-| Deploy | 0,5 | GitHub Pages: <https://it1993tiendat.github.io/ben-tu/> |
-| Trừ điểm: trang không liên kết | −0,5 | Không bị trừ: thanh menu giống nhau ở mọi trang khách |
-| Trừ điểm: thương hiệu hư cấu không có logo / logo không thống nhất | −0,5 | Không bị trừ: logo tạo trước tiên, dùng cùng một file ở mọi trang, hóa đơn, mã QR bàn |
-
----
-
-## 7. Hạn chế và hướng phát triển
-
-- **Thanh toán QR đang là mô phỏng.** Muốn nhận tiền thật cần đăng ký cổng thanh toán (VietQR của ngân hàng, MoMo, ZaloPay…) và để máy chủ nhận thông báo đã chuyển tiền, tự chuyển đơn sang "đã thanh toán".
-- **Nhận biết khách tự động bằng con chip / cảm biến ở bàn** (ý tưởng của sinh viên): gắn cảm biến hoặc thẻ NFC ở mỗi bàn để biết bàn có người hay không, tự cập nhật sơ đồ quán, không cần nhân viên bấm "Trả bàn". Cần phần cứng thật nên chưa làm trong đồ án.
-- Thêm thông báo đẩy (push) tới điện thoại nhân viên khi có đơn mới; in hóa đơn thẳng ra máy in nhiệt ở quầy.
-- Báo cáo theo tuần/tháng, xuất file Excel.
-- Khách tích điểm theo số điện thoại.
+| 52 | Báo cáo ghi quá nhiều, viết lại ngắn gọn theo đúng nội dung đề yêu cầu, kèm hình | Báo cáo HTML và PDF còn đúng 5 mục của đề, bỏ các phần thừa |

@@ -965,3 +965,30 @@ bạn khôi phục dữ liệu mẫu giúp tôi luôn nhé
 
 - Kiểm tra trước khi xóa: thực đơn và bàn vẫn nguyên mặc định, các đơn ngoài dữ liệu mẫu đều là đơn thử.
 - Khôi phục trên database thật: 6 nhóm, 29 món, 12 bàn trống, 624 đơn mẫu trải đều 30 ngày (25/11–24/12/2026), không còn đơn thử.
+
+---
+
+## Prompt 52 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+(kèm ảnh chụp phần "Đối chiếu yêu cầu đề bài" trong bản PDF)
+đây la các file yêu cầu đề bài
+KO phải là thứ bạn nộp trong bài báo cáo hỉu ko
+
+
+tôi thấy bạn ghi quá nhìu thông tin vào là ko đúng r
+Bài kiểm tra cuối khóa
+Doc kỹ yeu cầu đề bài
+
+Làm kết quả báo cáo theo nội dung này
+xuất ra ngắn gọn phải đầy đủ kèm hình báo cáo hỉu ko
+
+sửa lại file báo cáo HTML lại
+```
+
+**Kết quả:**
+
+- Viết lại báo cáo HTML và PDF chỉ còn đúng 5 mục trong phần "Nội dung báo cáo" của đề: mô tả dự án, các trang, chức năng, file .md, thứ tự prompt và kết quả; mỗi mục ngắn gọn, có hình.
+- Bỏ bảng yêu cầu và điểm, lỗi trừ điểm, kết quả kiểm thử, hạn chế và hướng phát triển; BAO_CAO.md cũng bỏ hai phần cuối này.

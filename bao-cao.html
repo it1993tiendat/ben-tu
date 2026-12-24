@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Báo cáo đồ án Bến Tư – Trần Lê Tiến Đạt</title>
-<meta name="description" content="Báo cáo đồ án cuối khóa: website gọi món quán cà phê Bến Tư. Trần Lê Tiến Đạt, lớp AVC1_318C7N.">
+<meta name="description" content="Báo cáo đồ án cuối khóa: website quán cà phê Bến Tư. Trần Lê Tiến Đạt, lớp AVC1_318C7N.">
 <meta name="theme-color" content="#173C48">
 <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,439 +14,186 @@
 :root{--dem:#12302C;--kenh:#1E5B54;--vang:#F0A830;--cafe:#5A3A28;--nuoc:#F3F6F1;--suong:#E3E9E1;--chu:#2E4B46;--ke:#C3D0C8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
-body{overflow-x:clip;margin:0;background:var(--suong);color:var(--dem);font:400 1.0625rem/1.65 'Be Vietnam Pro',system-ui,sans-serif}
+body{overflow-x:clip;margin:0;background:var(--suong);color:var(--dem);font:400 1.0625rem/1.6 'Be Vietnam Pro',system-ui,sans-serif}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--kenh);text-underline-offset:3px}
 h1,h2,h3{font-family:'Bricolage Grotesque','Be Vietnam Pro',sans-serif;font-stretch:85%;line-height:1.12;text-wrap:balance;margin:0}
-h2{font-size:clamp(2rem,8vw,3rem)}h3{font-size:1.375rem;margin:40px 0 10px}
-h4{font:600 .9375rem/1.4 'Be Vietnam Pro',sans-serif;margin:0 0 6px;color:var(--chu)}
-p{margin:0 0 14px;max-width:44rem}
-code{font-size:.9em;background:rgba(30,91,84,.1);padding:1px 6px;border-radius:6px;overflow-wrap:anywhere}
+h2{font-size:clamp(1.875rem,7.6vw,2.75rem);margin-bottom:16px}h3{font-size:1.375rem;margin:36px 0 8px}
+p{margin:0 0 12px;max-width:44rem}
+code{font:600 .8125rem/1.4 'Be Vietnam Pro',sans-serif;background:#CFE0D7;padding:2px 8px;border-radius:999px;overflow-wrap:anywhere}
 :focus-visible{outline:3px solid var(--vang);outline-offset:2px}
-.w{width:min(100% - 32px,1040px);margin-inline:auto}
-/* Bìa: hoàng hôn trên bến */
-.cover{position:relative;overflow:hidden;color:var(--nuoc);--hz:236px;background:linear-gradient(#173C48 0,#93594F calc(var(--hz)*.6),#F49A45 var(--hz),#4c5344 calc(var(--hz) + 1px),#143C3A calc(var(--hz) + 74px),#0D2A28 100%);padding:22px 0 40px;isolation:isolate}
-.cover .sun{position:absolute;z-index:-1;left:78%;top:calc(var(--hz) - 150px);width:84px;aspect-ratio:1;border-radius:50%;background:#FFB24C;box-shadow:0 0 0 16px rgba(255,150,60,.4),0 0 0 38px rgba(255,150,60,.18),0 0 110px 40px rgba(255,150,60,.5);translate:-50% 0}
-.brand{display:inline-flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:800 1.25rem 'Bricolage Grotesque',sans-serif;min-height:44px}
+.w{width:min(100% - 32px,960px);margin-inline:auto}
+.cover{--hz:236px;position:relative;overflow:hidden;color:var(--nuoc);background:linear-gradient(#173C48 0,#93594F calc(var(--hz)*.6),#F49A45 var(--hz),#4c5344 calc(var(--hz) + 1px),#143C3A calc(var(--hz) + 74px),#0D2A28 100%);padding:22px 0 36px;isolation:isolate}
+.sun{position:absolute;z-index:-1;left:78%;top:calc(var(--hz) - 150px);width:84px;aspect-ratio:1;border-radius:50%;background:#FFB24C;box-shadow:0 0 0 16px rgba(255,150,60,.4),0 0 0 38px rgba(255,150,60,.18),0 0 110px 40px rgba(255,150,60,.5);translate:-50% 0}
+.brand{display:inline-flex;align-items:center;gap:10px;font:800 1.25rem 'Bricolage Grotesque',sans-serif;min-height:44px}
 .brand img{width:36px}
-.cover h1{font-size:clamp(3.25rem,16.5vw,7.5rem);line-height:.92;margin:96px 0 34px;text-shadow:0 3px 24px rgba(13,36,34,.5)}
-.cover .sub{font-size:1.1875rem;line-height:1.5;margin-bottom:26px}
-.who{display:grid;gap:10px 28px;margin:0 0 26px;padding:0}
-.who div{display:grid;grid-template-columns:104px 1fr;gap:10px}
-.who dt{color:#B9CEC6}.who dd{margin:0;font-weight:600}
-.go{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 14px;white-space:nowrap;border-radius:999px;font-weight:600;text-decoration:none;background:var(--vang);color:var(--dem);flex:1 1 150px;max-width:260px}
-.btn--l{background:var(--nuoc)}
-/* Mục lục dính */
+.cover h1{font-size:clamp(3.25rem,16.5vw,7rem);line-height:.92;margin:96px 0 34px;text-shadow:0 3px 24px rgba(13,36,34,.5)}
+.who{display:grid;gap:8px 28px;margin:0}
+.who div{display:grid;grid-template-columns:76px 1fr;gap:10px}
+.who dt{color:#B9CEC6}.who dd{margin:0;font-weight:600;overflow-wrap:anywhere}.who a{color:var(--vang);font-size:.9375rem;letter-spacing:-.01em}
 .toc{position:sticky;top:0;z-index:20;background:var(--suong);border-bottom:1px solid var(--ke)}
-.toc div{display:flex;gap:8px;overflow-x:auto;padding:9px 16px;scrollbar-width:none;max-width:1072px;margin:auto}
+.toc div{display:flex;gap:8px;overflow-x:auto;padding:9px 16px;scrollbar-width:none;max-width:992px;margin:auto}
 .toc div::-webkit-scrollbar{display:none}
 .toc a{flex:none;display:flex;align-items:center;min-height:42px;padding:6px 16px;border-radius:999px;border:1.5px solid var(--kenh);font-weight:600;font-size:.9375rem;text-decoration:none}
-.toc a[aria-current]{background:var(--kenh);color:var(--nuoc)}
-section{padding:56px 0 24px}
-section>.w>p:first-of-type{margin-top:16px}
-.dark{background:var(--dem);color:var(--nuoc);padding-bottom:56px;margin-top:40px}.dark a{color:var(--vang)}.dark h4{color:#B9CEC6}
-/* Bảng tiêu chí */
-.crit{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid var(--dem)}
-.crit li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--ke)}
-.crit b{font-size:1.0625rem}.crit em{font:800 1.125rem 'Bricolage Grotesque',sans-serif;color:var(--cafe);white-space:nowrap}
-.crit span{grid-column:1/-1;color:var(--chu)}
-/* Dòng thông tin */
-.rows{margin:14px 0 0;border-top:1px solid var(--ke)}
-.rows div{padding:12px 0;border-bottom:1px solid var(--ke)}
-.rows dt{font-weight:600}.rows dd{margin:2px 0 0;color:var(--chu)}
-.dark .rows,.dark .rows div{border-color:rgba(243,246,241,.18)}.dark .rows dd{color:#C9D8D2}
-/* Dải ảnh vuốt ngang */
-.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px calc(50% - 50vw) 8px;padding:4px max(16px,calc(50vw - 520px)) 18px;scrollbar-width:thin;scrollbar-color:var(--kenh) transparent}
-.shot{flex:none;width:min(70vw,264px);margin:0;scroll-snap-align:center}
-.shot img{width:100%;border-radius:26px;border:5px solid var(--dem);background:var(--dem);box-shadow:0 18px 30px -20px rgba(18,48,44,.8)}
-.dark .shot img{border-color:#2b5750}
-figcaption{margin-top:12px;font-size:.9375rem;line-height:1.45;color:var(--chu)}.dark figcaption{color:#C9D8D2}
-.wide img{width:100%;border-radius:16px;border:5px solid var(--dem)}.wide{margin:24px 0}
-.proof{display:grid;gap:20px;margin:22px 0}.proof .shot{width:min(100%,300px);margin:auto}
-/* Logo, màu */
-.logo{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center;margin:18px 0}
-.logo p{margin:0}
-.sw{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-radius:16px;overflow:hidden;margin:16px 0;border:1px solid var(--ke)}
-.sw span{padding:30px 14px 12px;font-size:.875rem;font-weight:600;line-height:1.35}
-/* Quy trình */
-.flow{counter-reset:s;list-style:none;margin:20px 0;padding:0}
-.flow li{counter-increment:s;position:relative;padding:0 0 22px 52px}
-.flow li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--vang);color:var(--dem);font:800 1rem 'Bricolage Grotesque',sans-serif}
-.flow li:not(:last-child)::after{content:'';position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:var(--ke)}
-.flow b{display:block}
-.tag{display:inline-block;padding:1px 9px;margin-right:4px;border-radius:999px;font-size:.8125rem;font-weight:700;background:#CFE3D6;color:var(--dem)}
-.tag.u{background:#F8DDA6}.tag.d{background:#F0CFC9}
-/* Prompt */
-.pr{border-bottom:1px solid var(--ke)}
-.pr summary{display:grid;grid-template-columns:34px 1fr 16px;gap:8px;align-items:start;padding:13px 0;cursor:pointer;list-style:none;min-height:48px}
-.pr summary::-webkit-details-marker{display:none}
-.pr summary::after{content:'+';font-weight:700;color:var(--kenh)}.pr[open] summary::after{content:'–'}
-.pr summary b{font-family:'Bricolage Grotesque',sans-serif;color:var(--cafe)}
-.pr summary span{overflow-wrap:anywhere}
-.pr[open] summary span{font-weight:600}
-.pr-in{padding:0 0 20px}
-.pr pre{margin:0 0 16px;padding:14px;border-radius:12px;background:var(--nuoc);white-space:pre-wrap;overflow-wrap:anywhere;font:400 .9375rem/1.6 'Be Vietnam Pro',sans-serif}
-.pr ul{margin:0;padding-left:20px}.pr li{margin-bottom:6px;overflow-wrap:anywhere}.pr .plain{list-style:none;margin-left:-20px}
-.all{font:600 1rem 'Be Vietnam Pro',sans-serif;min-height:46px;padding:10px 20px;border-radius:999px;border:2px solid var(--kenh);background:none;color:var(--kenh);cursor:pointer;margin:6px 0 14px}
-footer{background:var(--dem);color:#C9D8D2;padding:36px 0;font-size:.9375rem}footer a{color:var(--vang)}
-@media(min-width:800px){
- .who{grid-template-columns:1fr 1fr;max-width:820px}.cover{--hz:392px}.cover .sun{left:72%;top:110px;width:170px}.cover h1{margin:200px 0 44px}
- .crit li{grid-template-columns:minmax(250px,1fr) 1.7fr auto}.crit span{grid-column:2;grid-row:1}.crit em{grid-column:3}
- .rows div{display:grid;grid-template-columns:minmax(200px,1fr) 2.4fr;gap:24px}.rows dd{margin:0}
- .proof{grid-template-columns:300px 1fr;gap:48px;align-items:center}.sw{grid-template-columns:repeat(6,1fr)}
- section{padding-top:84px}
+section{padding:48px 0 12px}section:last-child{padding-bottom:56px}
+.logo{display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:center;margin-top:20px}.logo p{margin:0}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:24px 14px;margin:18px 0 0}
+figure{margin:0}
+figure img{width:100%;border-radius:18px;border:4px solid var(--dem);background:var(--dem)}
+figcaption{margin-top:9px;font-size:.9375rem;line-height:1.45;color:var(--chu)}figcaption b{display:block;color:var(--dem)}
+.fn{margin:0;padding-left:20px}.fn li{margin-bottom:6px}
+.rows{margin:0;border-top:1px solid var(--ke)}
+.rows div{padding:12px 0;border-bottom:1px solid var(--ke)}.rows dt{font-weight:600}.rows dd{margin:2px 0 0;color:var(--chu)}
+.prompts{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--ke)}
+.prompts li{display:grid;grid-template-columns:30px 1fr;gap:2px 10px;padding:12px 0;border-bottom:1px solid var(--ke)}
+.prompts i{font:800 1rem/1.6 'Bricolage Grotesque',sans-serif;color:var(--cafe)}
+.prompts code{font:inherit;background:none;padding:0}.prompts b{font-weight:600}.prompts span{grid-column:2;color:var(--chu);overflow-wrap:anywhere}
+@media(min-width:760px){
+ .cover{--hz:372px}.sun{left:74%;top:104px;width:160px}.cover h1{margin:190px 0 44px}.who{grid-template:auto auto/1fr 1.4fr;grid-auto-flow:column}
+ .pics{grid-template-columns:repeat(4,1fr);gap:28px 18px}.pics.p3{grid-template-columns:repeat(3,1fr);max-width:760px}
+ .rows div{display:grid;grid-template-columns:200px 1fr;gap:24px}.rows dd{margin:0}
+ .prompts li{grid-template-columns:30px 1fr 1.3fr;gap:16px}.prompts span{grid-column:3}
+ section{padding-top:64px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
  @page{size:A4;margin:14mm 13mm}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
- body{font-size:10.5pt;background:#fff}.toc,.all,.scr{display:none}
- .cover{border-radius:14px}.cover{--hz:250px}.cover .sun{top:80px;width:110px}.cover h1{font-size:60pt;margin:130px 0 40px}.w{width:auto;margin:0 6mm}
- section{padding:22px 0 6px}h2{font-size:24pt}h2,h3,h4{break-after:avoid}
- .dark{background:none;color:var(--dem);padding:22px 0 6px;margin:0}.dark a{color:var(--kenh)}.dark h4,.dark .rows dd,.dark figcaption{color:var(--chu)}.dark .rows,.dark .rows div{border-color:var(--ke)}
- .strip{display:grid;grid-template-columns:repeat(4,1fr);margin:12px 0;padding:0;overflow:visible;gap:10px}
- .shot{width:auto;break-inside:avoid}.shot img{border-width:3px;border-radius:12px;box-shadow:none}figcaption{font-size:8.5pt;margin-top:5px}
- .proof{grid-template-columns:150px 1fr;gap:20px}.proof .shot{width:150px}
- .rows div,.crit li,.flow li,.logo,.sw{break-inside:avoid}.pr summary{padding:6px 0;min-height:0;break-after:avoid}.pr summary::after{display:none!important}.pr pre{padding:8px;font-size:9pt;background:#EEF3EF}.pr-in{padding-bottom:8px}
- footer{background:none;color:var(--dem);padding:12px 0}
+ body{font-size:10.5pt;background:#fff}.toc{display:none}.w{width:auto;margin:0 5mm}
+ .cover{--hz:250px;border-radius:14px}.sun{top:80px;width:110px}.cover h1{font-size:58pt;margin:130px 0 40px}.who{grid-template:none;grid-auto-flow:row}
+ #chuc-nang{break-before:page}section,section:last-child{padding:24px 0 4px}h2{font-size:22pt;margin-bottom:10px}h3{font-size:14pt;margin-top:20px}h2,h3{break-after:avoid}
+ .pics,.pics.p3{grid-template-columns:repeat(4,1fr);gap:14px 10px;max-width:none}.pics.p3{grid-template-columns:repeat(3,1fr);max-width:135mm}
+ figure img{border-width:3px;border-radius:11px}figcaption{font-size:8.5pt;margin-top:4px}
+ figure,.rows div,.prompts li,.logo,.fn li{break-inside:avoid}
+ .rows div{display:grid;grid-template-columns:125px 1fr;gap:14px;padding:6px 0}.rows dd{margin:0}
+ .prompts li{grid-template-columns:22px 1fr 1.3fr;gap:12px;padding:6px 0;font-size:9pt;line-height:1.45}.prompts span{grid-column:3}.prompts i{font-size:9pt}
 }</style>
 </head>
 <body>
 <header class="cover"><div class="sun" aria-hidden="true"></div><div class="w">
-<a class="brand" href="https://it1993tiendat.github.io/ben-tu/"><img src="assets/logo-mark.svg" alt="" width="36" height="43">Bến Tư</a>
+<span class="brand"><img src="assets/logo-mark.svg" alt="" width="36" height="43">Bến Tư</span>
 <h1>Báo cáo đồ án</h1>
-<p class="sub">Website gọi món của quán cà phê ven sông Bến Tư, Quận 4. Khách quét mã ở bàn, chọn món và gửi đơn ngay trên điện thoại.</p>
 <dl class="who">
 <div><dt>Sinh viên</dt><dd>Trần Lê Tiến Đạt</dd></div>
 <div><dt>Lớp</dt><dd>AVC1_318C7N</dd></div>
-<div><dt>Ngày nộp</dt><dd>24/12/2026</dd></div>
-<div><dt>Công cụ</dt><dd>HTML, CSS, JavaScript, Supabase, trợ lý AI Claude</dd></div>
+<div><dt>Website</dt><dd><a href="https://it1993tiendat.github.io/ben-tu/">it1993tiendat.github.io/ben-tu</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/it1993tiendat/ben-tu">github.com/it1993tiendat/ben-tu</a></dd></div>
 </dl>
-<div class="go"><a class="btn" href="https://it1993tiendat.github.io/ben-tu/">Mở website</a><a class="btn btn--l" href="https://github.com/it1993tiendat/ben-tu">Xem mã nguồn</a></div>
 </div></header>
 
 <nav class="toc" aria-label="Mục lục"><div>
-<a href="#yeu-cau">Yêu cầu đề bài</a><a href="#mo-ta">1. Mô tả</a><a href="#cac-trang">2. Các trang</a><a href="#chuc-nang">3. Chức năng</a><a href="#file-md">4. File .md</a><a href="#prompt">5. Prompt</a><a href="#huong-phat-trien">Hướng phát triển</a><a href="#dung-thu">Dùng thử</a>
+<a href="#mo-ta">1. Mô tả</a><a href="#cac-trang">2. Các trang</a><a href="#chuc-nang">3. Chức năng</a><a href="#file-md">4. File .md</a><a href="#prompt">5. Prompt</a>
 </div></nav>
 
 <main>
-<section id="yeu-cau"><div class="w">
-<h2>Đối chiếu yêu cầu đề bài</h2>
-<p>Từng yêu cầu của đề, điểm tối đa và chỗ xem trong dự án.</p>
-<ul class="crit">
-<li><b>Ít nhất 3 trang</b><em>3 đ</em><span>5 trang: <a href="https://it1993tiendat.github.io/ben-tu/">Trang Chủ</a>, <a href="https://it1993tiendat.github.io/ben-tu/about.html">Về Chúng Tôi</a>, <a href="https://it1993tiendat.github.io/ben-tu/detail.html?id=com-tam-suon">Chi tiết món</a>, <a href="https://it1993tiendat.github.io/ben-tu/cart.html">Món đã chọn</a>, <a href="https://it1993tiendat.github.io/ben-tu/admin.html">Quản trị</a>.</span></li>
-<li><b>Có database</b><em>3 đ</em><span>Supabase: 5 bảng dữ liệu và một kho ảnh. Thực đơn 29 món đọc trực tiếp từ database.</span></li>
-<li><b>Ít nhất 2 chức năng sửa database</b><em>2 đ</em><span>Có đủ insert, update, delete: chọn món, đổi số lượng, bỏ món, gửi đơn, quản lý thực đơn và bàn.</span></li>
-<li><b>Nhúng Google Map</b><em>0,5 đ</em><span>Bản đồ Bến Vân Đồn ở trang <a href="https://it1993tiendat.github.io/ben-tu/about.html#ban-do">Về Chúng Tôi</a>.</span></li>
-<li><b>Sử dụng file .md</b><em>0,5 đ</em><span>PRD.md, DESIGN.md, README.md, BAO_CAO.md, PROMPTS.md.</span></li>
-<li><b>Đưa code lên GitHub, công khai</b><em>0,5 đ</em><span><a href="https://github.com/it1993tiendat/ben-tu">github.com/it1993tiendat/ben-tu</a></span></li>
-<li><b>Deploy website</b><em>0,5 đ</em><span>GitHub Pages: <a href="https://it1993tiendat.github.io/ben-tu/">it1993tiendat.github.io/ben-tu</a></span></li>
-</ul>
-<h3>Các lỗi bị trừ điểm đã tránh</h3>
-<dl class="rows"><div><dt>Các trang liên kết với nhau</dt><dd>Thanh menu giống nhau ở mọi trang khách. Từ Trang Chủ bấm “Về Chúng Tôi”, “Món đã chọn” hay tên món đều tới đúng trang.</dd></div><div><dt>Thương hiệu hư cấu phải tạo logo trước</dt><dd>Bến Tư là thương hiệu hư cấu. Logo được tạo ở prompt đầu tiên, trước khi viết code, rồi dùng đúng file đó ở mọi trang, hóa đơn và mã QR bàn.</dd></div></dl>
-</div></section>
-
 <section id="mo-ta"><div class="w">
 <h2>1. Mô tả dự án</h2>
-<p><b>Lĩnh vực:</b> quán ăn uống. <b>Thương hiệu:</b> Bến Tư, một quán cà phê hư cấu ven kênh Bến Nghé, phía Bến Vân Đồn, Quận 4. Tên ghép từ “bến”, chỗ ghe xuồng ghé vào, và “Tư”, cách người Sài Gòn gọi Quận 4. Quán mở từ 6:00 đến 22:00, bán cà phê, trà, điểm tâm, cơm trưa, món ăn xế và bánh ngọt.</p>
-<p><b>Khách hàng chính</b> là người trẻ, gọi món bằng điện thoại. Vì vậy mọi màn hình được thiết kế cho điện thoại trước: nút to, danh sách gọn, ảnh vuốt ngang, không cần tạo tài khoản.</p>
-<h3>Logo</h3>
-<div class="logo"><img src="assets/logo-mark.svg" alt="Logo Bến Tư: số 4 trên mặt sông lúc mặt trời lặn, trong khung vòm" width="112" height="134"><p>Khung vòm là cửa kho cảng Quận 4. Số 4 dựng từ cọc bến. Mặt trời lặn trên sông, bên dưới là sóng nước. Hình vòm, mặt trời và sóng được dùng lại khắp website.</p></div>
-<h3>Màu sắc</h3>
-<div class="sw"><span style="background:#12302C;color:#F3F6F1">Sông đêm<br>#12302C</span><span style="background:#1E5B54;color:#F3F6F1">Nước kênh<br>#1E5B54</span><span style="background:#F0A830">Vàng ghe<br>#F0A830</span><span style="background:#5A3A28;color:#F3F6F1">Cà phê<br>#5A3A28</span><span style="background:#F3F6F1">Mặt nước<br>#F3F6F1</span><span style="background:#E3E9E1">Sương sông<br>#E3E9E1</span></div>
-<h3>Cảnh sông đổi theo giờ thật</h3>
-<p>Mở web buổi trưa thấy nắng trong, buổi chiều thấy hoàng hôn, buổi tối thấy trăng sao và đèn trong kho sáng lên.</p>
-<div class="strip" tabindex="0" role="group" aria-label="Trang Chủ theo từng buổi"><figure class="shot"><img src="assets/bao-cao/trang-chu.jpg" alt="Buổi trưa" width="469" height="1015" loading="lazy"><figcaption>Buổi trưa</figcaption></figure><figure class="shot"><img src="assets/bao-cao/hoang-hon.jpg" alt="Hoàng hôn" width="469" height="1015" loading="lazy"><figcaption>Hoàng hôn</figcaption></figure><figure class="shot"><img src="assets/bao-cao/ban-dem.jpg" alt="Buổi tối" width="469" height="1015" loading="lazy"><figcaption>Buổi tối</figcaption></figure></div>
+<dl class="rows">
+<div><dt>Lĩnh vực</dt><dd>Quán ăn uống: cà phê, điểm tâm, cơm trưa, ăn xế.</dd></div>
+<div><dt>Thương hiệu</dt><dd>Bến Tư, quán cà phê hư cấu ven sông ở Bến Vân Đồn, Quận 4, TP.HCM.</dd></div>
+<div><dt>Website dùng để</dt><dd>Giới thiệu quán và gọi món. Khách quét mã QR ở bàn, chọn món, gửi đơn bằng điện thoại.</dd></div>
+<div><dt>Công nghệ</dt><dd>HTML, CSS, JavaScript; database Supabase; chạy trên GitHub Pages.</dd></div>
+</dl>
+<div class="logo"><img src="assets/logo-mark.svg" alt="Logo Bến Tư" width="104" height="124"><p><b>Logo</b> tự thiết kế: số 4 là Quận 4, đứng trên mặt sông lúc mặt trời lặn, trong khung vòm của kho cảng. Logo này dùng chung cho mọi trang.</p></div>
 </div></section>
 
 <section id="cac-trang"><div class="w">
 <h2>2. Các trang trong dự án</h2>
-<p>Ảnh chụp từ website đang chạy, trên màn hình điện thoại. <span class="scr">Vuốt ngang để xem tiếp.</span></p>
-<h3>Trang Chủ</h3>
-<p>Mở đầu bằng cảnh sông, tiếp theo là món gợi ý theo buổi đang phục vụ và thực đơn 29 món chia 6 nhóm. Bấm dấu + là chọn món.</p>
-<div class="strip" tabindex="0" role="group" aria-label="Ảnh Trang Chủ"><figure class="shot"><img src="assets/bao-cao/trang-chu.jpg" alt="Mở đầu Trang Chủ" width="469" height="1015" loading="lazy"><figcaption>Mở đầu Trang Chủ</figcaption></figure><figure class="shot"><img src="assets/bao-cao/goi-y.jpg" alt="“Gợi ý lúc này”: ảnh món lớn, vuốt ngang" width="469" height="1015" loading="lazy"><figcaption>“Gợi ý lúc này”: ảnh món lớn, vuốt ngang</figcaption></figure><figure class="shot"><img src="assets/bao-cao/thuc-don.jpg" alt="Thực đơn gọn, nhóm món luôn nằm trên đầu" width="469" height="1015" loading="lazy"><figcaption>Thực đơn gọn, nhóm món luôn nằm trên đầu</figcaption></figure></div>
-<figure class="wide"><img src="assets/bao-cao/may-tinh.jpg" alt="Trang Chủ trên máy tính" width="1279" height="810" loading="lazy"><figcaption>Trang Chủ trên máy tính</figcaption></figure>
-<h3>Về Chúng Tôi và Chi tiết món</h3>
-<p>Về Chúng Tôi kể câu chuyện quán, một ngày ở Bến Tư và chỉ đường bằng Google Map. Chi tiết món có ảnh lớn, giá, giờ phục vụ, thành phần và món gọi kèm.</p>
-<div class="strip" tabindex="0" role="group" aria-label="Ảnh Về Chúng Tôi và Chi tiết món"><figure class="shot"><img src="assets/bao-cao/ve-chung-toi.jpg" alt="Về Chúng Tôi" width="469" height="1015" loading="lazy"><figcaption>Về Chúng Tôi</figcaption></figure><figure class="shot"><img src="assets/bao-cao/ban-do.jpg" alt="Google Map khu Bến Vân Đồn" width="469" height="1015" loading="lazy"><figcaption>Google Map khu Bến Vân Đồn</figcaption></figure><figure class="shot"><img src="assets/bao-cao/chi-tiet-mon.jpg" alt="Chi tiết món" width="469" height="1015" loading="lazy"><figcaption>Chi tiết món</figcaption></figure></div>
-<h3>Món đã chọn (giỏ hàng)</h3>
-<p>Khách đang gọi món chứ không mua hàng, nên website ghi là “Món đã chọn”. Trang này để đổi số lượng, bỏ món, chọn bàn, thanh toán và theo dõi đơn.</p>
-<div class="strip" tabindex="0" role="group" aria-label="Ảnh trang Món đã chọn"><figure class="shot"><img src="assets/bao-cao/mon-da-chon.jpg" alt="Đổi số lượng, bỏ món" width="469" height="1015" loading="lazy"><figcaption>Đổi số lượng, bỏ món</figcaption></figure><figure class="shot"><img src="assets/bao-cao/chon-ban.jpg" alt="Chọn bàn, thấy bàn nào trống" width="469" height="1015" loading="lazy"><figcaption>Chọn bàn, thấy bàn nào trống</figcaption></figure><figure class="shot"><img src="assets/bao-cao/thanh-toan-qr.jpg" alt="Thanh toán bằng mã QR mô phỏng" width="469" height="1015" loading="lazy"><figcaption>Thanh toán bằng mã QR mô phỏng</figcaption></figure><figure class="shot"><img src="assets/bao-cao/don-cua-ban.jpg" alt="Theo dõi đơn, tự cập nhật" width="469" height="1015" loading="lazy"><figcaption>Theo dõi đơn, tự cập nhật</figcaption></figure></div>
-<h3>Quản trị và Nhân viên</h3>
-<p>Một trang riêng cho quầy. Nhân viên lo đơn, bàn và hóa đơn. Quản trị có thêm thực đơn, nhóm món và doanh thu.</p>
-<div class="strip" tabindex="0" role="group" aria-label="Ảnh trang quầy"><figure class="shot"><img src="assets/bao-cao/dang-nhap.jpg" alt="Chọn vai trò, bấm là vào" width="469" height="1015" loading="lazy"><figcaption>Chọn vai trò, bấm là vào</figcaption></figure><figure class="shot"><img src="assets/bao-cao/don-hang.jpg" alt="Đơn mới, từng bước xử lý" width="469" height="1015" loading="lazy"><figcaption>Đơn mới, từng bước xử lý</figcaption></figure><figure class="shot"><img src="assets/bao-cao/so-do-quan.jpg" alt="Sơ đồ quán, trả bàn" width="469" height="1015" loading="lazy"><figcaption>Sơ đồ quán, trả bàn</figcaption></figure><figure class="shot"><img src="assets/bao-cao/hoa-don.jpg" alt="Hóa đơn in được" width="469" height="1015" loading="lazy"><figcaption>Hóa đơn in được</figcaption></figure><figure class="shot"><img src="assets/bao-cao/ma-qr-ban.jpg" alt="Mã QR dán ở từng bàn" width="469" height="1015" loading="lazy"><figcaption>Mã QR dán ở từng bàn</figcaption></figure><figure class="shot"><img src="assets/bao-cao/sua-mon.jpg" alt="Quản trị sửa món, giá, ảnh" width="469" height="1015" loading="lazy"><figcaption>Quản trị sửa món, giá, ảnh</figcaption></figure><figure class="shot"><img src="assets/bao-cao/doanh-thu.jpg" alt="Báo cáo doanh thu theo ngày" width="469" height="1015" loading="lazy"><figcaption>Báo cáo doanh thu theo ngày</figcaption></figure></div>
+<div class="pics p3">
+<figure><img src="assets/bao-cao/trang-chu.jpg" alt="Trang Chủ" width="469" height="1015" loading="lazy"><figcaption><b><a href="https://it1993tiendat.github.io/ben-tu/">Trang Chủ</a></b> Giới thiệu quán và thực đơn 29 món.</figcaption></figure>
+<figure><img src="assets/bao-cao/ve-chung-toi.jpg" alt="Về Chúng Tôi" width="469" height="1015" loading="lazy"><figcaption><b><a href="https://it1993tiendat.github.io/ben-tu/about.html">Về Chúng Tôi</a></b> Câu chuyện quán, giờ phục vụ.</figcaption></figure>
+<figure><img src="assets/bao-cao/ban-do.jpg" alt="Google Map" width="469" height="1015" loading="lazy"><figcaption><b><a href="https://it1993tiendat.github.io/ben-tu/about.html#ban-do">Google Map</a></b> Nằm trong trang Về Chúng Tôi.</figcaption></figure>
+<figure><img src="assets/bao-cao/chi-tiet-mon.jpg" alt="Chi tiết món" width="469" height="1015" loading="lazy"><figcaption><b><a href="https://it1993tiendat.github.io/ben-tu/detail.html?id=com-tam-suon">Chi tiết món</a></b> Ảnh, giá, mô tả, thành phần.</figcaption></figure>
+<figure><img src="assets/bao-cao/mon-da-chon.jpg" alt="Món đã chọn" width="469" height="1015" loading="lazy"><figcaption><b><a href="https://it1993tiendat.github.io/ben-tu/cart.html">Món đã chọn</a></b> Giỏ món, gửi đơn, thanh toán.</figcaption></figure>
+<figure><img src="assets/bao-cao/dang-nhap.jpg" alt="Quản trị" width="469" height="1015" loading="lazy"><figcaption><b><a href="https://it1993tiendat.github.io/ben-tu/admin.html">Quản trị</a></b> Dành cho chủ quán và nhân viên.</figcaption></figure>
+</div>
 </div></section>
 
-<section id="chuc-nang" class="dark"><div class="w">
-<h2>3. Chức năng</h2>
-<h3>Từ lúc khách quét mã tới lúc trả bàn</h3>
-<ol class="flow">
-<li><b>Quét mã QR trên bàn</b>Mở thẳng thực đơn, website tự nhớ số bàn.</li>
-<li><b>Chọn món, gửi đơn</b>Nhập tên, số điện thoại, chọn tiền mặt hoặc QR. Bàn tự chuyển sang “Có khách”.</li>
-<li><b>Quầy thấy đơn ngay</b>Có số bàn, món, cách trả tiền và tiếng báo, không cần tải lại trang.</li>
-<li><b>Pha chế, mang ra bàn</b>Nhân viên bấm từng bước, điện thoại của khách tự đổi trạng thái.</li>
-<li><b>Thu tiền, in hóa đơn</b>Quầy xác nhận đã nhận tiền rồi mới tính là đã thanh toán.</li>
-<li><b>Trả bàn</b>Khách về, bàn trống trở lại. Cuối ngày quản trị xem doanh thu.</li>
-</ol>
-<div class="proof"><figure class="shot"><img src="assets/bao-cao/dien-thoai-that.webp" alt="Ảnh chụp điện thoại thật: quầy đã nhận đơn BT-0665, bàn 3" width="933" height="2000" loading="lazy"><figcaption>Ảnh chụp từ điện thoại của sinh viên</figcaption></figure>
-<div><h3 style="margin-top:0">Đã thử bằng điện thoại thật</h3><p>Sinh viên quét mã bàn 3 và gửi đơn BT-0665 gồm cơm tấm, cà phê cốt dừa và trà tắc xí muội, tổng 136.000 ₫. Trang Nhân viên hiện đúng số bàn, món và tiền ngay lúc đó. Sơ đồ quán tự báo bàn 3 có khách.</p></div></div>
-<h3>Thêm, sửa, xóa dữ liệu</h3>
-<dl class="rows"><div><dt>Chọn món</dt><dd><span class="tag">insert</span> bảng <code>cart_items</code>, khách làm</dd></div><div><dt>Đổi số lượng</dt><dd><span class="tag u">update</span> bảng <code>cart_items</code>, khách làm</dd></div><div><dt>Bỏ món</dt><dd><span class="tag d">delete</span> bảng <code>cart_items</code>, khách làm</dd></div><div><dt>Gửi đơn</dt><dd><span class="tag">insert</span> đơn vào <code>orders</code>, <span class="tag d">delete</span> món đã chọn, <span class="tag u">update</span> bàn thành có khách</dd></div><div><dt>Xử lý đơn, xác nhận tiền, trả bàn</dt><dd><span class="tag u">update</span> <code>orders</code>, <code>cafe_tables</code>, nhân viên và quản trị làm</dd></div><div><dt>Quản lý món, giá, ảnh, nhóm món, bàn</dt><dd><span class="tag">insert</span><span class="tag u">update</span><span class="tag d">delete</span> <code>menu_items</code>, <code>categories</code>, <code>cafe_tables</code>, chỉ quản trị</dd></div></dl>
-<h3>Database Supabase</h3>
-<dl class="rows"><div><dt>categories</dt><dd>6 nhóm món và giờ phục vụ từng nhóm</dd></div><div><dt>menu_items</dt><dd>29 món: tên, giá, mô tả, thành phần, ảnh, còn hàng hay không</dd></div><div><dt>cart_items</dt><dd>Món đã chọn của từng khách</dd></div><div><dt>orders</dt><dd>Đơn hàng, số bàn, món, tổng tiền, trạng thái đơn và tiền</dd></div><div><dt>cafe_tables</dt><dd>12 bàn: khu, số ghế, trống hay có khách</dd></div><div><dt>Dữ liệu mẫu</dt><dd>Hóa đơn giả lập 30 ngày. Lỡ xóa hết thì quản trị bấm “Khôi phục dữ liệu mẫu”.</dd></div></dl>
-<h3>Bảo mật</h3>
-<p>Bật Row Level Security trên cả 5 bảng: khách chỉ thấy món và đơn của mình, chỉ quản trị sửa được thực đơn. Website chỉ dùng khóa công khai. Khóa bí mật và mật khẩu database không có trong mã nguồn hay trên GitHub. Tổng tiền do database tự tính.</p>
-<h3>Kết quả kiểm tra</h3>
-<dl class="rows"><div><dt>Khách</dt><dd>Chọn món, đổi số lượng, bỏ món, gửi đơn, thanh toán QR: đạt. Thử tự sửa giá, sửa đơn, xem đơn người khác: bị chặn.</dd></div><div><dt>Nhân viên</dt><dd>Nhận đơn, xử lý từng bước, xác nhận tiền, in hóa đơn, trả bàn: đạt. Thử sửa giá, xem doanh thu: bị chặn.</dd></div><div><dt>Quản trị</dt><dd>Thêm, sửa, xóa món, nhóm món, bàn; tải ảnh; xem doanh thu; khôi phục dữ liệu: đạt.</dd></div><div><dt>Lỗi đã tìm và sửa</dt><dd>Quản trị không xóa được ảnh cũ trong kho ảnh; danh sách món trên điện thoại quá cao; hình nền Trang Chủ bị cụt mép phải.</dd></div></dl>
+<section id="chuc-nang"><div class="w">
+<h2>3. Các chức năng</h2>
+<p>Dữ liệu lưu trên Supabase gồm 5 bảng: món, nhóm món, món đã chọn, đơn hàng, bàn.</p>
+<h3>Khách hàng</h3>
+<ul class="fn"><li>Quét mã QR ở bàn để mở thực đơn, lọc món theo nhóm</li><li>Chọn món <code>insert</code></li><li>Đổi số lượng <code>update</code></li><li>Bỏ món <code>delete</code></li><li>Gửi đơn tại bàn hoặc mang đi <code>insert</code></li><li>Thanh toán tiền mặt hoặc QR (mô phỏng), theo dõi trạng thái đơn</li></ul>
+<div class="pics"><figure><img src="assets/bao-cao/thuc-don.jpg" alt="Chọn món" width="469" height="1015" loading="lazy"><figcaption><b>Chọn món</b></figcaption></figure><figure><img src="assets/bao-cao/chon-ban.jpg" alt="Chọn bàn" width="469" height="1015" loading="lazy"><figcaption><b>Chọn bàn</b></figcaption></figure><figure><img src="assets/bao-cao/thanh-toan-qr.jpg" alt="Thanh toán QR" width="469" height="1015" loading="lazy"><figcaption><b>Thanh toán QR</b></figcaption></figure><figure><img src="assets/bao-cao/don-cua-ban.jpg" alt="Theo dõi đơn" width="469" height="1015" loading="lazy"><figcaption><b>Theo dõi đơn</b></figcaption></figure></div>
+<h3>Nhân viên</h3>
+<ul class="fn"><li>Nhận đơn mới ngay khi khách gửi, không cần tải lại trang</li><li>Cập nhật trạng thái đơn, xác nhận đã thu tiền, trả bàn <code>update</code></li><li>In hóa đơn, in mã QR cho từng bàn</li></ul>
+<div class="pics"><figure><img src="assets/bao-cao/don-hang.jpg" alt="Xử lý đơn" width="469" height="1015" loading="lazy"><figcaption><b>Xử lý đơn</b></figcaption></figure><figure><img src="assets/bao-cao/so-do-quan.jpg" alt="Sơ đồ bàn" width="469" height="1015" loading="lazy"><figcaption><b>Sơ đồ bàn</b></figcaption></figure><figure><img src="assets/bao-cao/hoa-don.jpg" alt="Hóa đơn" width="469" height="1015" loading="lazy"><figcaption><b>Hóa đơn</b></figcaption></figure><figure><img src="assets/bao-cao/ma-qr-ban.jpg" alt="Mã QR bàn" width="469" height="1015" loading="lazy"><figcaption><b>Mã QR bàn</b></figcaption></figure></div>
+<h3>Quản trị</h3>
+<ul class="fn"><li>Thêm, sửa, xóa món, giá, ảnh, nhóm món, bàn <code>insert, update, delete</code></li><li>Xem doanh thu theo ngày, món bán chạy</li><li>Khôi phục dữ liệu mẫu</li></ul>
+<div class="pics"><figure><img src="assets/bao-cao/sua-mon.jpg" alt="Sửa món" width="469" height="1015" loading="lazy"><figcaption><b>Sửa món</b></figcaption></figure><figure><img src="assets/bao-cao/doanh-thu.jpg" alt="Doanh thu theo ngày" width="469" height="1015" loading="lazy"><figcaption><b>Doanh thu theo ngày</b></figcaption></figure></div>
+<p style="margin-top:20px">Tài khoản dùng thử ở <a href="https://it1993tiendat.github.io/ben-tu/admin.html">trang Quản trị</a>: <b>quantri</b> hoặc <b>nhanvien</b>, mật khẩu <b>BenTu2026</b>.</p>
 </div></section>
 
 <section id="file-md"><div class="w">
 <h2>4. Các file .md</h2>
-<dl class="rows"><div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/PRD.md">PRD.md</a></dt><dd><b>Làm cái gì.</b> Bản yêu cầu sản phẩm: mục tiêu, người dùng, các trang, chức năng, bảng database, quy tắc bảo mật, tiêu chí nghiệm thu. Viết code dựa theo file này nên không làm thiếu hay lạc đề.</dd></div><div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/DESIGN.md">DESIGN.md</a></dt><dd><b>Trông thế nào.</b> Sổ tay thiết kế: cách dùng logo, màu, chữ, bố cục, hiệu ứng. Nhờ file này các trang làm trước và làm sau giống nhau.</dd></div><div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/README.md">README.md</a></dt><dd>Giới thiệu dự án, cấu trúc thư mục, hướng dẫn cài database và đưa website lên mạng.</dd></div><div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/BAO_CAO.md">BAO_CAO.md</a></dt><dd>Báo cáo dạng văn bản, đủ các mục đề yêu cầu.</dd></div><div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/PROMPTS.md">PROMPTS.md</a></dt><dd>Nguyên văn từng prompt theo thứ tự và kết quả.</dd></div><div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/assets/menu/NGUON-ANH.md">NGUON-ANH.md</a></dt><dd>Nguồn và giấy phép của từng ảnh món.</dd></div></dl>
+<dl class="rows">
+<div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/PRD.md">PRD.md</a></dt><dd>Bản yêu cầu sản phẩm: website làm gì, có trang nào, chức năng và database ra sao. AI dựa vào đây để viết code đúng yêu cầu.</dd></div>
+<div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/DESIGN.md">DESIGN.md</a></dt><dd>Quy định thiết kế: logo, màu, chữ, bố cục, hiệu ứng. Giúp mọi trang đồng bộ.</dd></div>
+<div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/README.md">README.md</a></dt><dd>Giới thiệu dự án và hướng dẫn cài đặt.</dd></div>
+<div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/PROMPTS.md">PROMPTS.md</a></dt><dd>Nguyên văn các prompt theo thứ tự và kết quả.</dd></div>
+<div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/BAO_CAO.md">BAO_CAO.md</a></dt><dd>Báo cáo dạng văn bản.</dd></div>
+<div><dt><a href="https://github.com/it1993tiendat/ben-tu/blob/main/assets/menu/NGUON-ANH.md">NGUON-ANH.md</a></dt><dd>Nguồn các ảnh món.</dd></div>
+</dl>
 </div></section>
 
 <section id="prompt"><div class="w">
-<h2>5. Thứ tự các prompt</h2>
-<p>51 prompt theo đúng thứ tự trong cuộc trò chuyện với Claude. <span class="scr">Bấm vào từng dòng để xem nguyên văn và kết quả.</span> Mật khẩu lỡ gửi trong prompt đã được lược bỏ.</p>
-<button type="button" class="all" id="all">Mở tất cả</button>
-<details class="pr"><summary><b>1</b><span>Đọc file "Bài kiểm tra cuối khóa.pdf" trong thư mục này. Đây là đề đồ án của tôi, hạn nộp…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Đọc file "Bài kiểm tra cuối khóa.pdf" trong thư mục này. Đây là đề đồ án của tôi, hạn nộp 27/12/2026.
-
-Chủ đề: website quán cà phê hư cấu "Bến Tư", ven sông ở Quận 4, TP.HCM.
-
-Yêu cầu:
-- Các trang: Trang Chủ (có menu món), Về Chúng Tôi, Chi tiết món, Giỏ hàng. Thanh menu ở mọi trang phải liên kết đúng với nhau.
-- Web tĩnh HTML/CSS/JavaScript, deploy lên GitHub Pages.
-- Database Supabase: bảng món, giỏ hàng, đơn hàng. Bật Row Level Security, chỉ dùng khóa public ở frontend, không đưa khóa bí mật lên GitHub.
-- Chức năng: thêm món vào giỏ (insert), đổi số lượng (update), xóa món (delete), đặt hàng.
-- Nhúng Google Map khu Bến Vân Đồn.
-- Tạo logo trước, sau đó dùng đúng logo đó trên toàn website.
-- Có các file PRD.md, DESIGN.md, README.md, BAO_CAO.md (đủ các mục báo cáo trong đề).
-- Sau mỗi prompt của tôi, ghi nguyên văn prompt và tóm tắt kết quả vào PROMPTS.md theo đúng thứ tự, tính cả prompt này.
-
-Tôi không rành lập trình, hãy giải thích đơn giản và hướng dẫn từng bước những việc tôi phải tự làm (tạo tài khoản, đăng nhập Supabase, GitHub).
-
-Bắt đầu với logo, PRD.md và DESIGN.md, rồi dừng lại cho tôi duyệt trước khi viết code.</pre><h4>Kết quả</h4><ul><li>Đọc đề "Bài kiểm tra cuối khóa.pdf": 7 tiêu chí chấm (tổng 10 điểm), 5 mục báo cáo bắt buộc, 3 lỗi trừ điểm, hạn nộp 27/12/2026.</li><li><b>Tạo logo</b> Bến Tư (làm trước mọi thứ khác):</li><li><code>assets/logo-mark.svg</code>: biểu tượng khung vòm kho cảng, số 4 dựng từ cọc bến, mặt trời lặn và bóng nước.</li><li><code>assets/logo.svg</code>: logo đầy đủ gồm biểu tượng + chữ "Bến Tư" + dòng "cà phê ven sông Quận 4".</li><li><b>Viết <code>PRD.md</code></b>: mục tiêu, người dùng, 4 trang, 8 chức năng (F1–F8), thiết kế 3 bảng Supabase (<code>menu_items</code>, <code>cart_items</code>, <code>orders</code>) và hàm <code>place_order</code>, quy tắc Row Level Security, quy định về khóa public/khóa bí mật, cấu trúc thư mục, tiêu chí nghiệm thu, bảng đối chiếu với từng tiêu chí chấm điểm, danh sách việc người dùng phải tự làm.</li><li><b>Viết <code>DESIGN.md</code></b>: ý tưởng "Chiều trên bến", quy tắc dùng logo, bảng 7 màu (đã kiểm tra độ tương phản), 2 font có dấu tiếng Việt (Bricolage Grotesque, Be Vietnam Pro), bố cục từng trang bằng sơ đồ, thành phần giao diện, thực đơn mẫu 12 món.</li><li>Tạo file <code>PROMPTS.md</code> này.</li><li>Dừng lại chờ duyệt, <b>chưa viết code website</b>.</li></ul></div></details>
-<details class="pr"><summary><b>2</b><span>[Dán kèm: thông tin tài khoản Admin, link website, link GitHub, thông tin project Supabase…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>[Dán kèm: thông tin tài khoản Admin, link website, link GitHub, thông tin project Supabase và kết nối PostgreSQL của một dự án cũ – đã lược bỏ]
-
-TÔI GỦI THÊM CHO BẠN ĐỂ HOC HỎI
-vÌ BÀI ĐỒ ÁN MỚI NÀY
-sAU KHI LÀM XONG CẦN PHẢI UPLOAD LÊN GITHUB VÀ UPLOAD DATABASE LÊN ONLINE SUPA HỈU KO
-
-TOI GỬI THÊM CÁC THÔNG TIN ĐỂ CHO BẠN HỌC HỎI</pre><h4>Kết quả</h4><ul><li>Xác nhận cách nộp bài: code đưa lên GitHub (bật GitHub Pages), database tạo trên Supabase online.</li><li>Bến Tư sẽ dùng <b>một project Supabase mới, riêng</b>; chỉ cần Project URL và Publishable key. Không dùng, không lưu, không ghi lại thông tin của dự án cũ.</li><li>Khuyên người dùng đổi ngay mật khẩu Admin và mật khẩu Database của dự án cũ vì đã dán vào đoạn chat.</li></ul></div></details>
-<details class="pr"><summary><b>3</b><span>BẠN CẦN TÔI LOGIN GITHUT , KẾT NỐI GITHUB HAY KẾT NỐI THÔNG TIN GÌ ĐỂ CHO BẠN THUẬN TIỆN T…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>BẠN CẦN TÔI LOGIN GITHUT , KẾT NỐI GITHUB HAY KẾT NỐI THÔNG TIN GÌ ĐỂ CHO BẠN THUẬN TIỆN TẠO DB THÌ CỨ NÓI NHÉ
-
-HỈU KO</pre><h4>Kết quả</h4><ul><li>Giải thích: hiện chưa cần đăng nhập gì; chỉ cần duyệt logo, PRD.md, DESIGN.md.</li><li>Tới bước database: người dùng tự tạo project Supabase mới, bật Anonymous Sign-ins, chạy <code>supabase/schema.sql</code>, rồi chỉ gửi Project URL và Publishable key. Không gửi mật khẩu hay Secret key.</li><li>Kiểm tra máy: đã có Git; chưa có GitHub CLI (<code>gh</code>). Đề xuất cài GitHub CLI và đăng nhập một lần để trợ lý có thể tự tạo repo, đẩy code và bật GitHub Pages.</li></ul></div></details>
-<details class="pr"><summary><b>4</b><span>quán cafe ven sông quận 4 , có cả menu đồ ăn , đồ uống Cafe sáng , điểm tâm trưa chìu , đầ…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>quán cafe ven sông quận 4 , có cả menu đồ ăn , đồ uống
-Cafe sáng , điểm tâm trưa chìu , đầy đủ nhé
-làm cho tôi trang admin quản trị đầy đủ luôn nhé</pre><h4>Kết quả</h4><ul><li>Cập nhật <code>PRD.md</code> lên bản 1.1:</li><li>Thực đơn đầy đủ 29 món, chia 6 nhóm có giờ phục vụ: Cà phê; Trà, nước ép &amp; sinh tố; Điểm tâm sáng (6:00–10:30); Cơm trưa (10:30–14:00); Ăn xế chiều (14:00–18:00); Bánh &amp; tráng miệng.</li><li>Quy tắc mới: giờ ghé lấy phải nằm trong giờ phục vụ của các món trong giỏ; khách xem lại trạng thái đơn ở trang Giỏ hàng.</li><li>Thêm trang quản trị <code>admin.html</code> với 9 chức năng (A1–A9): đăng nhập, tổng quan doanh thu, quản lý đơn và đổi trạng thái, nhận đơn mới tức thì, thêm/sửa/xóa món, bật/tắt còn hàng, tải ảnh món, quản lý nhóm món.</li><li>Database thêm bảng <code>categories</code>, kho ảnh <code>menu-images</code>, hàm <code>is_admin()</code> và <code>admin_stats()</code>; bảng RLS chia quyền khách và quản trị; thêm file <code>supabase/make-admin.sql</code>.</li><li>Cập nhật <code>DESIGN.md</code>:</li><li>Ý tưởng "mặt trời theo giờ": mặt trời ở phần mở đầu Trang Chủ di chuyển theo giờ thật và báo bữa đang phục vụ.</li><li>Bố cục mới cho Trang Chủ, Về Chúng Tôi (trục "Một ngày ở Bến Tư"), Giỏ hàng (mục "Đơn của bạn") và toàn bộ trang quản trị.</li><li>Màu nhãn trạng thái đơn (đã kiểm tra độ tương phản), các thành phần riêng của trang quản trị, bảng thực đơn 29 món.</li><li>Vẫn dừng lại chờ duyệt, chưa viết code.</li></ul></div></details>
-<details class="pr"><summary><b>5</b><span>dùng skill design ui ux promax có sẵn thiết kế giao diện độc lạ đẹp mượt nhé</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>dùng skill design ui ux promax có sẵn thiết kế giao diện độc lạ đẹp mượt nhé</pre><h4>Kết quả</h4><ul><li>Kiểm tra danh sách skill và thư mục cài đặt trên máy: không có skill nào tên "UI UX Pro Max".</li><li>Tiếp tục dùng skill thiết kế có sẵn <b>frontend-design</b> cho DESIGN.md và phần giao diện sắp làm, nhắm tới giao diện riêng, mượt, đúng chất quán ven sông.</li></ul></div></details>
-<details class="pr"><summary><b>6</b><span>Duyệt, viết code</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Duyệt, viết code</pre><h4>Kết quả</h4><ul><li>Viết <code>supabase/schema.sql</code>: 4 bảng (<code>categories</code>, <code>menu_items</code>, <code>cart_items</code>, <code>orders</code>), bật Row Level Security cho tất cả, hàm <code>is_admin</code>, <code>place_order</code>, <code>admin_stats</code>, kho ảnh <code>menu-images</code>, bật Realtime cho đơn hàng, dữ liệu mẫu 6 nhóm và 29 món. Viết <code>supabase/make-admin.sql</code>.</li><li>Viết code dùng chung: <code>css/style.css</code>, <code>js/config.js</code> (chỉ chứa Project URL và khóa public), <code>js/supabase.js</code>, <code>js/layout.js</code> (thanh menu, chân trang, số món trong giỏ).</li><li>Làm 4 trang khách: <code>index.html</code> (mặt trời chạy theo giờ, thực đơn theo buổi), <code>about.html</code> (câu chuyện, trục "Một ngày ở Bến Tư", Google Map Bến Vân Đồn), <code>detail.html</code>, <code>cart.html</code> (thêm/đổi số lượng/xóa, đặt hàng, xem đơn).</li><li>Làm trang quản trị <code>admin.html</code>: đăng nhập, tổng quan doanh thu, đơn hàng (đổi trạng thái, đơn mới hiện tức thì), thêm/sửa/xóa món, tải ảnh, bật/tắt còn hàng, nhóm món.</li><li>Chạy thử trên máy bằng một database giả lập (chỉ dùng khi thử, không đưa lên GitHub).</li></ul></div></details>
-<details class="pr"><summary><b>7</b><span>D:\DO_AN_TOT_NGHIEP\AgentKit_v3.2.0_Backup_2026-11-27\AgentKit_v3.2.0_Backup_2026-11-27\ c…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>D:\DO_AN_TOT_NGHIEP\AgentKit_v3.2.0_Backup_2026-11-27\AgentKit_v3.2.0_Backup_2026-11-27\
-các thư mục agent tôi vừa tải sẵn cho bạn rồi
-tự xem xét các skill nào cần thiết cho việc design thiết kế hình ảnh
-Website tự cài và dùng nhé
-tôi mún website của tôi là bắt mắt sieu đẳng
-Hiêu ứng 5D 4D gì đó đầy đủ nhé</pre><h4>Kết quả</h4><ul><li>Đọc các file hướng dẫn skill thiết kế trong thư mục AgentKit (chỉ đọc nội dung, không chạy script hay cài gì từ thư mục tải về, vì chưa rõ nguồn). Lấy các nguyên tắc về chuyển động, chiều sâu 3D và khả năng truy cập để áp dụng.</li><li>Thêm thư mục AgentKit vào <code>.gitignore</code> để không bị đưa lên GitHub.</li><li>Thêm hiệu ứng chiều sâu: ảnh món nghiêng 3D theo con trỏ, mặt trời và đường chân trời chuyển động lớp (parallax), bóng chữ phản chiếu trên mặt nước.</li></ul></div></details>
-<details class="pr"><summary><b>8</b><span>cho hỏi bạn có áp dụng skill nào ko tôi thấy có skill design ui ux promax mà dung k Bạn có…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>cho hỏi bạn có áp dụng skill nào ko
-tôi thấy có skill design ui ux promax mà dung k
-Bạn có dùng chưa</pre><h4>Kết quả</h4><ul><li>Trả lời rõ: đã dùng skill <b>frontend-design</b> (có sẵn) và đọc nội dung skill UI/UX trong thư mục AgentKit làm tài liệu tham khảo; không chạy script của thư mục đó.</li><li>Liệt kê những gì đã áp dụng: bảng màu và font riêng, kiểm tra độ tương phản, nút cao ≥ 44px, dùng được bằng bàn phím, tôn trọng cài đặt giảm chuyển động.</li></ul></div></details>
-<details class="pr"><summary><b>9</b><span>hình ảnh món ăn cần chân thật ngon nhé K AI có thể lên google tự tìm hình đẹp nhất đi nhé</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>hình ảnh món ăn cần chân thật ngon nhé
-K AI
-có thể lên google tự tìm hình đẹp nhất đi nhé</pre><h4>Kết quả</h4><ul><li>Giải thích: không lấy ảnh tùy ý trên Google vì phần lớn có bản quyền; thay vào đó tìm ảnh chụp thật có giấy phép dùng lại miễn phí trên Wikimedia Commons.</li><li>Tìm và lọc ảnh cho từng món trong 29 món, ưu tiên ảnh chụp món Việt ở Việt Nam, rõ món, màu tươi.</li></ul></div></details>
-<details class="pr"><summary><b>10</b><span>làm song song nâng cấp code và giao diện webiste hiêu ứng 5D bắt mắt dc ko hiện tại tôi th…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>làm song song nâng cấp code và giao diện webiste hiêu ứng 5D bắt mắt dc ko
-hiện tại tôi thấy code HTML truyền thống nhàm chán quá</pre><h4>Kết quả</h4><ul><li>Tìm ra lý do người dùng thấy "nhàm chán": máy Windows đang bật chế độ giảm chuyển động nên website tự tắt mọi hiệu ứng.</li><li>Thêm nút <b>"Hiệu ứng"</b> trên thanh menu để bật/tắt, lựa chọn được nhớ lại.</li><li>Thêm file <code>js/fx.js</code> và <code>css/fx.css</code>: mặt sông gợn sóng theo con trỏ và khi chạm, chữ "Bến Tư" trồi lên từ mặt nước, chữ gần con trỏ nhô lên ánh vàng, nút hút theo con trỏ, gợn sóng khi bấm, chiếc ghe chạy theo thanh cuộn, chuyển trang bằng màn nước, vệt sáng trên ảnh nghiêng 3D.</li><li>Sửa bố cục phần mở đầu để chữ không đè lên bầu trời.</li></ul></div></details>
-<details class="pr"><summary><b>11</b><span>cái phần khi khách hàng chọn món Cafe hay đồ an uống tôi mún thiết kế rằng sẽ tới bước gọi…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>cái phần khi khách hàng chọn món Cafe hay đồ an uống
-tôi mún thiết kế rằng sẽ tới bước gọi thanh toán online = QR code hiểu ko
-Nghĩa là các order sẽ gọi món , 1 là den trang admin
-1 là có thể thang toán tien mạt
-2 là thang toán QR ( mã QR này trong do an thì có thể test mã QR code MOMO ngẫu nhien )
-ý tôi mún cả khách hàng tự chọn và quét mã thanh toán dat món
-Lúc này trang admin hay nhân viên dung trong quầy sẽ thấy dc khách hàng bàn số mấy order món gì
-bạn có hỉu ý tôi ko
-Day k chỉ là 1 cái web chứa db
-mà còn là 1 ứng dụng gọi món thông minh nhé</pre><h4>Kết quả</h4><ul><li>Database: bảng <code>orders</code> thêm loại đơn (ngồi tại quán / mang đi), số bàn, cách trả tiền (tiền mặt / QR), trạng thái tiền (chưa trả / chờ quầy xác nhận / đã thanh toán). Hàm <code>place_order</code> nhận thêm các thông tin này; thêm hàm <code>customer_mark_paid</code>.</li><li>Trang Giỏ hàng: chọn ngồi tại quán (chọn bàn) hoặc mang đi, chọn tiền mặt hoặc QR. Chọn QR thì hiện mã QR và nút "Tôi đã thanh toán".</li><li>Mã QR là <b>mã mô phỏng</b> có mã đơn, số tiền, số bàn; không dùng tên hay mã thật của MoMo, không trừ tiền thật.</li><li>Quầy: mỗi đơn hiện rõ "Bàn 5", món, ghi chú, cách trả tiền; có tiếng báo khi đơn mới tới hoặc khi khách báo đã chuyển QR; nút xác nhận đã nhận tiền. Khách thấy trạng thái đổi ngay trên điện thoại.</li></ul></div></details>
-<details class="pr"><summary><b>12</b><span>khách hàng có thể tự quét mã để ra menu thuận tiện xem trên thiết bị điện thoại , ipad , A…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>khách hàng có thể tự quét mã để ra menu
-thuận tiện xem trên thiết bị điện thoại , ipad , Adrion hay IOS luôn
-bạn hĩu ý tôi mún làm bài do án này ko</pre><h4>Kết quả</h4><ul><li>Mỗi bàn có mã QR riêng dẫn tới <code>index.html?ban=N</code>; khách quét bằng camera điện thoại là mở thực đơn, website tự nhớ số bàn và chọn sẵn bàn ở bước gọi món.</li><li>Trang quản trị thêm mục <b>Mã QR bàn</b>: tạo mã cho 12 bàn và in ra để dán lên bàn.</li><li>Kiểm tra giao diện trên khổ điện thoại (iPhone/Android) và máy tính bảng (iPad).</li></ul></div></details>
-<details class="pr"><summary><b>13</b><span>trang admin cũng phải chứa đầy đủ Database , hình ảnh , giá tìên cho phép cập nhật thêm xo…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>trang admin cũng phải chứa đầy đủ Database , hình ảnh , giá tìên cho phép cập nhật thêm xoá sữa cac thông tin hình ảnh và dung ko
-Tài khoản quản trị và tk nhân viên cũng phải có vai trò và xác nhận khác nhau hỉu ý tôi ko</pre><h4>Kết quả</h4><ul><li>Thêm vai trò <b>Nhân viên</b> bên cạnh <b>Quản trị</b>. Database có thêm hàm <code>is_staff()</code>; quyền được kiểm tra bằng Row Level Security chứ không chỉ ẩn nút.</li><li>Quản trị: thêm/sửa/xóa món, giá, ảnh, nhóm món, xem doanh thu. Nhân viên: chỉ xem đơn, đổi trạng thái, xác nhận đã nhận tiền, in mã QR bàn.</li><li>Viết lại <code>supabase/make-admin.sql</code> để gắn vai trò cho 2 tài khoản.</li></ul></div></details>
-<details class="pr"><summary><b>14</b><span>tự insert và hình ảnh đầy đủ trang quãn tri nhé làm dưới local xong xui hết Sau đó chúng t…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>tự insert và hình ảnh đầy đủ
-trang quãn tri nhé
-làm dưới local xong xui hết
-Sau đó chúng ta mới upload lên github và đẩy supapage hỉu ý tôi mong muốn ko</pre><h4>Kết quả</h4><ul><li>Xác nhận thứ tự làm: hoàn thiện và chạy thử hết trên máy trước, sau đó mới đưa code lên GitHub và tạo database trên Supabase.</li><li>Dữ liệu mẫu trong <code>schema.sql</code> tự thêm đủ 6 nhóm, 29 món kèm ảnh, nên chạy một lần là có thực đơn đầy đủ.</li></ul></div></details>
-<details class="pr"><summary><b>15</b><span>bài đồ án ten tôi nha TRẦN LÊ TIẾN ĐẠT lớp AVC1_318C7N</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>bài đồ án ten tôi nha
-TRẦN LÊ TIẾN ĐẠT
-lớp AVC1_318C7N</pre><h4>Kết quả</h4><ul><li>Ghi tên sinh viên và lớp vào chân trang mọi trang ("Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N)"), vào PRD.md, README.md và trang bìa BAO_CAO.md.</li></ul></div></details>
-<details class="pr"><summary><b>16</b><span>cái chỗ xác nhận thanh toán -&gt; tôi mún khách hàng cũng sẽ thấy dc tóm tắt -&gt; món gì , như…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>cái chỗ xác nhận thanh toán -&gt; tôi mún khách hàng cũng sẽ thấy dc tóm tắt -&gt; món gì , như thế nào
-Các chữ thử nghiệp hay đồ án pỏ ra di nhé
-Vì bai này là tôi nộp thật mà</pre><h4>Kết quả</h4><ul><li>Hộp thanh toán hiện <b>tóm tắt đơn</b>: mã đơn, bàn hoặc giờ lấy, tên khách, từng món và số lượng, ghi chú, tổng tiền; sau khi quầy xác nhận cũng hiện lại tóm tắt kèm dấu tích.</li><li>Bỏ hết chữ "thử nghiệm", "đồ án" trên giao diện khách. (Trong README và BAO_CAO vẫn ghi rõ mã QR là mô phỏng, để người chấm hiểu đúng.)</li><li>Sửa tiêu đề hộp thanh toán bị xuống dòng trên điện thoại.</li></ul></div></details>
-<details class="pr"><summary><b>17</b><span>các hình ảnh lấy ảnh Minh hoạ free đi ko cần để bản quyền tác giả đâu Nhìn như vậy rất là…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>các hình ảnh lấy ảnh Minh hoạ free đi
-ko cần để bản quyền tác giả đâu
-Nhìn như vậy rất là rối
-Nhìu chữ tôi ko mún hỉu ý k</pre><h4>Kết quả</h4><ul><li>Tải 29 ảnh món chụp thật, miễn phí (Wikimedia Commons) vào <code>assets/menu/*.jpg</code>, thay toàn bộ hình vẽ SVG cũ. Cập nhật đường dẫn ảnh trong dữ liệu mẫu của <code>schema.sql</code>.</li><li>Giao diện <b>không hiện chữ tác giả hay bản quyền</b> nào. Nguồn ảnh chỉ ghi trong file riêng <code>assets/menu/NGUON-ANH.md</code> (một số ảnh có giấy phép yêu cầu ghi nguồn, ghi trong file này là đủ và không làm rối giao diện).</li><li>Phóng to ảnh trong thực đơn (112px trên máy tính, 88px trên điện thoại) để món ăn trông hấp dẫn hơn.</li></ul></div></details>
-<details class="pr"><summary><b>18</b><span>Admin : quản trị , kiểm tra thêm sửa xoá menu , thống kê doanh thu , 1 ngày đó bán dc bao…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Admin : quản trị , kiểm tra thêm sửa xoá menu , thống kê doanh thu , 1 ngày đó bán dc bao nhiu tiền.vv.vv
-
-
-Nhân viên : Xác nhận món , kiêm tra bill . xuất bill .v.v.
-
-làm cho tôi 1 quy trình chuẫn luôn nhé
-
-hỉu ý tôi ko</pre><h4>Kết quả</h4><ul><li><b>Quy trình chuẩn ở quầy</b>: mỗi đơn có thanh tiến độ 4 bước (Nhận đơn → Pha chế → Sẵn sàng → Đã giao) và <b>một nút bước kế tiếp</b> ghi rõ việc cần làm: "Nhận đơn, bắt đầu pha chế" → "Món đã xong" → "Đã mang ra bàn N" (mang đi: "Khách đã lấy món"). Thu tiền bằng nút "Xác nhận đã nhận X ₫".</li><li><b>Hóa đơn</b>: nút "Hóa đơn" trên mỗi đơn mở hóa đơn có logo, mã đơn, giờ, bàn, khách, thu ngân, bảng món, tổng cộng, cách trả tiền; nút "In hóa đơn" chỉ in phần hóa đơn (khổ 80mm).</li><li><b>Báo cáo doanh thu theo ngày</b> (chỉ quản trị): chọn ngày bất kỳ, xem doanh thu, đã thu, chưa thu, tiền mặt, QR, số đơn tại bàn/mang đi, từng món bán được bao nhiêu phần và bao nhiêu tiền; có nút "In báo cáo".</li><li>Ghi quy trình và bảng phân quyền vào PRD.md (mục 5.5).</li><li>Chạy thử trọn vòng trên máy: khách gọi món bàn 3 → nhân viên đi hết các bước, xác nhận tiền, mở hóa đơn → quản trị xem báo cáo ngày, sửa món, bật/tắt còn hàng. Thử thêm trên điện thoại (gọi mang đi + QR) và iPad; sửa thanh menu iPad bị xuống dòng và thanh điều hướng quầy trên điện thoại bị rớt 2 hàng.</li><li>Viết README.md (hướng dẫn từng bước Supabase, GitHub Pages, in mã QR bàn) và BAO_CAO.md (đủ các mục báo cáo của đề).</li></ul></div></details>
-<details class="pr"><summary><b>19</b><span>tự cứ làm và cập nhật cho tôi link tôi xem nha Cái trang khách hàng xem tôi muốn bạn càng…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>tự cứ làm và cập nhật
-cho tôi link tôi xem nha
-Cái trang khách hàng xem
-tôi muốn bạn càng tối giản là 9
-Chủ yếu khách hàng đến đến quét mã chon món
-Cần số dt , tên ,
-số bàn có thể điền sao hỉu ý tôi ko
-
-tôi có y tưởng là khách hàng quét mã
-Sẽ thấy dc số bàn trống hỉu ko
-
-chúng ta admin có thể quản lý
-thấy được sơ đồ quán
-Các bàn trống luôn mà
-vậy thì trang admin trong đó
-Chhun1g ta sẽ quản lý các bàn nào
-so do nào
-bao nhiu khách hiện có ,
-có hỉu ý tôi ko
-Khi khách hàng uống xong đi về
-admin or các bạn điều phối sẽ là ng kiểm tra cập nhật lại bàn trống
-hoặc chúng ta có con chíp khách hàn đó
-trang admin sẽ check dc còn bàn nào trống hay ko
-do là y tưởng tôi mún làm cho cái app này nè</pre><h4>Kết quả</h4><ul><li>Gửi link xem trang khách trên máy: <code>http://localhost:5510/index.html?ban=5</code> (chỉ chạy trên máy đang làm; link công khai có sau khi đưa lên GitHub Pages).</li><li>Database thêm bảng <b><code>cafe_tables</code></b> (sơ đồ bàn: số bàn, khu, số ghế, trống/có khách, số khách, ngồi từ lúc nào), có Row Level Security: ai cũng xem, quầy cập nhật, chỉ quản trị thêm/xóa bàn. Dữ liệu mẫu 12 bàn. Hàm <code>place_order</code> nhận thêm số người và <b>tự chuyển bàn sang "có khách"</b> khi khách gọi món tại bàn.</li><li>Trang Giỏ hàng <b>tối giản</b>: chỉ còn tên, số điện thoại (bắt buộc), <b>sơ đồ bàn</b> chia theo khu (bàn trống / có khách, tự cập nhật), ô "Mang đi", số người, cách trả tiền; ghi chú gập lại. Quét mã trên bàn thì bàn được chọn sẵn.</li><li>Trang quầy thêm mục <b>Sơ đồ quán</b>: số bàn trống, bàn có khách, khách đang ngồi; mỗi bàn hiện số khách (+/−), ngồi bao lâu, số đơn, tiền chưa thu; nút <b>Có khách</b> (khách vào chưa gọi), <b>Trả bàn</b> (khách về, hỏi lại nếu còn tiền chưa thu). Quản trị thêm/xóa bàn. Mã QR bàn tạo theo đúng danh sách bàn.</li><li>Ý tưởng "con chip nhận biết khách" cần phần cứng thật (cảm biến ở bàn), nên ghi vào BAO_CAO.md như hướng phát triển.</li><li>Sửa lỗi: file <code>supabase/schema.sql</code> có một đoạn cũ bị lặp ở cuối (sẽ báo lỗi khi chạy trên Supabase), đã cắt bỏ.</li></ul></div></details>
-<details class="pr"><summary><b>20</b><span>tất cả hình ảnh ko lấy ảnh thừa làm sau cố gắng xoá nền này nọ kia Chừa hình ảnh thât tế v…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>tất cả hình ảnh ko lấy ảnh thừa
-làm sau cố gắng xoá nền này nọ kia
-Chừa hình ảnh thât tế và cần thiết thôi hỉu k</pre><h4>Kết quả</h4><ul><li>Cắt lại cả 29 ảnh sát vào món theo khung dọc 4:5 (480×600 px), bỏ bớt nền, bàn ghế, người và đồ thừa xung quanh; với 2 ly cà phê có in logo quán khác thì cắt cao lên để bỏ logo. Ảnh gốc được giữ lại ngoài dự án để cắt lại khi cần.</li><li>Giải thích: xóa nền hoàn toàn (tách món ra nền trong suốt) cần công cụ tách nền chuyên dụng và dễ làm ảnh trông giả; cắt sát vào món giữ ảnh thật mà vẫn gọn.</li><li>Ghi chú việc chỉnh sửa ảnh vào <code>assets/menu/NGUON-ANH.md</code>.</li><li>Cập nhật PRD.md, DESIGN.md, README.md cho sơ đồ bàn và ảnh mới; viết BAO_CAO.md.</li></ul></div></details>
-<details class="pr"><summary><b>21</b><span>mà cho tôi hỏi  logic đúng chưa tôi cũng mún là : Khi khách hàng web mã :  từ dt sẽ chọn d…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>mà cho tôi hỏi  logic đúng chưa
-tôi cũng mún là : Khi khách hàng web mã :  từ dt sẽ chọn dc menu liền hỉu ý tôi ko
-ngay từ trang chu -&gt; Sẽ có QR code -&gt; Scan để đặt món
-hỉu ý ko</pre><h4>Kết quả</h4><ul><li>Rà lại logic: dữ liệu đúng (đơn gắn đúng bàn, bàn tự chuyển "có khách", tiền do database tính, quyền do RLS kiểm tra). Chỗ còn vướng: quét mã bàn xong khách vẫn phải xem phần giới thiệu rồi mới bấm "Xem thực đơn".</li><li>Quét mã bàn giờ <b>mở thẳng phần thực đơn</b>, có nhãn "Bàn N" ngay dưới tiêu đề; mã QR bàn trỏ tới <code>index.html?ban=N#thuc-don</code>.</li><li>Trang Chủ (trên máy tính, máy tính bảng) có khối <b>"Gọi món bằng điện thoại"</b>: 3 bước và một mã QR; điện thoại quét là mở thực đơn. Trên điện thoại khối này ẩn đi vì khách đã ở trên điện thoại.</li><li>Thêm <b>thanh giỏ hàng nổi</b> ở đáy màn hình điện thoại: số món, tổng tiền, nút "Xem giỏ, gửi đơn", để khách chọn món xong là gửi đơn ngay.</li><li>Lưu ý: khi chạy trên máy, mã QR trỏ về địa chỉ <code>localhost</code> nên điện thoại chưa quét được; sau khi đưa lên GitHub Pages, mã tự trỏ về địa chỉ thật.</li></ul></div></details>
-<details class="pr"><summary><b>22</b><span>khoan nếu bay giờ chúng ta đưa lên webhub thì 1 xíu nữa dùng dt scan nó cung quét dc ra mó…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>khoan
-nếu bay giờ chúng ta đưa lên webhub thì 1 xíu nữa dùng dt scan nó cung quét dc ra món đúng k</pre><h4>Kết quả</h4><ul><li>Giải thích: cần đủ 2 phần, GitHub Pages (trang web) và Supabase (thực đơn, bàn, đơn). Mã QR bàn phải tạo lại từ trang quầy trên web thật rồi mới in; mã QR trên Trang Chủ tự trỏ đúng địa chỉ.</li></ul></div></details>
-<details class="pr"><summary><b>23</b><span>ok bắt đầu làm supabase đi thông tin tk bân tự kết nối mcp hay tự mở trình duyệt hay gì đi…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>ok bắt đầu làm supabase đi
-
-thông tin tk bân tự kết nối mcp hay tự mở trình duyệt hay gì đi
-tôi logon cho
-
-bạn kiểm tra claude dẵ kết nối github hay đồ chưa cần gì tối ket nói cho</pre><h4>Kết quả</h4><ul><li>Kiểm tra máy: đã có Git, chưa có GitHub CLI (sẽ cài ở bước GitHub).</li><li>Mở trang đăng nhập Supabase trong khung trình duyệt để bạn tự đăng nhập.</li></ul></div></details>
-<details class="pr"><summary><b>24</b><span>Đã đăng nhập xong</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Đã đăng nhập xong</pre><h4>Kết quả</h4><ul><li>Điền sẵn form tạo project <code>ben-tu</code>, khu vực Asia-Pacific; nhờ bạn tự tạo mật khẩu database và bấm tạo.</li></ul></div></details>
-<details class="pr"><summary><b>25</b><span>Đã tạo xong database pass : [đã lược bỏ] nhé Cai này đồ án nên k sau bạn cứ ghi nhớ Cách t…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Đã tạo xong
-database pass : [đã lược bỏ]
-nhé
-Cai này đồ án nên k sau
-bạn cứ ghi nhớ 
-Cách thong tin</pre><h4>Kết quả</h4><ul><li>Project <code>ben-tu</code> chạy tốt. Mật khẩu database <b>không</b> được ghi vào file hay bộ nhớ nào, vì repo sẽ công khai và website không cần nó.</li><li>Mở trình soạn SQL; dán từ bộ nhớ tạm không được vì khung trình duyệt tách riêng.</li></ul></div></details>
-<details class="pr"><summary><b>26</b><span>tôi mún là sẽ có dữ liệu default món ăn và thưc don hoá don giả lập 30 ngày hỉu ko Phòng n…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>tôi mún là sẽ có dữ liệu default món ăn và thưc don
-hoá don giả lập 30 ngày hỉu ko
-Phòng ngừa truong hop tôi xoá hết data trong DB
-cái default này giống như reset mac định sẽ luôn luôn có data o đó</pre><h4>Kết quả</h4><ul><li>Thêm hàm <code>seed_default_data()</code>: 6 nhóm, 29 món, 12 bàn và hóa đơn giả lập 30 ngày (mỗi ngày 14–33 đơn, cuối tuần đông hơn, món đúng giờ phục vụ, ~4% đơn hủy).</li><li>Thêm nút <b>Khôi phục dữ liệu mẫu</b> ở trang Tổng quan (chỉ Quản trị, hàm <code>reset_demo_data()</code>).</li><li>Trang quầy không kêu chuông với đơn giả lập.</li></ul></div></details>
-<details class="pr"><summary><b>27</b><span>bạn tự chạy sql giúp tôi di  nhé tôi chưa có bấm sql gi cả bạn ;làm giúp tôi di</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>bạn tự chạy sql giúp tôi di  nhé
-tôi chưa có bấm sql gi cả
-bạn ;làm giúp tôi di</pre><h4>Kết quả</h4><ul><li>Phát hiện và sửa lỗi trong <code>schema.sql</code> (mất ký tự <code>$</code> ở 5 chỗ và mất dòng kiểm tra số điện thoại do các lần sửa trước) trước khi chạy.</li><li>Tự nạp file vào SQL Editor và chạy: <b>6 nhóm, 29 món, 12 bàn, 635 đơn mẫu</b>, cả 5 bảng bật RLS.</li><li>Bật đăng nhập ẩn danh; điền Project URL và khóa public vào <code>js/config.js</code>.</li><li>Thử thật: đặt đơn tại bàn 3 → quầy thấy bàn có khách, chưa thu 55.000 ₫; báo cáo có số liệu; nút khôi phục chạy đúng.</li></ul></div></details>
-<details class="pr"><summary><b>28</b><span>user admin Và các user Nhân viên hay 1 vài khách hàng Chứ default demo gợi ý đi Cái này là…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>user admin 
-Và các user Nhân viên
-hay 1 vài khách hàng
-Chứ default demo gợi ý đi
-Cái này là tôi làm bài tốt nghiệp đồ án nộp môn mà
-
-thầy tôi còn kiểm tra các thứ mà
-cho nen việc login = quản trị hay nhân viên
-hay thử vai trò khách là chuyen hết sức bt luôn nhé
-Data luôn luôn có sẵn default</pre><h4>Kết quả</h4><ul><li><code>schema.sql</code> tự tạo 2 tài khoản mẫu: <b>Quản trị</b> <code>quantri@example.com</code> và <b>Nhân viên</b> <code>nhanvien@example.com</code>, mật khẩu <code>BenTu2026</code>. Khôi phục dữ liệu không xóa 2 tài khoản này.</li><li>Trang đăng nhập quầy có 2 nút điền sẵn tài khoản mẫu.</li><li>Khách không cần tài khoản: mở Trang Chủ hoặc quét mã QR bàn là đóng vai khách.</li><li>Ghi tài khoản mẫu vào README, BAO_CAO, PRD.</li></ul></div></details>
-<details class="pr"><summary><b>29</b><span>Làm GitHub luôn</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Làm GitHub luôn</pre><h4>Kết quả</h4><ul><li>Kiểm tra danh sách file trước khi đưa lên: không có khóa bí mật, mật khẩu database, đề bài PDF hay thư mục AgentKit.</li><li>Lưu bản đầu tiên vào Git, cài GitHub CLI, mở bước đăng nhập GitHub để bạn tự xác nhận.</li></ul></div></details>
-<details class="pr"><summary><b>30</b><span>code o dau toi ko thấy gmail hay tren dt tôi ko thấy code</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>code o dau toi ko thấy
-gmail hay tren dt tôi ko thấy code</pre><h4>Kết quả</h4><ul><li>Giải thích mã đăng nhập một lần hiện trong tab Terminal (không gửi qua Gmail hay điện thoại) và chỉ cách nhập.</li></ul></div></details>
-<details class="pr"><summary><b>31</b><span>máy tính tôi có guthub dekstop đó ko dc hả</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>máy tính tôi có guthub dekstop đó
-ko dc hả</pre><h4>Kết quả</h4><ul><li>GitHub Desktop cũng dùng được nhưng phải tự bấm nhiều bước; cách hiện tại chỉ còn nhập mã là xong, nên làm tiếp.</li></ul></div></details>
-<details class="pr"><summary><b>32</b><span>(gửi ảnh chụp trang GitHub "Congratulations, you're all set!")</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>(gửi ảnh chụp trang GitHub "Congratulations, you're all set!")</pre><h4>Kết quả</h4><ul><li>Tạo repo công khai <a href="https://github.com/it1993tiendat/ben-tu">https://github.com/it1993tiendat/ben-tu</a> và đẩy code lên.</li><li>Bật GitHub Pages: website <a href="https://it1993tiendat.github.io/ben-tu/">https://it1993tiendat.github.io/ben-tu/</a>.</li><li>Điền link website và mã nguồn vào README.md, BAO_CAO.md.</li></ul></div></details>
-<details class="pr"><summary><b>33</b><span>tôi quét bằng điện thoại thử rồi, ra menu ok mà cái quản quản trị để phía trên dc ko Tài k…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>tôi quét bằng điện thoại thử rồi, ra menu ok
-mà cái quản quản trị để phía trên dc ko
-
-
-Tài khoản mẫu (mật khẩu BenTu2026):
-ko phải email nhé
-ghi rõ luôn cho tôi admin là gì
-pass là gì nhé
-tôi vừa thử ko vào dc</pre><h4>Kết quả</h4><ul><li>Thêm nút <b>Quản trị</b> trên thanh đầu mọi trang (trên điện thoại nằm trong menu ☰); vẫn giữ link ở chân trang.</li><li>Trang đăng nhập có bảng ghi rõ: Quản trị <code>quantri</code> / <code>BenTu2026</code>, Nhân viên <code>nhanvien</code> / <code>BenTu2026</code>, kèm 2 nút vào ngay.</li><li>Ô đăng nhập nhận tên ngắn (<code>quantri</code>), tự thêm phần <code>@example.com</code>; báo lỗi sai tài khoản có nhắc tài khoản mẫu.</li><li>Lý do lần trước không vào được: ô Email bị gõ <code>BenTu2026</code> (là mật khẩu).</li></ul></div></details>
-<details class="pr"><summary><b>34</b><span>theo bạn giao diện khi xem dt oke chưa sap xep hàng doc vay chưa hay cần menu ô 2 món hay…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>theo bạn giao diện khi xem dt oke chưa
-sap xep hàng doc vay chưa hay cần menu ô 2 món hay 4 món ko
-theo bạn như the nào
-(kèm ảnh chụp thực đơn trên điện thoại)</pre><h4>Kết quả</h4><ul><li>Khuyên giữ danh sách hàng dọc (tên món tiếng Việt dài, ô 2–4 món sẽ bị cắt chữ), nhưng thu gọn: thanh đầu trang chật, mỗi món chiếm quá nhiều chỗ, dòng hướng dẫn thừa, nút nhóm món to.</li></ul></div></details>
-<details class="pr"><summary><b>35</b><span>dùng skill design thiết cho dep hon dc ko dep hơn trang chủ á hình ảnh dep hon hiệu ứng di…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>dùng skill design thiết cho dep hon dc ko
-dep hơn trang chủ á
-hình ảnh dep hon
-hiệu ứng di chuyển kéo lướt hap dan hơn
-tôi nhấp đến ng dùng dt là 9 nha
-
-Sau đó review toàn bộ quy trình
-tk nhân viên
-tk quản trị
-tk khách luôn nhé</pre><h4>Kết quả</h4><ul><li>Theo hướng dẫn thiết kế (frontend-design): thêm dải <b>"Gợi ý lúc này"</b> ảnh lớn vuốt ngang, thẻ giữa phóng to, ảnh trôi theo ngón tay; danh sách món gọn với nút <b>+</b>; nhóm món dính và tự sáng theo vị trí cuộn; thanh đầu trang gọn; ảnh tăng nhẹ độ tươi.</li><li>Review trên database thật: khách, nhân viên, quản trị đều đạt; bảo mật chặn đúng. Tìm và sửa 1 lỗi: quản trị không xóa được ảnh cũ trong kho (thêm quy tắc "menu-images: quản trị xem").</li></ul></div></details>
-<details class="pr"><summary><b>36</b><span>chỗ quản trị login tôi cần rõ ràng hơn click vào đây để vào trANG QUẢN TRI CLICK VÀO ĐÂY Đ…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>chỗ quản trị login tôi cần rõ ràng hơn
-click vào đây để vào trANG QUẢN TRI
-CLICK VÀO ĐÂY
-ĐỂ VÀO TRANG NHAN VIEN
-HAY KHÁCH
-HỈU Ý TÔI KO</pre><h4>Kết quả</h4><ul><li>Trang đăng nhập quầy thành 3 nút to: "Bấm vào đây để vào trang Quản trị", "… trang Nhân viên", "… trang Khách (gọi món)", mỗi nút ghi rõ việc làm được và tên đăng nhập, mật khẩu mẫu. Bấm là vào ngay.</li></ul></div></details>
-<details class="pr"><summary><b>37</b><span>quản trị o trên có rồi th2i o dưới k cần de nữa nha (kèm ảnh chụp chân trang)</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>quản trị o trên có rồi th2i o dưới k cần de nữa nha
-(kèm ảnh chụp chân trang)</pre><h4>Kết quả</h4><ul><li>Bỏ link "Quản trị" ở chân trang.</li></ul></div></details>
-<details class="pr"><summary><b>38</b><span>hien tai bạn có dùng skill gì để thiet ke ko vậy từ thu muc skill tui gửi cho bạn</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>hien tai bạn có dùng skill gì để thiet ke ko vậy
-từ thu muc skill tui gửi cho bạn</pre><h4>Kết quả</h4><ul><li>Trả lời: dùng skill frontend-design có sẵn; thư mục AgentKit chỉ đọc SKILL.md để tham khảo, không cài hay chạy script vì là gói tải về chưa kiểm chứng.</li></ul></div></details>
-<details class="pr"><summary><b>39</b><span>từ giỏ hàng tôi thấy hơi kỳ Vì đây là cái khách hàng gọi món chứ hỉu ý ko dây dau phải bán…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>từ giỏ hàng tôi thấy hơi kỳ
-Vì đây là cái khách hàng gọi món chứ
-hỉu ý ko
-dây dau phải bán sản pham dau mà dùng từ giỏ hàng</pre><h4>Kết quả</h4><ul><li>Đổi mọi chữ khách nhìn thấy: "Giỏ hàng" → <b>"Món đã chọn"</b>, "Thêm vào giỏ" → <b>"Chọn món"</b>, "Xem giỏ, gửi đơn" → <b>"Xem món, gửi đơn"</b>, thông báo "Đã chọn … (N phần)", hộp hỏi "Bỏ món này?"; biểu tượng túi mua hàng → tờ phiếu gọi món. File vẫn là <code>cart.html</code> (trang Giỏ hàng theo đề bài), báo cáo ghi rõ.</li></ul></div></details>
-<details class="pr"><summary><b>40</b><span>cập nhật realtime chưa Đẩy dữ liệu github và db luôn r đúng k</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>cập nhật realtime chưa
-Đẩy dữ liệu github và db luôn r đúng k</pre><h4>Kết quả</h4><ul><li>GitHub đã khớp với máy. Chạy lại <code>schema.sql</code> bản mới nhất lên Supabase (giữ nguyên dữ liệu: 663 đơn, 29 món, 12 bàn).</li><li>Realtime bật cho bảng <code>orders</code> và <code>cafe_tables</code>. Thử thật bằng 2 tab: khách gửi đơn BT-0664 → quầy hiện ngay không tải lại; quầy bấm "Nhận đơn" → máy khách tự đổi "Đang pha chế"; sơ đồ quán tự báo bàn 2 có khách.</li></ul></div></details>
-<details class="pr"><summary><b>41</b><span>© 2026 Bến Tư · Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N) Nộp đồ án tốt nghiệ…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>© 2026 Bến Tư · Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N)
-Nộp đồ án tốt nghiệp môn - Ngày hôm nay ghi ra</pre><h4>Kết quả</h4><ul><li>Chân trang thêm dòng "Nộp đồ án tốt nghiệp môn – Ngày 24/12/2026"; bìa BAO_CAO ghi ngày nộp 24/12/2026.</li></ul></div></details>
-<details class="pr"><summary><b>42</b><span>vậy tôi thử tự dùng dt quét mã -&gt; tôi thử tư dat món -&gt; ban tự vào xem quan quản tri hay t…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>vậy tôi thử tự dùng dt quét mã -&gt; tôi thử tư dat món -&gt;
-ban tự vào xem quan quản tri hay trang nhân viên có thấy tôi gọi ko nhé hỉu ý tôi k</pre><h4>Kết quả</h4><ul><li>Mở trang Nhân viên trên web thật, lọc đơn "Mới", chờ đơn từ điện thoại.</li></ul></div></details>
-<details class="pr"><summary><b>43</b><span>Đã gửi đơn</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Đã gửi đơn</pre><h4>Kết quả</h4><ul><li>Đơn BT-0665 từ điện thoại hiện ngay ở trang Nhân viên trên web thật (realtime).</li></ul></div></details>
-<details class="pr"><summary><b>44</b><span>toi đã gui don r Check thử xem khớp thông tin ko nhé (kèm ảnh chụp điện thoại: "Quầy đã nh…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>toi đã gui don r
-Check thử xem khớp thông tin ko nhé
-(kèm ảnh chụp điện thoại: "Quầy đã nhận đơn BT-0665", bàn 3, tiền mặt, 136.000 ₫, trạng thái Mới)</pre><h4>Kết quả</h4><ul><li>Khớp hoàn toàn giữa điện thoại và quầy: BT-0665, Bàn 3, tiền mặt chưa trả, 136.000 ₫, trạng thái Mới. Món: 1 Cơm tấm sườn bì chả 55.000 ₫, 1 Cà phê cốt dừa 49.000 ₫, 1 Trà tắc xí muội 32.000 ₫ (cộng đúng 136.000 ₫).</li><li>Sơ đồ quán tự chuyển Bàn 3 sang "Có khách", "Chưa thu 136.000 ₫". Chân trang ngày nộp đã lên web thật.</li></ul></div></details>
-<details class="pr"><summary><b>45</b><span>sau khi oke mọi thứ viết cho tôi 1 trang báo cáp do án tôt nghiệp đầy đủ chi tiết có hình…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>sau khi oke mọi thứ
-viết cho tôi 1 trang báo cáp do án tôt nghiệp đầy đủ chi tiết
-có hình ảnh thông tin chụp hình nhé
-chế độ xem qua dt là chủ yếu nhá
-tôi tâp trung khách hàng trẻ dùng thiết bị di dong là 9</pre><h4>Kết quả</h4><ul><li>Tạo trang báo cáo <code>bao-cao.html</code>, ưu tiên đọc trên điện thoại: ảnh chụp màn hình thật vuốt ngang, đủ 5 mục báo cáo theo đề, bảng đối chiếu từng yêu cầu, toàn bộ prompt bấm để mở.</li><li>Chụp 20 ảnh màn hình trên web thật, để trong <code>assets/bao-cao/</code>.</li><li>Lúc chụp phát hiện và sửa lỗi: mỗi món trong thực đơn trên điện thoại cao gần gấp đôi mức cần thiết.</li></ul></div></details>
-<details class="pr"><summary><b>46</b><span>có thể nâng cấp thiết kế bắt mắt siêu đỉnh hơn dc k (kèm ảnh chụp phần mở đầu Trang Chủ tr…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>có thể nâng cấp thiết kế bắt mắt siêu đỉnh hơn dc k
-(kèm ảnh chụp phần mở đầu Trang Chủ trên máy tính)</pre><h4>Kết quả</h4><ul><li>Làm lại cảnh sông ở Trang Chủ: mỗi buổi một bảng màu trời (sáng, trưa, hoàng hôn, đêm có sao), tia nắng xoay chậm, mây trôi, đàn chim, vệt nắng lấp lánh và bóng chữ gợn trên mặt nước, chữ "Bến Tư" to hơn.</li><li>Sửa lỗi dãy phố và sóng nước bị cụt ở mép phải màn hình; giấu chiếc ghe nhỏ khi chưa cuộn trang.</li></ul></div></details>
-<details class="pr"><summary><b>47</b><span>dùng mô hình opus 5.6 review và kiểm tra tip16 tục nâng cấp webiste tôi nha</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>dùng mô hình opus 5.6 review và kiểm tra tip16 tục nâng cấp webiste tôi nha</pre><h4>Kết quả</h4><ul><li>Review mọi trang trên điện thoại và máy tính, sửa: Về Chúng Tôi có ảnh (ba cửa vòm, ảnh món theo từng buổi); Chi tiết món đưa nút "Chọn món" lên ngay dưới giá; Sơ đồ quán không còn chữ rớt dòng; trang Tổng quan không rớt ký hiệu ₫.</li></ul></div></details>
-<details class="pr"><summary><b>48</b><span>Bài kiểm tra cuối khóa bạn đọc kỹ yêu cau hết chưa Bài hiện tại của chúng ta có đẩy ra lin…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>Bài kiểm tra cuối khóa
-bạn đọc kỹ yêu cau hết chưa
-Bài hiện tại của chúng ta có đẩy ra link cloufade chưa
-nhớ rà soát dắp ung yêu cầu thầy giáo nhé</pre><h4>Kết quả</h4><ul><li>Đọc lại toàn bộ đề, đối chiếu từng mục. Cloudflare không bắt buộc: đề cho chọn một trong GitHub Pages, Cloudflare, Render.com; dự án dùng GitHub Pages.</li></ul></div></details>
-<details class="pr"><summary><b>49</b><span>đọc kỹ toàn bộ yêu cầu để bổ sung cho phù hợp và đẩy đủ yêu cầu nhé</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>đọc kỹ toàn bộ yêu cầu để bổ sung cho phù hợp và đẩy đủ yêu cầu nhé</pre><h4>Kết quả</h4><ul><li>Bổ sung BAO_CAO.md: bảng prompt tách từng dòng, sửa các chỗ còn ghi cách gọi cũ hoặc "điền link", thêm link trang báo cáo; đánh dấu các mục nghiệm thu đã kiểm tra trong PRD.md.</li></ul></div></details>
-<details class="pr"><summary><b>50</b><span>cho hỏi vậy tôi nộp qua thầy xuất file báo cáo HTML dc ko hay bat buoc Pdf hay nội dung k…</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>cho hỏi vậy tôi nộp qua thầy xuất file báo cáo HTML dc ko
-hay bat buoc Pdf hay nội dung k nói đến</pre><h4>Kết quả</h4><ul><li>Đề không quy định định dạng, chỉ yêu cầu link GitHub có báo cáo, source code và link website. Báo cáo có ở 2 dạng: BAO_CAO.md và trang <code>bao-cao.html</code>; tạo thêm bản HTML một file và bản PDF để gửi trực tiếp khi cần.</li></ul></div></details>
-<details class="pr"><summary><b>51</b><span>bạn khôi phục dữ liệu mẫu giúp tôi luôn nhé</span></summary><div class="pr-in"><h4>Nguyên văn</h4><pre>bạn khôi phục dữ liệu mẫu giúp tôi luôn nhé</pre><h4>Kết quả</h4><ul><li>Kiểm tra trước khi xóa: thực đơn và bàn vẫn nguyên mặc định, các đơn ngoài dữ liệu mẫu đều là đơn thử.</li><li>Khôi phục trên database thật: 6 nhóm, 29 món, 12 bàn trống, 624 đơn mẫu trải đều 30 ngày (25/11–24/12/2026), không còn đơn thử.</li></ul></div></details>
-</div></section>
-
-<section id="huong-phat-trien"><div class="w">
-<h2>Hạn chế và hướng phát triển</h2>
-<dl class="rows"><div><dt>Thanh toán QR là mô phỏng</dt><dd>Muốn nhận tiền thật cần đăng ký cổng thanh toán của ngân hàng hoặc ví điện tử.</dd></div><div><dt>Tự nhận biết bàn có khách</dt><dd>Ý tưởng: gắn cảm biến hoặc thẻ NFC ở bàn để sơ đồ quán tự cập nhật. Cần phần cứng nên chưa làm.</dd></div><div><dt>Thông báo và máy in</dt><dd>Báo đơn mới tới điện thoại nhân viên, in hóa đơn thẳng ra máy in nhiệt.</dd></div><div><dt>Báo cáo và tích điểm</dt><dd>Báo cáo theo tuần, theo tháng, xuất Excel; tích điểm theo số điện thoại.</dd></div></dl>
-</div></section>
-
-<section id="dung-thu"><div class="w">
-<h2>Dùng thử</h2>
-<dl class="rows"><div><dt>Khách</dt><dd>Không cần đăng nhập. <a href="https://it1993tiendat.github.io/ben-tu/index.html?ban=5#thuc-don">Mở thực đơn như khách ngồi bàn 5</a>.</dd></div><div><dt>Quản trị</dt><dd><a href="https://it1993tiendat.github.io/ben-tu/admin.html">Mở trang Quản trị</a>, bấm nút đầu tiên. Tên <code>quantri</code>, mật khẩu <code>BenTu2026</code>.</dd></div><div><dt>Nhân viên</dt><dd><a href="https://it1993tiendat.github.io/ben-tu/admin.html">Mở trang Quản trị</a>, bấm nút thứ hai. Tên <code>nhanvien</code>, mật khẩu <code>BenTu2026</code>.</dd></div></dl>
+<h2>5. Thứ tự các prompt và kết quả</h2>
+<p>Dòng đậm là prompt (tóm tắt), dòng thường là kết quả. Nguyên văn có trong <a href="https://github.com/it1993tiendat/ben-tu/blob/main/PROMPTS.md">PROMPTS.md</a>.</p>
+<ol class="prompts">
+<li><i>1</i><b>Đọc đề, nêu yêu cầu dự án; tạo logo, PRD.md, DESIGN.md trước rồi dừng chờ duyệt</b><span>Đọc đề; tạo logo <code>logo-mark.svg</code>, <code>logo.svg</code>; viết PRD.md, DESIGN.md, PROMPTS.md</span></li>
+<li><i>2</i><b>Gửi thông tin dự án cũ để tham khảo; nhắc phải đưa lên GitHub và Supabase</b><span>Xác nhận cách nộp; dùng project Supabase mới, không dùng và không lưu thông tin cũ; khuyên đổi mật khẩu đã lộ</span></li>
+<li><i>3</i><b>Hỏi có cần đăng nhập/kết nối gì không</b><span>Giải thích chỉ cần Project URL và khóa public; đề xuất cài GitHub CLI</span></li>
+<li><i>4</i><b>Quán ven sông Quận 4, thực đơn đồ ăn đồ uống theo buổi, trang admin đầy đủ</b><span>PRD 1.1: 29 món, 6 nhóm có giờ phục vụ, trang quản trị 9 chức năng; DESIGN: mặt trời theo giờ</span></li>
+<li><i>5</i><b>Dùng skill thiết kế UI/UX</b><span>Dùng skill frontend-design có sẵn</span></li>
+<li><i>6</i><b>Duyệt, viết code</b><span>Viết <code>schema.sql</code>, 4 trang khách, trang quản trị, CSS/JS dùng chung; chạy thử trên máy</span></li>
+<li><i>7</i><b>Dùng bộ skill tải sẵn, hiệu ứng "4D, 5D"</b><span>Đọc tài liệu skill (không chạy script lạ); thêm nghiêng 3D, parallax, bóng chữ phản chiếu</span></li>
+<li><i>8</i><b>Hỏi đã áp dụng skill nào</b><span>Trả lời skill đã dùng và những gì đã áp dụng</span></li>
+<li><i>9</i><b>Ảnh món thật, không dùng ảnh AI</b><span>Tìm ảnh chụp thật có giấy phép miễn phí trên Wikimedia Commons</span></li>
+<li><i>10</i><b>Nâng cấp hiệu ứng, giao diện bắt mắt hơn</b><span>Tìm ra máy đang tắt hiệu ứng; thêm nút Hiệu ứng, mặt sông gợn sóng, chữ trồi lên, chuyển trang màn nước, ghe chạy theo cuộn</span></li>
+<li><i>11</i><b>Gọi món tại bàn, trả tiền mặt hoặc QR, quầy thấy bàn số mấy gọi gì</b><span>Đơn có bàn, cách trả, trạng thái tiền; hộp thanh toán QR mô phỏng; quầy nhận đơn tức thì có tiếng báo, xác nhận tiền</span></li>
+<li><i>12</i><b>Khách quét mã ra thực đơn, dùng tốt trên điện thoại/iPad</b><span>Mã QR từng bàn (<code>index.html?ban=N</code>), mục in Mã QR bàn; kiểm tra trên điện thoại, iPad</span></li>
+<li><i>13</i><b>Admin quản lý đủ dữ liệu, ảnh, giá; vai trò quản trị và nhân viên khác nhau</b><span>Thêm vai trò Nhân viên, hàm <code>is_staff()</code>, phân quyền bằng RLS</span></li>
+<li><i>14</i><b>Tự thêm dữ liệu và ảnh đầy đủ, làm xong trên máy rồi mới đưa lên mạng</b><span>Dữ liệu mẫu đầy đủ trong <code>schema.sql</code>; thống nhất thứ tự làm</span></li>
+<li><i>15</i><b>Ghi tên sinh viên và lớp</b><span>Tên, lớp ở chân trang, README, PRD, BAO_CAO</span></li>
+<li><i>16</i><b>Hộp thanh toán có tóm tắt đơn; bỏ chữ "thử nghiệm/đồ án"</b><span>Tóm tắt món, số lượng, ghi chú, tổng tiền; bỏ chữ thử nghiệm trên giao diện khách</span></li>
+<li><i>17</i><b>Ảnh miễn phí, không hiện chữ bản quyền</b><span>Tải 29 ảnh thật miễn phí; nguồn chỉ ghi trong file riêng; phóng to ảnh thực đơn</span></li>
+<li><i>18</i><b>Quy trình chuẩn: quản trị (menu, doanh thu ngày), nhân viên (xác nhận món, hóa đơn)</b><span>Thanh tiến độ và nút bước kế tiếp, hóa đơn in được, báo cáo doanh thu theo ngày; README, kiểm thử điện thoại và iPad</span></li>
+<li><i>19</i><b>Trang khách tối giản (tên, SĐT, chọn bàn trống); sơ đồ quán, số khách, trả bàn</b><span>Bảng <code>cafe_tables</code>, sơ đồ chọn bàn cho khách, mục Sơ đồ quán cho quầy, bàn tự chuyển "có khách" khi gọi món</span></li>
+<li><i>20</i><b>Ảnh bỏ phần thừa, chỉ giữ món</b><span>Cắt lại 29 ảnh sát vào món, bỏ nền, bàn ghế, logo quán khác; viết BAO_CAO.md</span></li>
+<li><i>21</i><b>Quét mã phải vào thực đơn ngay; Trang Chủ có mã QR để quét đặt món</b><span>Quét mã bàn mở thẳng thực đơn; khối mã QR trên Trang Chủ; thanh gửi đơn nổi trên điện thoại</span></li>
+<li><i>22</i><b>Đưa lên mạng thì điện thoại quét có ra món không?</b><span>Giải thích cần đủ GitHub Pages (trang web) và Supabase (dữ liệu)</span></li>
+<li><i>23</i><b>Bắt đầu làm Supabase</b><span>Kiểm tra máy, mở trang Supabase để sinh viên tự đăng nhập</span></li>
+<li><i>24</i><b>Đã đăng nhập xong</b><span>Điền sẵn form tạo project <code>ben-tu</code></span></li>
+<li><i>25</i><b>Đã tạo xong project</b><span>Project chạy tốt; mật khẩu database không ghi vào bất kỳ file nào</span></li>
+<li><i>26</i><b>Dữ liệu mặc định, hóa đơn giả lập 30 ngày, phòng khi lỡ xóa hết</b><span>Hàm <code>seed_default_data()</code>, nút Khôi phục dữ liệu mẫu cho Quản trị</span></li>
+<li><i>27</i><b>Tự chạy SQL giúp</b><span>Sửa lỗi ký tự trong schema.sql rồi chạy trên Supabase thật: 6 nhóm, 29 món, 12 bàn, 635 đơn; bật RLS</span></li>
+<li><i>28</i><b>Tài khoản mẫu Quản trị, Nhân viên để thầy kiểm tra</b><span>2 tài khoản mẫu tạo sẵn; khách không cần tài khoản</span></li>
+<li><i>29</i><b>Làm GitHub luôn</b><span>Kiểm tra không lọt thông tin bí mật; lưu bản đầu vào Git; cài GitHub CLI</span></li>
+<li><i>30</i><b>Không thấy mã đăng nhập GitHub</b><span>Chỉ chỗ xem mã trong tab Terminal và cách nhập</span></li>
+<li><i>31</i><b>Dùng GitHub Desktop được không?</b><span>Được, nhưng cách đang làm chỉ còn một bước nên làm tiếp</span></li>
+<li><i>32</i><b>(Ảnh: GitHub báo đăng nhập thành công)</b><span>Tạo repo công khai <code>ben-tu</code>, bật GitHub Pages, điền link vào báo cáo</span></li>
+<li><i>33</i><b>Nút Quản trị lên đầu trang; ghi rõ tài khoản mẫu</b><span>Nút Quản trị trên thanh đầu trang; bảng tài khoản <code>quantri</code> / <code>nhanvien</code>, mật khẩu <code>BenTu2026</code>; đăng nhập bằng tên ngắn</span></li>
+<li><i>34</i><b>Giao diện xem trên điện thoại ổn chưa, xếp hàng dọc hay ô 2–4 món?</b><span>Khuyên giữ hàng dọc vì tên món dài, nhưng thu gọn cho mỗi màn hình thấy nhiều món hơn</span></li>
+<li><i>35</i><b>Trang chủ đẹp hơn, vuốt lướt hấp dẫn hơn; review 3 vai trò</b><span>Dải ảnh "Gợi ý lúc này" vuốt ngang, danh sách gọn, nhóm món dính; review đạt, sửa lỗi quyền xóa ảnh</span></li>
+<li><i>36</i><b>Trang đăng nhập quầy rõ ràng hơn</b><span>3 nút to: vào Quản trị, Nhân viên, Khách</span></li>
+<li><i>37</i><b>Chân trang không cần link Quản trị nữa</b><span>Bỏ link ở chân trang, giữ nút trên đầu trang</span></li>
+<li><i>38</i><b>Đang dùng skill gì để thiết kế?</b><span>Trả lời: skill frontend-design có sẵn; thư mục tải về chỉ đọc tham khảo</span></li>
+<li><i>39</i><b>Quán gọi món, đừng dùng chữ "giỏ hàng"</b><span>Đổi thành "Món đã chọn", "Chọn món", "Xem món, gửi đơn"; biểu tượng phiếu gọi món</span></li>
+<li><i>40</i><b>Realtime chưa, GitHub và database đẩy hết chưa?</b><span>Chạy lại schema.sql; thử realtime 2 chiều đạt</span></li>
+<li><i>41</i><b>Chân trang ghi dòng nộp đồ án và ngày</b><span>Thêm "Nộp đồ án tốt nghiệp môn – Ngày 24/12/2026"</span></li>
+<li><i>42</i><b>Tự quét bằng điện thoại, nhờ xem quầy có nhận không</b><span>Mở trang Nhân viên trên web thật chờ đơn</span></li>
+<li><i>43</i><b>Đã gửi đơn</b><span>Đơn BT-0665 hiện ngay ở quầy</span></li>
+<li><i>44</i><b>Kiểm tra thông tin có khớp không</b><span>Khớp hoàn toàn: bàn 3, 3 món, 136.000 ₫, tiền mặt</span></li>
+<li><i>45</i><b>Viết trang báo cáo đầy đủ, có ảnh chụp, xem trên điện thoại là chính</b><span>Trang bao-cao.html với 20 ảnh chụp màn hình thật</span></li>
+<li><i>46</i><b>Nâng cấp thiết kế bắt mắt hơn</b><span>Cảnh sông mới: màu trời theo từng buổi, tia nắng, mây, chim, vệt nắng; sửa lỗi hình cụt mép phải</span></li>
+<li><i>47</i><b>Review và tiếp tục nâng cấp website</b><span>Về Chúng Tôi có ảnh; Chi tiết món gọn; sửa chữ rớt dòng ở trang quầy</span></li>
+<li><i>48</i><b>Đọc kỹ đề, có cần Cloudflare không?</b><span>Đối chiếu lại toàn bộ đề; GitHub Pages là đủ</span></li>
+<li><i>49</i><b>Bổ sung cho đủ yêu cầu</b><span>Tách từng prompt thành từng dòng, sửa chỗ cũ trong báo cáo</span></li>
+<li><i>50</i><b>Nộp báo cáo HTML được không hay bắt buộc PDF?</b><span>Đề không quy định; có cả .md, trang HTML và bản PDF</span></li>
+<li><i>51</i><b>Khôi phục dữ liệu mẫu</b><span>Đã khôi phục: 6 nhóm, 29 món, 12 bàn trống, 624 đơn mẫu trong 30 ngày</span></li>
+<li><i>52</i><b>Báo cáo ghi quá nhiều, viết lại ngắn gọn theo đúng nội dung đề yêu cầu, kèm hình</b><span>Báo cáo HTML và PDF còn đúng 5 mục của đề, bỏ các phần thừa</span></li>
+</ol>
 </div></section>
 </main>
-<footer><div class="w">Báo cáo đồ án Bến Tư. Trần Lê Tiến Đạt, lớp AVC1_318C7N, ngày 24/12/2026. <a href="https://it1993tiendat.github.io/ben-tu/">Về website</a></div></footer>
-<script>
-(function(){
- var btn=document.getElementById('all'),ds=[].slice.call(document.querySelectorAll('.pr'));
- btn.addEventListener('click',function(){var open=ds.some(function(d){return !d.open});ds.forEach(function(d){d.open=open});btn.textContent=open?'Đóng tất cả':'Mở tất cả'});
- addEventListener('beforeprint',function(){ds.forEach(function(d){d.open=true});document.querySelectorAll('img[loading]').forEach(function(i){i.loading='eager'})});
- var links=[].slice.call(document.querySelectorAll('.toc a'));
- if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(e){if(!e.isIntersecting)return;links.forEach(function(a){var on=a.hash==='#'+e.target.id;if(on){a.setAttribute('aria-current','true');var p=a.parentNode;p.scrollTo({left:a.offsetLeft-p.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}else a.removeAttribute('aria-current')})})},{rootMargin:'-30% 0px -65% 0px'});
- document.querySelectorAll('main section').forEach(function(s){io.observe(s)})}
-})();
-</script>
 </body>
 </html>
