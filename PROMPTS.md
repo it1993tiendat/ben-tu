@@ -1123,3 +1123,17 @@ K còn thiếu gì phải k
 **Kết quả:**
 
 - Xác nhận bài đã đủ 7 yêu cầu và 5 mục báo cáo của đề; việc còn lại là gửi bài cho thầy.
+
+---
+
+## Prompt 61 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+soan cho tôi 1 promt ngắn gọn tôi copy gửi thầy nộp bài báo cáo do án
+```
+
+**Kết quả:**
+
+- Soạn tin nhắn nộp bài ngắn gọn, có link GitHub, link website và file PDF đính kèm.
