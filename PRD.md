@@ -58,7 +58,7 @@ Website có bốn việc chính:
 
 ## 4. Các trang
 
-Thanh menu (ở đầu mọi trang khách): **Logo Bến Tư** (bấm về Trang Chủ), Trang Chủ, Thực đơn, Về Chúng Tôi, Giỏ hàng (kèm số món đang có). Chân trang có thêm link nhỏ "Quản trị".
+Thanh menu (ở đầu mọi trang khách): **Logo Bến Tư** (bấm về Trang Chủ), Trang Chủ, Thực đơn, Về Chúng Tôi, **Món đã chọn** (trang Giỏ hàng, kèm số món), nút **Quản trị**. Quán gọi món nên giao diện không dùng chữ "giỏ hàng". Trang Quản trị mở bằng 3 nút to: Quản trị, Nhân viên, Khách.
 
 | Trang | File | Nội dung chính |
 |---|---|---|

@@ -21,35 +21,47 @@
   <section class="login" id="login" hidden aria-labelledby="login-title">
     <div class="login-card">
       <div id="login-logo"></div>
-      <h1 id="login-title">Quầy quản trị</h1>
-      <p class="small muted">Dành cho chủ quán và nhân viên Bến Tư.</p>
+      <h1 id="login-title">Chọn trang để vào</h1>
+      <p class="small muted">Bấm một nút bên dưới. Không cần gõ gì.</p>
       <div id="login-msg"></div>
-      <form id="login-form" novalidate>
-        <div class="field">
-          <label for="l-email">Tên đăng nhập hoặc email</label>
-          <input id="l-email" name="email" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
-        </div>
-        <div class="field">
-          <label for="l-pass">Mật khẩu</label>
-          <input id="l-pass" name="password" type="password" autocomplete="current-password" required>
-        </div>
-        <button class="btn" type="submit" id="login-btn" style="width:100%">Đăng nhập</button>
-      </form>
-      <div class="demo-login">
-        <p class="small"><b>Tài khoản mẫu</b>: bấm một nút để vào ngay, hoặc gõ tay.</p>
-        <table class="demo-table">
-          <thead><tr><th scope="col">Vai trò</th><th scope="col">Tên đăng nhập</th><th scope="col">Mật khẩu</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Quản trị</th><td><code>quantri</code></td><td><code>BenTu2026</code></td></tr>
-            <tr><th scope="row">Nhân viên</th><td><code>nhanvien</code></td><td><code>BenTu2026</code></td></tr>
-          </tbody>
-        </table>
-        <div class="demo-login-btns">
-          <button type="button" class="btn btn--ghost btn--sm" data-demo="quantri@example.com">Quản trị</button>
-          <button type="button" class="btn btn--ghost btn--sm" data-demo="nhanvien@example.com">Nhân viên</button>
-        </div>
+
+      <div class="go-list">
+        <button type="button" class="go go--admin" data-demo="quantri@example.com">
+          <span class="go-text">
+            <b>Bấm vào đây để vào trang Quản trị</b>
+            <span>Chủ quán: sửa thực đơn, giá, ảnh, xem doanh thu</span>
+            <span class="go-cred">Tên đăng nhập <code>quantri</code> · Mật khẩu <code>BenTu2026</code></span>
+          </span><svg class="go-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="go go--staff" data-demo="nhanvien@example.com">
+          <span class="go-text">
+            <b>Bấm vào đây để vào trang Nhân viên</b>
+            <span>Nhận đơn, xác nhận tiền, in hóa đơn, trả bàn</span>
+            <span class="go-cred">Tên đăng nhập <code>nhanvien</code> · Mật khẩu <code>BenTu2026</code></span>
+          </span><svg class="go-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="go go--guest" href="index.html#thuc-don">
+          <span class="go-text">
+            <b>Bấm vào đây để vào trang Khách (gọi món)</b>
+            <span>Xem thực đơn, gọi món, thanh toán. Không cần đăng nhập</span>
+          </span><svg class="go-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
       </div>
-      <p class="small" style="margin-top:16px"><a href="index.html">Về trang khách</a></p>
+
+      <details class="login-more">
+        <summary>Đăng nhập bằng tài khoản khác</summary>
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="l-email">Tên đăng nhập hoặc email</label>
+            <input id="l-email" name="email" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+          </div>
+          <div class="field">
+            <label for="l-pass">Mật khẩu</label>
+            <input id="l-pass" name="password" type="password" autocomplete="current-password" required>
+          </div>
+          <button class="btn" type="submit" id="login-btn" style="width:100%">Đăng nhập</button>
+        </form>
+      </details>
     </div>
   </section>
 

@@ -678,3 +678,10 @@ dialog.confirm .actions { display: flex; justify-content: flex-end; gap: 10px; m
 .calm .now-card, .calm .now-img img { transition: none; }
 @keyframes bar-bump { 40% { transform: translateY(-6px) scale(1.02); } }
 .cart-bar.is-bump { animation: bar-bump 380ms var(--ease-out); }
+/* Máy tính bảng: thanh đầu trang đủ chỗ cho 5 mục + nút hiệu ứng */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .nav-links a { padding: 10px 7px; font-size: .9375rem; }
+  .nav-links .nav-admin { padding: 7px 12px; margin-left: 2px; }
+  .fx-toggle { padding: 0; width: 44px; justify-content: center; }
+  .fx-toggle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}

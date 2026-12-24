@@ -49,8 +49,8 @@
             <output id="qty" aria-live="polite">1</output>
             <button type="button" data-step="1" aria-label="Thêm một">+</button>
           </div>
-          <button type="button" class="btn" id="add">Thêm vào giỏ</button>
-          <a class="btn btn--ghost" href="cart.html">Xem giỏ hàng</a>
+          <button type="button" class="btn" id="add">Chọn món</button>
+          <a class="btn btn--ghost" href="cart.html">Xem món, gửi đơn</a>
         </div>`}
       </div>
     </article>`;
@@ -74,7 +74,7 @@
         try {
           const r = await BT.addToCart(item.id, qty);
           BT_FX.flyToCart(box.querySelector('.arch'));
-          BT.toast(r.capped ? `${item.name}: tối đa ${BT.MAX_QTY} phần mỗi món.` : `Đã thêm ${qty} ${item.name} vào giỏ (đang có ${r.quantity}).`, r.capped ? '' : 'ok');
+          BT.toast(r.capped ? `${item.name}: tối đa ${BT.MAX_QTY} phần mỗi món.` : `Đã chọn ${qty} ${item.name} (${r.quantity} phần).`, r.capped ? '' : 'ok');
           qty = 1; sync();
         } catch (err) {
           BT.toast(BT.friendlyError(err), 'error');

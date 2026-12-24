@@ -670,3 +670,110 @@ tôi vừa thử ko vào dc
 - Trang đăng nhập có bảng ghi rõ: Quản trị `quantri` / `BenTu2026`, Nhân viên `nhanvien` / `BenTu2026`, kèm 2 nút vào ngay.
 - Ô đăng nhập nhận tên ngắn (`quantri`), tự thêm phần `@example.com`; báo lỗi sai tài khoản có nhắc tài khoản mẫu.
 - Lý do lần trước không vào được: ô Email bị gõ `BenTu2026` (là mật khẩu).
+
+---
+
+## Prompt 34 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+theo bạn giao diện khi xem dt oke chưa
+sap xep hàng doc vay chưa hay cần menu ô 2 món hay 4 món ko
+theo bạn như the nào
+(kèm ảnh chụp thực đơn trên điện thoại)
+```
+
+**Kết quả:**
+
+- Khuyên giữ danh sách hàng dọc (tên món tiếng Việt dài, ô 2–4 món sẽ bị cắt chữ), nhưng thu gọn: thanh đầu trang chật, mỗi món chiếm quá nhiều chỗ, dòng hướng dẫn thừa, nút nhóm món to.
+
+---
+
+## Prompt 35 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+dùng skill design thiết cho dep hon dc ko
+dep hơn trang chủ á
+hình ảnh dep hon
+hiệu ứng di chuyển kéo lướt hap dan hơn
+tôi nhấp đến ng dùng dt là 9 nha
+
+Sau đó review toàn bộ quy trình
+tk nhân viên
+tk quản trị
+tk khách luôn nhé
+```
+
+**Kết quả:**
+
+- Theo hướng dẫn thiết kế (frontend-design): thêm dải **"Gợi ý lúc này"** ảnh lớn vuốt ngang, thẻ giữa phóng to, ảnh trôi theo ngón tay; danh sách món gọn với nút **+**; nhóm món dính và tự sáng theo vị trí cuộn; thanh đầu trang gọn; ảnh tăng nhẹ độ tươi.
+- Review trên database thật: khách, nhân viên, quản trị đều đạt; bảo mật chặn đúng. Tìm và sửa 1 lỗi: quản trị không xóa được ảnh cũ trong kho (thêm quy tắc "menu-images: quản trị xem").
+
+---
+
+## Prompt 36 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+chỗ quản trị login tôi cần rõ ràng hơn
+click vào đây để vào trANG QUẢN TRI
+CLICK VÀO ĐÂY
+ĐỂ VÀO TRANG NHAN VIEN
+HAY KHÁCH
+HỈU Ý TÔI KO
+```
+
+**Kết quả:**
+
+- Trang đăng nhập quầy thành 3 nút to: "Bấm vào đây để vào trang Quản trị", "… trang Nhân viên", "… trang Khách (gọi món)", mỗi nút ghi rõ việc làm được và tên đăng nhập, mật khẩu mẫu. Bấm là vào ngay.
+
+---
+
+## Prompt 37 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+quản trị o trên có rồi th2i o dưới k cần de nữa nha
+(kèm ảnh chụp chân trang)
+```
+
+**Kết quả:**
+
+- Bỏ link "Quản trị" ở chân trang.
+
+---
+
+## Prompt 38 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+hien tai bạn có dùng skill gì để thiet ke ko vậy
+từ thu muc skill tui gửi cho bạn
+```
+
+**Kết quả:**
+
+- Trả lời: dùng skill frontend-design có sẵn; thư mục AgentKit chỉ đọc SKILL.md để tham khảo, không cài hay chạy script vì là gói tải về chưa kiểm chứng.
+
+---
+
+## Prompt 39 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+từ giỏ hàng tôi thấy hơi kỳ
+Vì đây là cái khách hàng gọi món chứ
+hỉu ý ko
+dây dau phải bán sản pham dau mà dùng từ giỏ hàng
+```
+
+**Kết quả:**
+
+- Đổi mọi chữ khách nhìn thấy: "Giỏ hàng" → **"Món đã chọn"**, "Thêm vào giỏ" → **"Chọn món"**, "Xem giỏ, gửi đơn" → **"Xem món, gửi đơn"**, thông báo "Đã chọn … (N phần)", hộp hỏi "Bỏ món này?"; biểu tượng túi mua hàng → tờ phiếu gọi món. File vẫn là `cart.html` (trang Giỏ hàng theo đề bài), báo cáo ghi rõ.

@@ -421,3 +421,12 @@ Bản nháp đầu tiên rơi vào lối quen "nền kem + nâu cà phê + font 
 - **Quầy** (bản 1.2): nhân viên chỉ cần nhìn một nút: nút luôn nói việc tiếp theo ("Món đã xong"), thay vì bắt chọn trạng thái trong danh sách. Đơn chờ xác nhận tiền có viền cam để không bị sót. Trên điện thoại, thanh điều hướng nằm ở đáy để bấm bằng ngón cái.
 - **Tối giản trang khách** (bản 1.2): khách chỉ làm 4 việc: nhập tên, số điện thoại, chạm vào bàn mình ngồi (đã chọn sẵn nếu quét mã trên bàn), chọn cách trả tiền. Ghi chú gập lại trong "Thêm ghi chú". Bỏ câu hỏi "ngồi tại quán hay mang đi": ô "Mang đi" nằm luôn trong sơ đồ bàn.
 - **Sơ đồ quán** (bản 1.2): bàn có khách dùng nền tối của logo, bàn trống nền sáng, nên nhìn lướt là biết quán đang đông hay vắng. Ba con số trên cùng: bàn trống, bàn có khách, khách đang ngồi.
+
+### Điện thoại trước (24/12/2026)
+
+- **Điểm nhấn duy nhất:** dải **"Gợi ý lúc này"** ngay dưới phần mở đầu: thẻ ảnh món lớn hình mái vòm (lấy từ cửa vòm kho cảng trong logo), vuốt ngang, tự dừng đúng giữa thẻ. Thẻ ở giữa to nhất, ảnh trôi nhẹ ngược chiều ngón tay; chấm tròn bên dưới cho biết đang ở thẻ nào. Món lấy theo buổi đang phục vụ, kèm vài món cà phê.
+- **Danh sách món gọn:** ảnh 76px | tên, mô tả một dòng, giá | nút **+** tròn. Mỗi màn hình thấy 4–5 món thay vì 2 món rưỡi. Bấm **+**: nút nảy nhẹ, ảnh bay vào biểu tượng, thanh "Xem món, gửi đơn" nhún lên.
+- **Nhóm món dính** dưới thanh đầu trang khi cuộn; nhóm đang xem tự sáng và tự trượt vào giữa. Bấm nhóm là cuộn tới nhóm đó (không ẩn các nhóm khác).
+- **Thanh đầu trang:** tên quán một dòng, nút hiệu ứng chỉ còn biểu tượng ✦ trên điện thoại và máy tính bảng.
+- **Từ ngữ:** quán gọi món nên không dùng "giỏ hàng": trang ghi **"Món đã chọn"**, nút **"Chọn món"**, thanh nổi **"Xem món, gửi đơn"**, biểu tượng là tờ phiếu gọi món thay cho túi mua hàng.
+- **Trang đăng nhập quầy:** 3 nút to, mỗi nút một việc: "Bấm vào đây để vào trang Quản trị / Nhân viên / Khách (gọi món)", ghi sẵn tên đăng nhập và mật khẩu mẫu. Ô nhập tay để trong mục gập "Đăng nhập bằng tài khoản khác".

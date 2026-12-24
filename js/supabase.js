@@ -30,6 +30,8 @@
     if (/anonymous sign-ins are disabled/i.test(msg)) return 'Supabase chưa bật "Anonymous Sign-ins". Vào Authentication → Sign In / Providers và bật mục này.';
     if (/failed to fetch|networkerror|load failed/i.test(msg)) return 'Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại.';
     if (/relation .* does not exist|could not find the table/i.test(msg)) return 'Database chưa có bảng. Hãy chạy file supabase/schema.sql trong SQL Editor.';
+    if (/Giỏ hàng đang trống/i.test(msg)) return 'Bạn chưa chọn món nào.';
+    if (/khỏi giỏ rồi đặt lại/i.test(msg)) return msg.replace('Hãy xóa khỏi giỏ rồi đặt lại.', 'Hãy bỏ món đó rồi gửi lại.');
     if (/invalid login credentials/i.test(msg)) return 'Tên đăng nhập hoặc mật khẩu không đúng. Tài khoản mẫu: quantri / BenTu2026 hoặc nhanvien / BenTu2026.';
     if (/email not confirmed/i.test(msg)) return 'Email chưa được xác nhận. Khi tạo tài khoản trong Supabase, nhớ tích "Auto Confirm User".';
     if (/row-level security|permission denied/i.test(msg)) return 'Bạn không có quyền làm thao tác này.';
@@ -189,7 +191,7 @@
         if (old !== String(n) && n > 0) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
       });
       const link = document.querySelector('.nav-cart');
-      if (link) link.setAttribute('aria-label', n ? `Giỏ hàng, ${n} món` : 'Giỏ hàng, đang trống');
+      if (link) link.setAttribute('aria-label', n ? `Món đã chọn, ${n} món` : 'Món đã chọn, chưa có món');
     } catch (e) { /* lỗi đã được trang hiển thị ở chỗ khác */ }
   };
 

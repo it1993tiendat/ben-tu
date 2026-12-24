@@ -10,7 +10,7 @@
     { key: 'home', href: 'index.html', label: 'Trang Chủ' },
     { key: 'menu', href: 'index.html#thuc-don', label: 'Thực đơn' },
     { key: 'about', href: 'about.html', label: 'Về Chúng Tôi' },
-    { key: 'cart', href: 'cart.html', label: 'Giỏ hàng' },
+    { key: 'cart', href: 'cart.html', label: 'Món đã chọn' },
   ];
 
   // Logo đầy đủ: giống hệt assets/logo.svg, viết nội tuyến để chữ dùng font của trang
@@ -37,7 +37,7 @@
 
   const page = document.body.dataset.page || '';
   const isCurrent = (p) => (p.key === page ? ' aria-current="page"' : '');
-  const cartIcon = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
+  const cartIcon = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>';
 
   function renderHeader() {
     const el = document.getElementById('site-header');
@@ -51,7 +51,7 @@
           <img class="logo-mark" src="assets/logo-mark.svg" alt="" width="40" height="48">
           <span class="brand-name" aria-hidden="true">Bến Tư</span>
         </a>
-        <a class="nav-mobile-cart" href="cart.html" aria-label="Giỏ hàng">${cartIcon}<span class="cart-count" data-cart-count hidden>0</span></a>
+        <a class="nav-mobile-cart" href="cart.html" aria-label="Món đã chọn">${cartIcon}<span class="cart-count" data-cart-count hidden>0</span></a>
         <button class="fx-toggle" type="button" aria-pressed="${!window.BT_CALM}" title="Bật/tắt hiệu ứng chuyển động">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z" fill="currentColor"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="currentColor"/></svg>
           <span>Hiệu ứng</span>
@@ -117,7 +117,6 @@
         </div>
         <div class="footer-note">
           <span>© 2026 Bến Tư · Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N)</span>
-          <a href="admin.html">Quản trị</a>
         </div>
       </div>`;
   }
@@ -129,7 +128,7 @@
     a.className = 'cart-bar';
     a.href = 'cart.html';
     a.hidden = true;
-    a.innerHTML = '<span class="cart-bar-n" data-cart-bar-n></span><span class="cart-bar-total" data-cart-bar-total></span><b>Xem giỏ, gửi đơn</b>';
+    a.innerHTML = '<span class="cart-bar-n" data-cart-bar-n></span><span class="cart-bar-total" data-cart-bar-total></span><b>Xem món, gửi đơn</b>';
     document.body.appendChild(a);
   }
 

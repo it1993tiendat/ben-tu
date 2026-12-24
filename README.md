@@ -18,10 +18,10 @@ Website và ứng dụng gọi món cho **Bến Tư**, một quán cà phê hư 
 | Trang Chủ | `index.html` | Giới thiệu, thực đơn 29 món theo 6 nhóm, tự đưa bữa đang phục vụ lên đầu |
 | Về Chúng Tôi | `about.html` | Câu chuyện quán, "Một ngày ở Bến Tư", bản đồ Google Map |
 | Chi tiết món | `detail.html?id=<mã món>` | Ảnh, giá, giờ phục vụ, mô tả, thành phần, thêm vào giỏ |
-| Giỏ hàng | `cart.html` | Đổi số lượng, xóa món, gọi món (tại bàn hoặc mang đi), thanh toán, theo dõi đơn |
+| Giỏ hàng (ghi là "Món đã chọn") | `cart.html` | Đổi số lượng, xóa món, gọi món (tại bàn hoặc mang đi), thanh toán, theo dõi đơn |
 | Quầy | `admin.html` | Dành cho Quản trị và Nhân viên (đăng nhập) |
 
-Thanh menu ở mọi trang khách đều dẫn tới Trang Chủ, Thực đơn, Về Chúng Tôi, Giỏ hàng. Chân trang có link vào Quầy.
+Thanh menu ở mọi trang khách đều dẫn tới Trang Chủ, Thực đơn, Về Chúng Tôi, Món đã chọn, và nút **Quản trị**. Trang Quản trị mở ra là 3 nút to: vào Quản trị, vào Nhân viên, vào trang Khách.
 
 ## Chức năng chính
 
@@ -157,7 +157,7 @@ Bạn chỉ cần trình duyệt. Làm lần lượt từ Bước 1 tới Bướ
 
 ### Bước 5 – Kiểm tra và in mã QR bàn
 
-1. Mở website → thêm vài món → Giỏ hàng → gọi món thử.
+1. Mở website → chọn vài món → "Xem món, gửi đơn" → gửi đơn thử.
 2. Mở `.../admin.html` → đăng nhập tài khoản **nhân viên** → thấy đơn vừa gọi → bấm các bước, xác nhận tiền, mở hóa đơn → vào **Sơ đồ** thấy bàn vừa gọi đang "Có khách" → bấm **Trả bàn**.
 3. Đăng nhập tài khoản **quản trị** → xem Tổng quan, Báo cáo doanh thu theo ngày, thử sửa giá một món.
 4. Vào mục **Mã QR bàn** → **In mã QR** → in ra và dán lên từng bàn. Mã QR trỏ đúng về link GitHub Pages của bạn nên phải in **sau** khi đã bật GitHub Pages.

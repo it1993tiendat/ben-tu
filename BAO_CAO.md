@@ -51,10 +51,10 @@ Logo được **tạo đầu tiên**, trước khi viết bất kỳ trang nào 
 | 1 | **Trang Chủ** | `index.html` | Phần mở đầu có mặt trời chạy theo giờ và mặt sông gợn sóng; dải "Đang phục vụ" cho biết bữa hiện tại; khối mã QR "Gọi món bằng điện thoại" (trên máy tính); quét mã bàn thì mở thẳng thực đơn; **thực đơn** 29 món chia 6 nhóm, lọc theo nhóm, nhóm của buổi hiện tại tự lên đầu; nút "Thêm vào giỏ" |
 | 2 | **Về Chúng Tôi** | `about.html` | Câu chuyện quán, trục "Một ngày ở Bến Tư", ba điều quán giữ, **Google Map** nhúng khu Bến Vân Đồn |
 | 3 | **Chi tiết món** | `detail.html?id=<mã món>` | Ảnh lớn, tên, giá, giờ phục vụ, mô tả, thành phần, chọn số lượng, thêm vào giỏ, món cùng nhóm |
-| 4 | **Giỏ hàng** | `cart.html` | Đổi số lượng, xóa món, form gọi món tối giản (tên, số điện thoại, sơ đồ chọn bàn, tiền mặt/QR), hộp thanh toán QR có tóm tắt đơn, danh sách "Đơn của bạn" tự cập nhật |
+| 4 | **Giỏ hàng** (trên web ghi là **"Món đã chọn"**, hợp với quán gọi món) | `cart.html` | Đổi số lượng, xóa món, form gọi món tối giản (tên, số điện thoại, sơ đồ chọn bàn, tiền mặt/QR), hộp thanh toán QR có tóm tắt đơn, danh sách "Đơn của bạn" tự cập nhật |
 | 5 | **Quầy** | `admin.html` | Đăng nhập Quản trị / Nhân viên: Tổng quan, Đơn hàng, Sơ đồ quán, Thực đơn, Nhóm món, Mã QR bàn |
 
-**Liên kết giữa các trang:** thanh menu ở mọi trang khách có cùng 4 mục **Trang Chủ – Thực đơn – Về Chúng Tôi – Giỏ hàng** (kèm số món trong giỏ), mục đang xem được gạch chân gợn sóng. Chân trang có link Quầy. Từ thực đơn bấm tên món sang Chi tiết món; Chi tiết món có đường dẫn ngược "Thực đơn › Nhóm › Món". Trang quầy có link "Xem trang khách". Tất cả dùng đường dẫn tương đối nên chạy đúng trên GitHub Pages.
+**Liên kết giữa các trang:** thanh menu ở mọi trang khách có cùng các mục **Trang Chủ – Thực đơn – Về Chúng Tôi – Món đã chọn (trang Giỏ hàng)** kèm số món đã chọn, và nút **Quản trị**; mục đang xem được gạch chân gợn sóng. Trên điện thoại có thêm thanh "Xem món, gửi đơn" nổi ở đáy màn hình. Từ thực đơn bấm tên món sang Chi tiết món; Chi tiết món có đường dẫn ngược "Thực đơn › Nhóm › Món". Trang quầy có link "Xem trang khách". Tất cả dùng đường dẫn tương đối nên chạy đúng trên GitHub Pages.
 
 Giao diện dùng tốt trên điện thoại (375px), máy tính bảng (768px) và máy tính (1280px); trên điện thoại, trang quầy có thanh điều hướng ở đáy màn hình.
 
@@ -130,6 +130,17 @@ Vai trò được gắn trong `app_metadata` của tài khoản, chỉ chủ pro
 - Tổng tiền do **database tự tính** từ giá trong bảng món, không tin số tiền gửi lên từ trình duyệt.
 - Khách không cần tạo tài khoản: Supabase tự cấp tài khoản ẩn danh cho mỗi trình duyệt.
 
+### 3.5b. Kiểm tra toàn bộ quy trình (24/12/2026, trên database thật)
+
+| Vai trò | Đã thử | Kết quả |
+|---|---|---|
+| **Khách** | Quét mã bàn 8 → chọn món → tăng, giảm, bỏ món → gửi đơn, thanh toán QR → "Tôi đã thanh toán" | Đạt. Đơn tới quầy ngay, trạng thái "Chờ quầy xác nhận" |
+| Khách (bảo mật) | Tự sửa trạng thái đơn, sửa giá món, xem thống kê, khôi phục dữ liệu, xem đơn người khác | Bị database chặn hết; khách chỉ thấy đơn của mình |
+| **Nhân viên** | Nhận đơn → Pha chế → Sẵn sàng → Đã giao → Xác nhận nhận tiền → In hóa đơn → Trả bàn | Đạt. Chỉ thấy 3 mục: Đơn hàng, Sơ đồ, Mã QR bàn |
+| Nhân viên (bảo mật) | Sửa giá, thêm món, xóa bàn, xem doanh thu | Bị chặn |
+| **Quản trị** | Thêm, sửa giá, tạm hết, xóa món; thêm/xóa nhóm món; thêm/xóa bàn; tải ảnh lên kho; xem tổng quan, báo cáo; khôi phục dữ liệu mẫu | Đạt |
+| Lỗi tìm thấy | Quản trị không xóa được ảnh cũ trong kho ảnh (thiếu quyền xem danh sách file) | Đã sửa: thêm quy tắc "menu-images: quản trị xem" |
+
 ### 3.6. Giao diện và hiệu ứng
 
 - Ảnh món là **ảnh chụp thật** (Wikimedia Commons, giấy phép cho dùng lại miễn phí), đã cắt sát vào món; nguồn ghi riêng trong `assets/menu/NGUON-ANH.md`, không hiện chữ bản quyền trên giao diện.
@@ -186,6 +197,7 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 | 26–28 | Dữ liệu mặc định, hóa đơn giả lập 30 ngày, tài khoản mẫu Quản trị/Nhân viên; tự chạy SQL | Thêm hàm tạo dữ liệu mặc định, nút khôi phục, 2 tài khoản mẫu; sửa lỗi ký tự trong schema.sql; chạy trên Supabase thật: 29 món, 12 bàn, 635 đơn; thử đặt đơn và đăng nhập quầy thành công |
 | 29–32 | Đưa lên GitHub | Kiểm tra không lọt thông tin bí mật; tạo repo công khai `ben-tu`, bật GitHub Pages, điền link vào báo cáo |
 | 33 | Nút Quản trị lên đầu trang; ghi rõ tài khoản mẫu | Nút Quản trị trên thanh đầu trang; bảng tài khoản `quantri` / `nhanvien`, mật khẩu `BenTu2026`; đăng nhập bằng tên ngắn |
+| 34–39 | Giao diện điện thoại đẹp hơn; review 3 vai trò; trang đăng nhập rõ ràng; bỏ chữ "giỏ hàng" | Dải ảnh vuốt ngang, danh sách gọn, nhóm món dính; review đạt, sửa lỗi xóa ảnh; 3 nút to vào Quản trị/Nhân viên/Khách; đổi thành "Món đã chọn" |
 
 ---
 
@@ -193,7 +205,7 @@ Nguyên văn đầy đủ của từng prompt nằm trong [PROMPTS.md](PROMPTS.m
 
 | Tiêu chí | Điểm | Đáp ứng |
 |---|---|---|
-| Tối thiểu 3 trang | 3 | 4 trang khách (Trang Chủ, Về Chúng Tôi, Chi tiết món, Giỏ hàng) + trang Quầy, liên kết đầy đủ |
+| Tối thiểu 3 trang | 3 | 4 trang khách (Trang Chủ, Về Chúng Tôi, Chi tiết món, Giỏ hàng – ghi là "Món đã chọn") + trang Quầy, liên kết đầy đủ |
 | Có database | 3 | Supabase: 5 bảng + kho ảnh, Row Level Security |
 | Tối thiểu 2 chức năng chỉnh sửa database | 2 | Thêm/sửa/xóa giỏ hàng, gọi món, đổi trạng thái đơn, xác nhận tiền, sơ đồ bàn, quản lý món và nhóm món (mục 3.2) |
 | Google Map hoặc YouTube | 0,5 | Google Map Bến Vân Đồn ở trang Về Chúng Tôi |

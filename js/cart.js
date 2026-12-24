@@ -89,9 +89,9 @@
 
   // ---------------- Hộp xác nhận ----------------
   function confirmRemove(name) {
-    document.getElementById('confirm-text').textContent = `${name} sẽ được bỏ khỏi giỏ hàng.`;
+    document.getElementById('confirm-text').textContent = `${name} sẽ được bỏ khỏi danh sách món đã chọn.`;
     return new Promise((resolve) => {
-      if (typeof dialog.showModal !== 'function') return resolve(window.confirm(`Xóa ${name} khỏi giỏ?`));
+      if (typeof dialog.showModal !== 'function') return resolve(window.confirm(`Bỏ ${name}?`));
       const done = (ok) => { dialog.close(); dialog.removeEventListener('click', onClick); dialog.removeEventListener('cancel', onCancel); resolve(ok); };
       const onClick = (e) => { const b = e.target.closest('button'); if (b) done(b.value === 'ok'); else if (e.target === dialog) done(false); };
       const onCancel = (e) => { e.preventDefault(); done(false); };
@@ -137,11 +137,11 @@
     }
     if (!win.ok) {
       const list = Object.entries(win.groups).map(([n, [a, b]]) => `${n} (${BT.hmShort(a)} – ${BT.hmShort(b)})`).join(', ');
-      hint.textContent = `Các món trong giỏ không có chung khung giờ: ${list}. Hãy tách thành hai đơn.`;
+      hint.textContent = `Các món đã chọn không có chung khung giờ: ${list}. Hãy tách thành hai đơn.`;
       hint.classList.add('is-bad');
       timeInput.disabled = true;
     } else {
-      hint.textContent = `Chọn giờ từ ${BT.hmShort(BT.fromMin(win.from))} đến ${BT.hmShort(BT.fromMin(win.to))}, theo giờ phục vụ của các món trong giỏ.`;
+      hint.textContent = `Chọn giờ từ ${BT.hmShort(BT.fromMin(win.from))} đến ${BT.hmShort(BT.fromMin(win.to))}, theo giờ phục vụ của các món đã chọn.`;
       hint.classList.remove('is-bad');
       timeInput.disabled = false;
       timeInput.min = BT.fromMin(win.from);
@@ -156,7 +156,7 @@
     if (!rows.length) {
       cartEl.innerHTML = `<div class="empty">
         <img src="assets/logo-mark.svg" alt="" width="88" height="106">
-        <p style="margin-inline:auto">Giỏ đang trống. Chọn vài món trong thực đơn nhé.</p>
+        <p style="margin-inline:auto">Bạn chưa chọn món nào. Chọn vài món trong thực đơn nhé.</p>
         <a class="btn" href="index.html#thuc-don">Xem thực đơn</a>
       </div>`;
       checkout.hidden = true;
@@ -223,7 +223,7 @@
     rows = rows.filter((r) => r !== row);
     renderCart();
     BT.refreshCartBadge();
-    BT.toast(`Đã xóa ${row.menu_items.name} khỏi giỏ.`);
+    BT.toast(`Đã bỏ ${row.menu_items.name}.`);
   }
 
   cartEl.addEventListener('click', async (e) => {
@@ -266,7 +266,7 @@
     setErr('phone', phoneBad ? 'Số điện thoại cần đủ 10 số và bắt đầu bằng 0.' : ''); bad = bad || phoneBad;
     let timeMsg = '';
     if (choice === 'mang_di') {
-      if (!win || !win.ok) timeMsg = 'Giỏ có món không cùng khung giờ phục vụ.';
+      if (!win || !win.ok) timeMsg = 'Có món không cùng khung giờ phục vụ.';
       else if (!pickup) timeMsg = 'Chọn giờ ghé lấy.';
       else if (BT.toMin(pickup) < win.from || BT.toMin(pickup) > win.to) timeMsg = `Chọn giờ từ ${BT.hmShort(BT.fromMin(win.from))} đến ${BT.hmShort(BT.fromMin(win.to))}.`;
     }

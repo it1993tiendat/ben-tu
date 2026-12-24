@@ -115,7 +115,9 @@
   document.querySelectorAll('[data-demo]').forEach((b) => b.addEventListener('click', () => {
     $('l-email').value = b.dataset.demo;
     $('l-pass').value = 'BenTu2026';
+    b.classList.add('is-loading');
     $('login-form').requestSubmit();
+    setTimeout(() => b.classList.remove('is-loading'), 6000);
   }));
 
   $('login-form').addEventListener('submit', async (e) => {

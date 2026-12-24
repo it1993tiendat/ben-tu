@@ -211,7 +211,7 @@ begin
   -- Khóa các dòng giỏ để tránh đặt trùng khi bấm hai lần
   perform 1 from public.cart_items where user_id = v_uid for update;
   if not found then
-    raise exception 'Giỏ hàng đang trống.';
+    raise exception 'Bạn chưa chọn món nào.';
   end if;
 
   -- Món đã hết hàng
@@ -219,7 +219,7 @@ begin
   from public.cart_items c join public.menu_items m on m.id = c.item_id
   where c.user_id = v_uid and not m.is_available;
   if v_bad is not null then
-    raise exception 'Món vừa hết hàng: %. Hãy xóa khỏi giỏ rồi đặt lại.', v_bad;
+    raise exception 'Món vừa hết hàng: %. Hãy bỏ món đó rồi gửi lại.', v_bad;
   end if;
 
   -- Món không phục vụ vào giờ đó
@@ -451,6 +451,10 @@ on conflict (id) do update
 drop policy if exists "menu-images: quản trị tải lên" on storage.objects;
 create policy "menu-images: quản trị tải lên" on storage.objects
   for insert to authenticated with check (bucket_id = 'menu-images' and public.is_admin());
+-- Xem danh sách file (cần để quản trị xóa hoặc thay ảnh cũ; ảnh vẫn công khai qua đường dẫn)
+drop policy if exists "menu-images: quản trị xem" on storage.objects;
+create policy "menu-images: quản trị xem" on storage.objects
+  for select to authenticated using (bucket_id = 'menu-images' and public.is_admin());
 drop policy if exists "menu-images: quản trị sửa" on storage.objects;
 create policy "menu-images: quản trị sửa" on storage.objects
   for update to authenticated using (bucket_id = 'menu-images' and public.is_admin());

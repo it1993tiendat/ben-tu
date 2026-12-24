@@ -84,7 +84,7 @@
   function inWindow(cat, min) { return min >= BT.toMin(cat.serve_from) && min <= BT.toMin(cat.serve_to); }
 
   function addBtn(item, cls = 'btn btn--sm add-btn') {
-    return `<button type="button" class="${cls}" data-add="${BT.esc(item.id)}" data-name="${BT.esc(item.name)}" aria-label="Thêm ${BT.esc(item.name)} vào giỏ"><svg class="add-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="add-label">Thêm vào giỏ</span></button>`;
+    return `<button type="button" class="${cls}" data-add="${BT.esc(item.id)}" data-name="${BT.esc(item.name)}" aria-label="Chọn ${BT.esc(item.name)}"><svg class="add-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="add-label">Chọn món</span></button>`;
   }
 
   // Thẻ ảnh lớn trong dải "Gợi ý lúc này"
@@ -246,7 +246,7 @@
       const r = await BT.addToCart(btn.dataset.add, 1);
       BT_FX.flyToCart(box.querySelector('.arch, .now-img'));
       btn.classList.remove('is-added'); void btn.offsetWidth; btn.classList.add('is-added');
-      BT.toast(r.capped ? `${name}: tối đa ${BT.MAX_QTY} phần mỗi món.` : `Đã thêm ${name} vào giỏ (đang có ${r.quantity}).`, r.capped ? '' : 'ok');
+      BT.toast(r.capped ? `${name}: tối đa ${BT.MAX_QTY} phần mỗi món.` : `Đã chọn ${name} (${r.quantity} phần).`, r.capped ? '' : 'ok');
     } catch (err) {
       BT.toast(BT.friendlyError(err), 'error');
     } finally {
@@ -263,7 +263,7 @@
   if (scannedTable) history.replaceState(null, '', location.pathname + '#thuc-don');
   const myTable = BT.table();
   if (myTable) {
-    document.getElementById('menu-sub').innerHTML = `<span class="table-badge table-badge--sm">Bàn ${myTable}</span> Chọn món, bấm giỏ hàng để gửi đơn.`;
+    document.getElementById('menu-sub').innerHTML = `<span class="table-badge table-badge--sm">Bàn ${myTable}</span> Chọn món rồi bấm "Xem món, gửi đơn".`;
   }
 
   // Mã QR trên trang chủ: điện thoại quét là mở thực đơn
