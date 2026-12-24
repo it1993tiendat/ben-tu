@@ -303,7 +303,7 @@ lớp AVC1_318C7N
 
 **Kết quả:**
 
-- Ghi tên sinh viên và lớp vào chân trang mọi trang ("Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N)"), vào PRD.md, README.md và trang bìa BAO_CAO.md.
+- Ghi tên học viên và lớp vào chân trang mọi trang ("Thiết kế và phát triển: Trần Lê Tiến Đạt (AVC1_318C7N)"), vào PRD.md, README.md và trang bìa BAO_CAO.md.
 
 ---
 
@@ -1137,3 +1137,17 @@ soan cho tôi 1 promt ngắn gọn tôi copy gửi thầy nộp bài báo cáo d
 **Kết quả:**
 
 - Soạn tin nhắn nộp bài ngắn gọn, có link GitHub, link website và file PDF đính kèm.
+
+---
+
+## Prompt 62 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+sửa lại 1 xíu Sửa từ Sinh Viên thành học viên được ko
+```
+
+**Kết quả:**
+
+- Đổi "Sinh viên" thành "Học viên" trong báo cáo (HTML, PDF, BAO_CAO.md), README.md, PRD.md và nhật ký này.

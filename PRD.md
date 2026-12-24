@@ -10,7 +10,7 @@
 | Địa điểm (hư cấu) | Ven Bến Vân Đồn, Quận 4 (cũ), TP.HCM |
 | Hạn nộp | 27/12/2026 |
 | Phiên bản | 1.2 – 24/12/2026 (gọi món tại bàn bằng mã QR, thanh toán tiền mặt/QR, vai trò Quản trị và Nhân viên, quy trình quầy, hóa đơn, báo cáo ngày, sơ đồ bàn, ảnh món thật) |
-| Sinh viên | Trần Lê Tiến Đạt – lớp AVC1_318C7N |
+| Học viên | Trần Lê Tiến Đạt – lớp AVC1_318C7N |
 
 ---
 

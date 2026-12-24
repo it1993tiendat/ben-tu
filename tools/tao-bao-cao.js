@@ -94,7 +94,7 @@ const html = `<!DOCTYPE html>
 <span class="brand"><img src="assets/logo-mark.svg" alt="" width="36" height="43">Bến Tư</span>
 <h1>Báo cáo đồ án</h1>
 <dl class="who">
-<div><dt>Sinh viên</dt><dd>Trần Lê Tiến Đạt</dd></div>
+<div><dt>Học viên</dt><dd>Trần Lê Tiến Đạt</dd></div>
 <div><dt>Lớp</dt><dd>AVC1_318C7N</dd></div>
 <div><dt>Ngày nộp</dt><dd>24/12/2026</dd></div>
 <div><dt>Website</dt><dd><a href="${WEB}">it1993tiendat.github.io/ben-tu</a></dd></div>

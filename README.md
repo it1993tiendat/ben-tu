@@ -2,7 +2,7 @@
 
 Website và ứng dụng gọi món cho **Bến Tư**, một quán cà phê hư cấu ở Bến Vân Đồn, Quận 4, TP.HCM. Khách quét mã QR trên bàn để xem thực đơn, gọi món, trả tiền mặt hoặc quét QR. Quầy nhận đơn ngay lập tức và xử lý theo một quy trình chuẩn.
 
-- **Sinh viên:** Trần Lê Tiến Đạt – lớp **AVC1_318C7N**
+- **Học viên:** Trần Lê Tiến Đạt – lớp **AVC1_318C7N**
 - **Công nghệ:** HTML, CSS, JavaScript thuần · Supabase (database, đăng nhập, kho ảnh, realtime) · GitHub Pages
 - **Website:** <https://it1993tiendat.github.io/ben-tu/> · **Quầy:** <https://it1993tiendat.github.io/ben-tu/admin.html>
 - **Báo cáo có ảnh chụp:** <https://it1993tiendat.github.io/ben-tu/bao-cao.html> (bản văn bản: [BAO_CAO.md](BAO_CAO.md))

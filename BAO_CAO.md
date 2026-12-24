@@ -1,6 +1,6 @@
 # Báo cáo đồ án: Website quán cà phê Bến Tư
 
-- **Sinh viên:** Trần Lê Tiến Đạt
+- **Học viên:** Trần Lê Tiến Đạt
 - **Lớp:** AVC1_318C7N
 - **Ngày nộp:** 24/12/2026
 - **Website:** <https://it1993tiendat.github.io/ben-tu/>
@@ -103,7 +103,7 @@ Bảng tóm tắt từng prompt theo thứ tự. Nguyên văn có trong [PROMPTS
 | 12 | Khách quét mã ra thực đơn, dùng tốt trên điện thoại/iPad | Mã QR từng bàn (`index.html?ban=N`), mục in Mã QR bàn; kiểm tra trên điện thoại, iPad |
 | 13 | Admin quản lý đủ dữ liệu, ảnh, giá; vai trò quản trị và nhân viên khác nhau | Thêm vai trò Nhân viên, hàm `is_staff()`, phân quyền bằng RLS |
 | 14 | Tự thêm dữ liệu và ảnh đầy đủ, làm xong trên máy rồi mới đưa lên mạng | Dữ liệu mẫu đầy đủ trong `schema.sql`; thống nhất thứ tự làm |
-| 15 | Ghi tên sinh viên và lớp | Tên, lớp ở chân trang, README, PRD, BAO_CAO |
+| 15 | Ghi tên học viên và lớp | Tên, lớp ở chân trang, README, PRD, BAO_CAO |
 | 16 | Hộp thanh toán có tóm tắt đơn; bỏ chữ "thử nghiệm/đồ án" | Tóm tắt món, số lượng, ghi chú, tổng tiền; bỏ chữ thử nghiệm trên giao diện khách |
 | 17 | Ảnh miễn phí, không hiện chữ bản quyền | Tải 29 ảnh thật miễn phí; nguồn chỉ ghi trong file riêng; phóng to ảnh thực đơn |
 | 18 | Quy trình chuẩn: quản trị (menu, doanh thu ngày), nhân viên (xác nhận món, hóa đơn) | Thanh tiến độ và nút bước kế tiếp, hóa đơn in được, báo cáo doanh thu theo ngày; README, kiểm thử điện thoại và iPad |
@@ -111,7 +111,7 @@ Bảng tóm tắt từng prompt theo thứ tự. Nguyên văn có trong [PROMPTS
 | 20 | Ảnh bỏ phần thừa, chỉ giữ món | Cắt lại 29 ảnh sát vào món, bỏ nền, bàn ghế, logo quán khác; viết BAO_CAO.md |
 | 21 | Quét mã phải vào thực đơn ngay; Trang Chủ có mã QR để quét đặt món | Quét mã bàn mở thẳng thực đơn; khối mã QR trên Trang Chủ; thanh gửi đơn nổi trên điện thoại |
 | 22 | Đưa lên mạng thì điện thoại quét có ra món không? | Giải thích cần đủ GitHub Pages (trang web) và Supabase (dữ liệu) |
-| 23 | Bắt đầu làm Supabase | Kiểm tra máy, mở trang Supabase để sinh viên tự đăng nhập |
+| 23 | Bắt đầu làm Supabase | Kiểm tra máy, mở trang Supabase để học viên tự đăng nhập |
 | 24 | Đã đăng nhập xong | Điền sẵn form tạo project `ben-tu` |
 | 25 | Đã tạo xong project | Project chạy tốt; mật khẩu database không ghi vào bất kỳ file nào |
 | 26 | Dữ liệu mặc định, hóa đơn giả lập 30 ngày, phòng khi lỡ xóa hết | Hàm `seed_default_data()`, nút **Khôi phục dữ liệu mẫu** cho Quản trị |
@@ -148,3 +148,6 @@ Bảng tóm tắt từng prompt theo thứ tự. Nguyên văn có trong [PROMPTS
 | 57 | Viết ngắn hơn; báo cáo đã ghi rõ GitHub và Supabase chưa | Rút ngắn tin nhắn; Supabase đã ghi rõ, GitHub mới có link |
 | 58 | Thêm dòng mã nguồn GitHub vào báo cáo | Mục 1 ghi rõ database Supabase, mã nguồn trên GitHub công khai, deploy GitHub Pages |
 | 59 | Điền luôn link database Supabase vào báo cáo | Mục 1 có địa chỉ project Supabase và link file tạo database |
+| 60 | Hỏi lại đã đủ yêu cầu đề bài chưa | Đã đủ; việc còn lại là gửi bài |
+| 61 | Soạn tin nhắn ngắn gọn để nộp bài | Tin nhắn có link GitHub, link website, file PDF đính kèm |
+| 62 | Sửa "Sinh viên" thành "Học viên" | Đã đổi trong báo cáo HTML, PDF và các file .md |
