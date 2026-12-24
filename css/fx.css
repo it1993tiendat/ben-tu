@@ -75,3 +75,7 @@ html.calm::view-transition-group(*), html.calm::view-transition-old(*), html.cal
 
 .calm .fx-cursor, .calm .fx-water, .calm .fx-boat { display: none; }
 .calm .hero-title .ch { animation: none !important; transform: none !important; }
+
+/* Chưa cuộn thì giấu ghe nhỏ ở mép đầu trang */
+.fx-boat { transition: opacity var(--t-state); }
+.fx-river.is-top .fx-boat { opacity: 0; }

@@ -45,6 +45,7 @@
       const p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
       bar.style.setProperty('--p', p.toFixed(4));
       bar.classList.toggle('is-on', max > 200);
+      bar.classList.toggle('is-top', window.scrollY < window.innerHeight * 0.5); // chưa cuộn: giấu ghe nhỏ cho đầu trang gọn
     };
     window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
     window.addEventListener('resize', update);

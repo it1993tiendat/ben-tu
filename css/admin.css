@@ -320,3 +320,16 @@ body[data-role='staff'] .admin-only { display: none !important; }
 .login-more { margin-top: 14px; border-top: 1px dashed rgba(18, 48, 44, .2); padding-top: 12px; }
 .login-more summary { cursor: pointer; font-size: .9375rem; color: #1E5B54; font-weight: 600; }
 .login-more form { margin-top: 12px; }
+
+/* Sơ đồ quán: tên bàn và trạng thái luôn nằm trên một dòng */
+.tcard header b, .tcard-state { white-space: nowrap; }
+@media (max-width: 480px) {
+  .tcard header { gap: 4px; }
+  .tcard header b { font-size: 1.1875rem; }
+  .tcard-state { padding: 3px 8px; font-size: .6875rem; }
+  .tcard-guests { gap: 4px; font-size: .8125rem; }
+}
+/* Số tiền không rớt chữ ₫; số báo nằm cạnh biểu tượng, không che */
+.report-grid b { white-space: nowrap; }
+@media (max-width: 480px) { .report-grid b { font-size: 1.25rem; } .report-grid div { padding: 12px; } }
+@media (max-width: 860px) { .side-count { right: auto; left: calc(50% + 7px); top: 3px; min-width: 19px; height: 19px; padding: 0 5px; font-size: .6875rem; } }

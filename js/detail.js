@@ -37,11 +37,6 @@
           ${cat ? `<span class="serve-time${serving ? ' is-now' : ''}">${serving ? 'Đang phục vụ, ' : 'Phục vụ '}${BT.hmShort(cat.serve_from)} – ${BT.hmShort(cat.serve_to)}</span>` : ''}
           ${out ? '<span class="badge-out">Tạm hết</span>' : ''}
         </div>
-        <p class="lede">${BT.esc(item.description || item.short_desc)}</p>
-        <dl>
-          <dt>Thành phần</dt><dd>${BT.esc(item.ingredients || 'Đang cập nhật')}</dd>
-          ${cat && !serving ? `<dt>Đặt trước</dt><dd>Món này phục vụ ${BT.hmShort(cat.serve_from)} – ${BT.hmShort(cat.serve_to)}. Bạn vẫn đặt trước được, chỉ cần chọn giờ ghé lấy trong khung đó.</dd>` : ''}
-        </dl>
         ${out ? '<p class="notice">Món đang tạm hết. Quay lại sau hoặc chọn món khác nhé.</p>' : `
         <div class="buy-row">
           <div class="qty" role="group" aria-label="Số lượng">
@@ -52,6 +47,11 @@
           <button type="button" class="btn" id="add">Chọn món</button>
           <a class="btn btn--ghost" href="cart.html">Xem món, gửi đơn</a>
         </div>`}
+        <p class="lede">${BT.esc(item.description || item.short_desc)}</p>
+        <dl>
+          <dt>Thành phần</dt><dd>${BT.esc(item.ingredients || 'Đang cập nhật')}</dd>
+          ${cat && !serving ? `<dt>Đặt trước</dt><dd>Món này phục vụ ${BT.hmShort(cat.serve_from)} – ${BT.hmShort(cat.serve_to)}. Bạn vẫn đặt trước được, chỉ cần chọn giờ ghé lấy trong khung đó.</dd>` : ''}
+        </dl>
       </div>
     </article>`;
 
