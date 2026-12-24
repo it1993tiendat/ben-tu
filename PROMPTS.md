@@ -1151,3 +1151,17 @@ sửa lại 1 xíu Sửa từ Sinh Viên thành học viên được ko
 **Kết quả:**
 
 - Đổi "Sinh viên" thành "Học viên" trong báo cáo (HTML, PDF, BAO_CAO.md), README.md, PRD.md và nhật ký này.
+
+---
+
+## Prompt 63 – 24/12/2026
+
+**Nguyên văn:**
+
+```text
+soan lại cau ngon gon nop bài cho sep
+```
+
+**Kết quả:**
+
+- Soạn lại tin nhắn nộp bài ngắn hơn, xưng hô với sếp.
